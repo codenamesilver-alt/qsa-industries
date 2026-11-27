@@ -8,6 +8,7 @@
 import { COMPANY } from "../src/lib/company";
 import { canViewDocument } from "../src/lib/document-access";
 import { buildDocument, type BusinessDocument } from "../src/lib/document-model";
+import { renderDocumentPdf } from "../src/components/document-pdf";
 
 const failures: string[] = [];
 function check(name: string, ok: boolean, detail = "") {
@@ -34,7 +35,7 @@ function checkDocument(name: string, actual: BusinessDocument, expected: Busines
   check(name, got === want, got === want ? "" : `expected ${want}, got ${got}`);
 }
 
-function main() {
+async function main() {
   // The letterhead already printed by the order, invoice and purchase-order
   // screens. These strings are pinned so the PDFs cannot drift from them.
   const expected = [
@@ -340,6 +341,44 @@ function main() {
   check("sales_rep denied purchase orders", canViewDocument(salesRep, "purchase-order", purchaseOrder) === false);
 
   console.log("");
+
+  // --- PDF template -----------------------------------------------------------
+  //
+  // The template has to survive the real renderer, not just typecheck: these
+  // assertions read the bytes the server will hand to the browser, so a template
+  // that throws, returns a string, or produces an empty file fails here.
+  const pdfSample: BusinessDocument = {
+    type: "invoice",
+    title: "Tax Invoice",
+    number: "INV-2026-0042",
+    date: "22 Nov 2026",
+    partyLabel: "Bill to",
+    partyName: "Godavari Feeds",
+    partyDetail: null,
+    meta: [
+      { label: "Order", value: "a1b2c3d4-0000-4000-8000-000000000000" },
+      { label: "Invoice ID", value: "inv-1" },
+    ],
+    lines: [
+      { description: "Layer Feed", sku: "FG-LAYER", quantity: "60", unitPrice: "Rs. 100", amount: "Rs. 6,000" },
+      { description: "Product", sku: null, quantity: "30", unitPrice: "Rs. 100", amount: "Rs. 3,000" },
+    ],
+    taxable: "Rs. 7,627.12",
+    gst: "Rs. 1,372.88",
+    total: "Rs. 9,000",
+    notes: null,
+    filename: "invoice-INV-2026-0042.pdf",
+  };
+
+  const pdf = await renderDocumentPdf(pdfSample);
+
+  check(
+    "rendered bytes are a real PDF",
+    Buffer.isBuffer(pdf) && pdf.subarray(0, 5).toString() === "%PDF-" && pdf.length > 1000,
+    `buffer=${Buffer.isBuffer(pdf)} length=${pdf.length}`,
+  );
+
+  console.log("");
   if (failures.length) {
     console.log(`${failures.length} FAILED: ${failures.join("; ")}`);
     process.exit(1);
@@ -347,4 +386,7 @@ function main() {
   console.log("all document checks passed");
 }
 
-main();
+await main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
