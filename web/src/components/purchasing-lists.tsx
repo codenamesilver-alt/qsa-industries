@@ -40,7 +40,8 @@ export function PurchaseOrderRegister({ rows }: { rows: PurchaseOrderRow[] }) {
                 <th className="pb-3 pr-4 font-bold">Supplier</th>
                 <th className="pb-3 pr-4 font-bold">Expected</th>
                 <th className="pb-3 pr-4 font-bold">Total</th>
-                <th className="pb-3 font-bold">Status</th>
+                <th className="pb-3 pr-4 font-bold">Status</th>
+                <th className="pb-3 font-bold">Documents</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#e8ede6]">
@@ -58,9 +59,27 @@ export function PurchaseOrderRegister({ rows }: { rows: PurchaseOrderRow[] }) {
                   </td>
                   <td className="py-4 pr-4 text-[#5d6b60]">{formatDate(order.expected_date)}</td>
                   <td className="py-4 pr-4 font-semibold">₹{formatNumber(order.total_amount)}</td>
-                  <td className="py-4">
+                  <td className="py-4 pr-4">
                     <span className={`rounded-full border px-3 py-1 text-xs font-bold ${poTone(order.status)}`}>
                       {statusLabel(order.status)}
+                    </span>
+                  </td>
+                  <td className="py-4">
+                    <span className="flex flex-wrap gap-3 text-xs font-bold text-[#4f6254]">
+                      <Link
+                        className="hover:text-[#15221b] hover:underline"
+                        href={`/api/documents/purchase-order/${order.id}`}
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        View PDF
+                      </Link>
+                      <Link
+                        className="hover:text-[#15221b] hover:underline"
+                        href={`/api/documents/purchase-order/${order.id}?download=1`}
+                      >
+                        Download PDF
+                      </Link>
                     </span>
                   </td>
                 </tr>

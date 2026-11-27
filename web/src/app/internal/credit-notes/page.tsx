@@ -18,7 +18,7 @@ export default async function CreditNotesPage() {
           <div className="overflow-x-auto">
             <table className="w-full text-left text-sm">
               <thead className="border-b border-[#e8ede6] text-xs uppercase tracking-[0.16em] text-[#819083]">
-                <tr><th className="pb-3 pr-4 font-bold">Number</th><th className="pb-3 pr-4 font-bold">Type</th><th className="pb-3 pr-4 font-bold">Dealer</th><th className="pb-3 pr-4 font-bold">Reason</th><th className="pb-3 font-bold">Total</th></tr>
+                <tr><th className="pb-3 pr-4 font-bold">Number</th><th className="pb-3 pr-4 font-bold">Type</th><th className="pb-3 pr-4 font-bold">Dealer</th><th className="pb-3 pr-4 font-bold">Reason</th><th className="pb-3 pr-4 font-bold">Total</th><th className="pb-3 font-bold">Documents</th></tr>
               </thead>
               <tbody className="divide-y divide-[#e8ede6]">
                 {rows.map((r: any) => (
@@ -27,7 +27,25 @@ export default async function CreditNotesPage() {
                     <td className="py-3 pr-4">{r.note_type}</td>
                     <td className="py-3 pr-4">{r.dealer_id}</td>
                     <td className="py-3 pr-4">{r.reason ?? "—"}</td>
-                    <td className="py-3">₹{formatNumber(r.total_amount)}</td>
+                    <td className="py-3 pr-4">₹{formatNumber(r.total_amount)}</td>
+                    <td className="py-3">
+                      <span className="flex flex-wrap gap-3 text-xs font-bold text-[#4f6254]">
+                        <a
+                          className="hover:text-[#15221b] hover:underline"
+                          href={`/api/documents/credit-note/${r.id}`}
+                          rel="noopener noreferrer"
+                          target="_blank"
+                        >
+                          View PDF
+                        </a>
+                        <a
+                          className="hover:text-[#15221b] hover:underline"
+                          href={`/api/documents/credit-note/${r.id}?download=1`}
+                        >
+                          Download PDF
+                        </a>
+                      </span>
+                    </td>
                   </tr>
                 ))}
               </tbody>

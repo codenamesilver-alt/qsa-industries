@@ -107,13 +107,29 @@ export default async function FinancePage() {
       ],
       body: (
           <>
-            <div className="mb-4">
+            <div className="mb-4 flex flex-wrap items-center gap-4">
               <Link
                 className="inline-flex items-center rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] transition hover:border-[#9db56a] hover:text-[#15221b]"
                 href={`/internal/finance/invoices/${invoice.id}`}
               >
                 View document
               </Link>
+              <span className="flex flex-wrap gap-3 text-xs font-bold text-[#4f6254]">
+                <Link
+                  className="hover:text-[#15221b] hover:underline"
+                  href={`/api/documents/invoice/${invoice.id}`}
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  View PDF
+                </Link>
+                <Link
+                  className="hover:text-[#15221b] hover:underline"
+                  href={`/api/documents/invoice/${invoice.id}?download=1`}
+                >
+                  Download PDF
+                </Link>
+              </span>
             </div>
             <PaymentForm invoiceId={invoice.id} />
           </>

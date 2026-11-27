@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PrintButton } from "../../../../components/print-button";
 import { requireProfile } from "../../../../lib/auth";
 import { getPurchaseOrders } from "../../../../lib/data";
 import { formatDate, formatNumber, statusLabel } from "../../../../lib/format";
@@ -28,7 +27,22 @@ export default async function PurchaseOrderDocumentPage({
           <Link className="text-sm font-bold text-[#4f6254] hover:text-[#15221b]" href={backHref}>
             ← Back
           </Link>
-          <PrintButton label="Print / Download PDF" />
+          <span className="flex flex-wrap gap-3 text-xs font-bold text-[#4f6254]">
+            <Link
+              className="hover:text-[#15221b] hover:underline"
+              href={`/api/documents/purchase-order/${id}`}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              View PDF
+            </Link>
+            <Link
+              className="hover:text-[#15221b] hover:underline"
+              href={`/api/documents/purchase-order/${id}?download=1`}
+            >
+              Download PDF
+            </Link>
+          </span>
         </div>
 
         <article className="bg-white p-8 shadow-lg print:shadow-none">

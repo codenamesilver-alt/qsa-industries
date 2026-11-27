@@ -23,6 +23,16 @@ UUID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
 
 failures: list[str] = []
 
+DOCUMENT_PREFIXES = (
+    "/api/documents/purchase-order/",
+    "/api/documents/sales-order/",
+    "/api/documents/invoice/",
+    "/api/documents/credit-note/",
+)
+DOCUMENT_URL = re.compile(
+    r"^/api/documents/(purchase-order|sales-order|invoice|credit-note)/" + UUID + r"(\?download=1)?$"
+)
+
 
 def check(name: str, ok: bool, detail: str = "") -> None:
     print(f"{'PASS' if ok else 'FAIL'}  {name}{('  ' + detail) if detail else ''}")
@@ -99,6 +109,84 @@ def header_filename(content_disposition: str) -> str | None:
     return match.group(1) if match else None
 
 
+def assert_document_links(page, label: str, path: str, expected_prefix: str, row_selector: str | None = None) -> None:
+    """Check the visible View/Download links on one register or document page.
+
+    A register with no rows is a SKIP, because there is no row to attach a link
+    to. RecordPicker rows keep their links in the collapsed body, so callers
+    pass a selector whose first element can be opened.
+    """
+    response = page.goto(BASE_URL + path, wait_until="domcontentloaded")
+    check(f"{label} page loads", response is not None and response.ok, f"status={response.status if response else 'none'}")
+
+    if row_selector:
+        rows = page.locator(row_selector)
+        if rows.count() == 0:
+            print(f"SKIP  {label} has no rows")
+            return
+        opener = rows.first.locator("button[aria-expanded]").first
+        if opener.count():
+            opener.click()
+
+    links = page.locator('a[href^="/api/documents/"]').evaluate_all(
+        """(nodes) => nodes.map((node) => ({
+            href: node.getAttribute("href") || "",
+            text: (node.textContent || "").trim(),
+            target: node.getAttribute("target"),
+            rel: node.getAttribute("rel"),
+        }))"""
+    )
+    views = [link for link in links if link["text"] == "View PDF"]
+    downloads = [link for link in links if link["text"] == "Download PDF"]
+    check(
+        f"{label} exposes view and download links",
+        bool(views) and bool(downloads),
+        f"view={len(views)} download={len(downloads)} total={len(links)}",
+    )
+    bad_hrefs = [
+        link["href"]
+        for link in links
+        if DOCUMENT_URL.fullmatch(link["href"]) is None or not link["href"].startswith(expected_prefix)
+    ]
+    check(f"{label} links use allowed document URLs", not bad_hrefs, f"bad={bad_hrefs[:3]!r}")
+    check(
+        f"{label} download links request an attachment",
+        all(link["href"].endswith("?download=1") for link in downloads) and bool(downloads),
+    )
+    check(
+        f"{label} view links open safely in a new tab",
+        bool(views)
+        and all(link["target"] == "_blank" and "noopener" in (link["rel"] or "") and "noreferrer" in (link["rel"] or "") for link in views),
+        f"view={[(link['target'], link['rel']) for link in views[:3]]!r}",
+    )
+
+
+def check_register_links(page, ids: dict[str, list[str]]) -> None:
+    """Step 1: every document register and document page shows both links."""
+    registers = (
+        ("purchasing register", "/internal/purchasing?open=register", "purchase-order", "#register tbody tr"),
+        ("sales order queue", "/sales/orders", "sales-order", "ul > li:has(button[aria-expanded])"),
+        ("dealer order history", "/dealer/orders", "sales-order", "ul > li:has(button[aria-expanded])"),
+        ("dispatch queue", "/internal/orders", "sales-order", "div.space-y-4 > div, div.divide-y > div.py-4"),
+        ("invoice register", "/internal/finance?open=register", "invoice", "#register li"),
+        ("credit note register", "/internal/credit-notes", "credit-note", "table tbody tr"),
+    )
+    for label, path, document_type, row_selector in registers:
+        assert_document_links(page, label, path, f"/api/documents/{document_type}/", row_selector)
+
+    document_pages = (
+        ("purchase order document", "/internal/purchasing/{id}", "purchase-order", ids.get("purchase-order")),
+        ("sales order document", "/sales/orders/{id}", "sales-order", ids.get("sales-order")),
+        ("invoice document", "/internal/finance/invoices/{id}", "invoice", ids.get("invoice")),
+    )
+    for label, template, document_type, document_ids in document_pages:
+        if not document_ids:
+            print(f"SKIP  {label} has no document id available")
+            continue
+        path = template.format(id=document_ids[0])
+        assert_document_links(page, label, path, f"/api/documents/{document_type}/")
+
+
 def main() -> int:
     with sync_playwright() as playwright:
         anon = playwright.request.new_context(base_url=BASE_URL)
@@ -113,6 +201,18 @@ def main() -> int:
         for document_type in ("purchase-order", "sales-order", "invoice", "credit-note"):
             if not ids.get(document_type):
                 print(f"SKIP  no {document_type} rows available")
+
+        # The register links are client-rendered, so check them in a real page
+        # using the same session cookie the API checks logged in with.
+        browser = playwright.chromium.launch(headless=True)
+        page_context = browser.new_context()
+        page_context.add_cookies(
+            [{"name": cookie["name"], "value": cookie["value"], "url": BASE_URL} for cookie in api.cookies()]
+        )
+        page = page_context.new_page()
+        check_register_links(page, ids)
+        page_context.close()
+        browser.close()
 
         # Pick any real id for the checks that do not depend on the document type.
         sample_id = next((rows[0] for rows in ids.values() if rows), "00000000-0000-4000-8000-000000000000")

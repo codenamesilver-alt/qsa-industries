@@ -638,10 +638,15 @@ visible set is empty — the exact case the check exists for.
   with a number format rather than pre-formatted strings, so the result can still
   be summed and pivoted. The same roles as the screen, and it reads through the
   same `security_invoker` functions, so the scoping is the database's decision.
-- **Print / PDF** is the browser's own print dialog, with a print stylesheet in
-  `web/src/app/globals.css`. There is deliberately no `/api/reports/pdf`: a second
-  rendering of the report would be a second thing that can disagree with the
-  first, and the browser can only print what is already correct on screen.
+- **Business documents** (purchase orders, sales orders, invoices and credit notes)
+  now have a generated PDF at `/api/documents/[type]/[id]`. The same bytes are served
+  inline for **View PDF** and as an attachment with `?download=1` for **Download PDF**.
+  Letterhead values — company name, tagline, GSTIN, phone, email and mark colours —
+  are centralised in `web/src/lib/company.ts`, so replacing the placeholders is a
+  one-file change. **Reports** still print through the browser's own print dialog,
+  with a print stylesheet in `web/src/app/globals.css`; there is deliberately no
+  `/api/reports/pdf`, because a second rendering of a report would be a second thing
+  that can disagree with the screen.
 
 The range lives in the query string and is parsed by `web/src/lib/report-range.ts`,
 shared by the screen and the export route, so a file always matches the page it was

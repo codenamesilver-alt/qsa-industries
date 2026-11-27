@@ -42,6 +42,22 @@ export default async function DispatchQueuePage() {
                     </div>
                     <span className={`rounded-full border px-3 py-1 text-xs font-bold ${statusTone(order.status)}`}>{statusLabel(order.status)}</span>
                   </div>
+                  <div className="mt-3 flex flex-wrap gap-3 text-xs font-bold text-[#4f6254]">
+                    <a
+                      className="hover:text-[#15221b] hover:underline"
+                      href={`/api/documents/sales-order/${order.id}`}
+                      rel="noopener noreferrer"
+                      target="_blank"
+                    >
+                      View PDF
+                    </a>
+                    <a
+                      className="hover:text-[#15221b] hover:underline"
+                      href={`/api/documents/sales-order/${order.id}?download=1`}
+                    >
+                      Download PDF
+                    </a>
+                  </div>
                   <OrderActions orderId={order.id} role={profile.role} status={order.status} />
                 </div>
               ))}
@@ -61,7 +77,25 @@ export default async function DispatchQueuePage() {
                     <p className="font-semibold">{order.dealer?.name ?? "Dealer"}</p>
                     <p className="mt-1 text-xs text-[#819083]">Dispatch date {formatDate(order.dispatch_date)}</p>
                   </div>
-                  <p className="text-sm text-[#5d6b60]">{order.tracking_note ?? "No tracking note"}</p>
+                  <div>
+                    <p className="text-sm text-[#5d6b60]">{order.tracking_note ?? "No tracking note"}</p>
+                    <div className="mt-2 flex flex-wrap justify-end gap-3 text-xs font-bold text-[#4f6254]">
+                      <a
+                        className="hover:text-[#15221b] hover:underline"
+                        href={`/api/documents/sales-order/${order.id}`}
+                        rel="noopener noreferrer"
+                        target="_blank"
+                      >
+                        View PDF
+                      </a>
+                      <a
+                        className="hover:text-[#15221b] hover:underline"
+                        href={`/api/documents/sales-order/${order.id}?download=1`}
+                      >
+                        Download PDF
+                      </a>
+                    </div>
+                  </div>
                 </div>
               ))}
             </div>
