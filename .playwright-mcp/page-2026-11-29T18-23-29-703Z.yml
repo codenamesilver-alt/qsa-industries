@@ -1,0 +1,370 @@
+- generic [active] [ref=f8e1]:
+  - main [ref=f8e2]:
+    - navigation "Main navigation" [ref=f8e3]:
+      - list [ref=f8e4]:
+        - listitem [ref=f8e5]:
+          - link "Q QSA ERP" [ref=f8e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f8e7]: Q
+            - generic [ref=f8e8]: QSA ERP
+        - listitem [aria-hidden] [ref=f8e9]
+        - listitem [ref=f8e10]:
+          - link "DH Dashboard" [ref=f8e11] [cursor=pointer]:
+            - /url: /internal
+            - generic [ref=f8e12]: DH
+            - generic [ref=f8e13]: Dashboard
+        - listitem [ref=f8e14]:
+          - link "AE Assets" [ref=f8e15] [cursor=pointer]:
+            - /url: /internal/assets
+            - generic [ref=f8e16]: AE
+            - generic [ref=f8e17]: Assets
+        - listitem [ref=f8e18]:
+          - link "AT Attendance" [ref=f8e19] [cursor=pointer]:
+            - /url: /internal/attendance
+            - generic [ref=f8e20]: AT
+            - generic [ref=f8e21]: Attendance
+        - listitem [ref=f8e22]:
+          - link "AU Audit log" [ref=f8e23] [cursor=pointer]:
+            - /url: /internal/audit
+            - generic [ref=f8e24]: AU
+            - generic [ref=f8e25]: Audit log
+        - listitem [ref=f8e26]:
+          - link "BA Bank accounts" [ref=f8e27] [cursor=pointer]:
+            - /url: /internal/bank
+            - generic [ref=f8e28]: BA
+            - generic [ref=f8e29]: Bank accounts
+        - listitem [ref=f8e30]:
+          - link "BT Bank statements" [ref=f8e31] [cursor=pointer]:
+            - /url: /internal/bank-statements
+            - generic [ref=f8e32]: BT
+            - generic [ref=f8e33]: Bank statements
+        - listitem [ref=f8e34]:
+          - link "CO Communications" [ref=f8e35] [cursor=pointer]:
+            - /url: /internal/communications
+            - generic [ref=f8e36]: CO
+            - generic [ref=f8e37]: Communications
+        - listitem [ref=f8e38]:
+          - link "CR Credit notes" [ref=f8e39] [cursor=pointer]:
+            - /url: /internal/credit-notes
+            - generic [ref=f8e40]: CR
+            - generic [ref=f8e41]: Credit notes
+        - listitem [ref=f8e42]:
+          - link "DE Dealer onboarding" [ref=f8e43] [cursor=pointer]:
+            - /url: /internal/admin/dealers
+            - generic [ref=f8e44]: DE
+            - generic [ref=f8e45]: Dealer onboarding
+        - listitem [ref=f8e46]:
+          - link "DT Demand forecasts" [ref=f8e47] [cursor=pointer]:
+            - /url: /internal/demand-forecasts
+            - generic [ref=f8e48]: DT
+            - generic [ref=f8e49]: Demand forecasts
+        - listitem [ref=f8e50]:
+          - link "DE Departments" [ref=f8e51] [cursor=pointer]:
+            - /url: /internal/departments
+            - generic [ref=f8e52]: DE
+            - generic [ref=f8e53]: Departments
+        - listitem [ref=f8e54]:
+          - link "DE Delivery board" [ref=f8e55] [cursor=pointer]:
+            - /url: /internal/delivery
+            - generic [ref=f8e56]: DE
+            - generic [ref=f8e57]: Delivery board
+        - listitem [ref=f8e58]:
+          - link "DE Delivery tracking" [ref=f8e59] [cursor=pointer]:
+            - /url: /internal/delivery-tracking
+            - generic [ref=f8e60]: DE
+            - generic [ref=f8e61]: Delivery tracking
+        - listitem [ref=f8e62]:
+          - link "DI Designations" [ref=f8e63] [cursor=pointer]:
+            - /url: /internal/designations
+            - generic [ref=f8e64]: DI
+            - generic [ref=f8e65]: Designations
+        - listitem [ref=f8e66]:
+          - link "DC Discount schemes" [ref=f8e67] [cursor=pointer]:
+            - /url: /internal/discount-schemes
+            - generic [ref=f8e68]: DC
+            - generic [ref=f8e69]: Discount schemes
+        - listitem [ref=f8e70]:
+          - link "DP Dispatch queue" [ref=f8e71] [cursor=pointer]:
+            - /url: /internal/orders
+            - generic [ref=f8e72]: DP
+            - generic [ref=f8e73]: Dispatch queue
+        - listitem [ref=f8e74]:
+          - link "EM Employees" [ref=f8e75] [cursor=pointer]:
+            - /url: /internal/employees
+            - generic [ref=f8e76]: EM
+            - generic [ref=f8e77]: Employees
+        - listitem [ref=f8e78]:
+          - link "FI Finance" [ref=f8e79] [cursor=pointer]:
+            - /url: /internal/finance
+            - generic [ref=f8e80]: FI
+            - generic [ref=f8e81]: Finance
+        - listitem [ref=f8e82]:
+          - link "FI Financial periods" [ref=f8e83] [cursor=pointer]:
+            - /url: /internal/periods
+            - generic [ref=f8e84]: FI
+            - generic [ref=f8e85]: Financial periods
+        - listitem [ref=f8e86]:
+          - link "IN Inventory" [ref=f8e87] [cursor=pointer]:
+            - /url: /internal/inventory
+            - generic [ref=f8e88]: IN
+            - generic [ref=f8e89]: Inventory
+        - listitem [ref=f8e90]:
+          - link "LE Leads" [ref=f8e91] [cursor=pointer]:
+            - /url: /internal/leads
+            - generic [ref=f8e92]: LE
+            - generic [ref=f8e93]: Leads
+        - listitem [ref=f8e94]:
+          - link "LE Leave" [ref=f8e95] [cursor=pointer]:
+            - /url: /internal/leave
+            - generic [ref=f8e96]: LE
+            - generic [ref=f8e97]: Leave
+        - listitem [ref=f8e98]:
+          - link "M Modules hub" [ref=f8e99] [cursor=pointer]:
+            - /url: /internal/modules
+            - generic [ref=f8e100]: M
+            - generic [ref=f8e101]: Modules hub
+        - listitem [ref=f8e102]:
+          - link "NO Notifications" [ref=f8e103] [cursor=pointer]:
+            - /url: /internal/notifications
+            - generic [ref=f8e104]: "NO"
+            - generic [ref=f8e105]: Notifications
+        - listitem [ref=f8e106]:
+          - link "OP Opportunities" [ref=f8e107] [cursor=pointer]:
+            - /url: /internal/opportunities
+            - generic [ref=f8e108]: OP
+            - generic [ref=f8e109]: Opportunities
+        - listitem [ref=f8e110]:
+          - link "OR Organization" [ref=f8e111] [cursor=pointer]:
+            - /url: /internal/org-chart
+            - generic [ref=f8e112]: OR
+            - generic [ref=f8e113]: Organization
+        - listitem [ref=f8e114]:
+          - link "PA Payroll" [ref=f8e115] [cursor=pointer]:
+            - /url: /internal/payroll
+            - generic [ref=f8e116]: PA
+            - generic [ref=f8e117]: Payroll
+        - listitem [ref=f8e118]:
+          - link "PR Production" [ref=f8e119] [cursor=pointer]:
+            - /url: /internal/production
+            - generic [ref=f8e120]: PR
+            - generic [ref=f8e121]: Production
+        - listitem [ref=f8e122]:
+          - link "PI Purchasing" [ref=f8e123] [cursor=pointer]:
+            - /url: /internal/purchasing
+            - generic [ref=f8e124]: PI
+            - generic [ref=f8e125]: Purchasing
+        - listitem [ref=f8e126]:
+          - link "QU Quality" [ref=f8e127] [cursor=pointer]:
+            - /url: /internal/quality
+            - generic [ref=f8e128]: QU
+            - generic [ref=f8e129]: Quality
+        - listitem [ref=f8e130]:
+          - link "QU Quotations" [ref=f8e131] [cursor=pointer]:
+            - /url: /internal/quotations
+            - generic [ref=f8e132]: QU
+            - generic [ref=f8e133]: Quotations
+        - listitem [ref=f8e134]:
+          - link "RE Reorder rules" [ref=f8e135] [cursor=pointer]:
+            - /url: /internal/reorder-rules
+            - generic [ref=f8e136]: RE
+            - generic [ref=f8e137]: Reorder rules
+        - listitem [ref=f8e138]:
+          - link "R Roles & permissions" [ref=f8e139] [cursor=pointer]:
+            - /url: /internal/roles-permissions
+            - generic [ref=f8e140]: R
+            - generic [ref=f8e141]: Roles & permissions
+        - listitem [ref=f8e142]:
+          - link "RE Reporting" [ref=f8e143] [cursor=pointer]:
+            - /url: /sales/reports
+            - generic [ref=f8e144]: RE
+            - generic [ref=f8e145]: Reporting
+        - listitem [ref=f8e146]:
+          - link "SL Salary slips" [ref=f8e147] [cursor=pointer]:
+            - /url: /internal/payslips
+            - generic [ref=f8e148]: SL
+            - generic [ref=f8e149]: Salary slips
+        - listitem [ref=f8e150]:
+          - link "S Sales orders" [ref=f8e151] [cursor=pointer]:
+            - /url: /sales/orders
+            - generic [ref=f8e152]: S
+            - generic [ref=f8e153]: Sales orders
+        - listitem [ref=f8e154]:
+          - link "TI Tickets" [ref=f8e155] [cursor=pointer]:
+            - /url: /internal/tickets
+            - generic [ref=f8e156]: TI
+            - generic [ref=f8e157]: Tickets
+        - listitem [ref=f8e158]:
+          - link "VI Visit reports" [ref=f8e159] [cursor=pointer]:
+            - /url: /internal/visit-reports
+            - generic [ref=f8e160]: VI
+            - generic [ref=f8e161]: Visit reports
+        - listitem [ref=f8e162]:
+          - link "SE Settings" [ref=f8e163] [cursor=pointer]:
+            - /url: /internal/settings
+            - generic [ref=f8e164]: SE
+            - generic [ref=f8e165]: Settings
+        - listitem [aria-hidden] [ref=f8e166]
+        - listitem [ref=f8e167]:
+          - button "SO Sign out" [ref=f8e168] [cursor=pointer]:
+            - generic [ref=f8e169]: SO
+            - generic [ref=f8e170]: Sign out
+    - generic [ref=f8e172]:
+      - generic [ref=f8e173]:
+        - generic [ref=f8e174]: Workspace / Internal operations / dispatch
+        - generic [ref=f8e176]:
+          - generic [ref=f8e177]:
+            - textbox "Search" [ref=f8e181]:
+              - /placeholder: Search anything?
+            - button "Search submit" [ref=f8e182]: Go
+          - button "Notifications" [ref=f8e183]
+          - generic [ref=f8e186]:
+            - generic [ref=f8e187]: AM
+            - generic [ref=f8e188]:
+              - generic [ref=f8e189]: Arjun Mehta
+              - text: Admin
+          - button "Sign out" [ref=f8e190]
+      - generic [ref=f8e192]:
+        - generic [ref=f8e193]: Internal operations / dispatch
+        - heading "Move product forward." [level=1] [ref=f8e194]
+        - paragraph [ref=f8e195]: Review approved orders, record dispatch dates, and keep dealer status progression current.
+        - button "Know more" [ref=f8e197]:
+          - text: Know more
+          - generic [aria-hidden] [ref=f8e198]: ▾
+      - generic [ref=f8e199]:
+        - region "Dispatch workflow" [ref=f8e200]:
+          - generic [ref=f8e201]:
+            - paragraph [ref=f8e202]: 1 Review approved orders
+            - paragraph [ref=f8e203]: Check the dealer, amount and PDF before moving the order.
+          - generic [ref=f8e204]:
+            - paragraph [ref=f8e205]: 2 Mark dispatched
+            - paragraph [ref=f8e206]: Record the dispatch in one primary action on the chosen order.
+          - generic [ref=f8e207]:
+            - paragraph [ref=f8e208]: 3 Check history
+            - paragraph [ref=f8e209]: Look up dispatched orders by date and tracking note.
+        - generic [ref=f8e210]:
+          - generic [ref=f8e211]:
+            - paragraph [ref=f8e212]: Dispatch queue
+            - paragraph [ref=f8e213]: "06"
+            - paragraph [ref=f8e214]: Approved and ready
+          - generic [ref=f8e215]:
+            - paragraph [ref=f8e216]: Dispatched
+            - paragraph [ref=f8e217]: "00"
+            - paragraph [ref=f8e218]: Visible dispatched orders
+        - generic [ref=f8e220]:
+          - generic [ref=f8e221]:
+            - generic [ref=f8e222]:
+              - paragraph [ref=f8e223]: QSA control panel
+              - heading "Ready to dispatch" [level=2] [ref=f8e224]
+            - paragraph [ref=f8e225]: "Queue: only approved orders appear here. Mark dispatched is the single primary action; PDF links stay secondary."
+          - generic [ref=f8e227]:
+            - generic [ref=f8e228]:
+              - generic [ref=f8e229]:
+                - generic [ref=f8e230]:
+                  - paragraph [ref=f8e231]: Coastal Agri Enterprises
+                  - paragraph [ref=f8e232]: Created 7 Nov 2026 · ₹35,000
+                - generic [ref=f8e233]: Approved
+              - generic [ref=f8e234]:
+                - link "View PDF" [ref=f8e235] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/0cdc60f6-c260-47d8-9523-8039217dcda4
+                - link "Download PDF" [ref=f8e236] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/0cdc60f6-c260-47d8-9523-8039217dcda4?download=1
+              - generic [ref=f8e238]:
+                - button "Mark dispatched" [ref=f8e239]
+                - group [ref=f8e241]:
+                  - generic "Dispatch note" [ref=f8e242] [cursor=pointer]:
+                    - text: Dispatch note
+                    - generic [aria-hidden] [ref=f8e243]: ▾
+            - generic [ref=f8e244]:
+              - generic [ref=f8e245]:
+                - generic [ref=f8e246]:
+                  - paragraph [ref=f8e247]: GreenFields Agro
+                  - paragraph [ref=f8e248]: Created 6 Nov 2026 · ₹5,000
+                - generic [ref=f8e249]: Approved
+              - generic [ref=f8e250]:
+                - link "View PDF" [ref=f8e251] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/c580d0af-81cd-40b4-a11b-0c6948abbf84
+                - link "Download PDF" [ref=f8e252] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/c580d0af-81cd-40b4-a11b-0c6948abbf84?download=1
+              - generic [ref=f8e254]:
+                - button "Mark dispatched" [ref=f8e255]
+                - group [ref=f8e257]:
+                  - generic "Dispatch note" [ref=f8e258] [cursor=pointer]:
+                    - text: Dispatch note
+                    - generic [aria-hidden] [ref=f8e259]: ▾
+            - generic [ref=f8e260]:
+              - generic [ref=f8e261]:
+                - generic [ref=f8e262]:
+                  - paragraph [ref=f8e263]: GreenFields Agro
+                  - paragraph [ref=f8e264]: Created 6 Nov 2026 · ₹5,000
+                - generic [ref=f8e265]: Approved
+              - generic [ref=f8e266]:
+                - link "View PDF" [ref=f8e267] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/d2ee83bd-aed9-44c7-b575-b5452f58bf98
+                - link "Download PDF" [ref=f8e268] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/d2ee83bd-aed9-44c7-b575-b5452f58bf98?download=1
+              - generic [ref=f8e270]:
+                - button "Mark dispatched" [ref=f8e271]
+                - group [ref=f8e273]:
+                  - generic "Dispatch note" [ref=f8e274] [cursor=pointer]:
+                    - text: Dispatch note
+                    - generic [aria-hidden] [ref=f8e275]: ▾
+            - generic [ref=f8e276]:
+              - generic [ref=f8e277]:
+                - generic [ref=f8e278]:
+                  - paragraph [ref=f8e279]: GreenFields Agro
+                  - paragraph [ref=f8e280]: Created 6 Nov 2026 · ₹24,000
+                - generic [ref=f8e281]: Approved
+              - generic [ref=f8e282]:
+                - link "View PDF" [ref=f8e283] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/50000000-0000-4000-8000-000000000001
+                - link "Download PDF" [ref=f8e284] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/50000000-0000-4000-8000-000000000001?download=1
+              - generic [ref=f8e286]:
+                - button "Mark dispatched" [ref=f8e287]
+                - group [ref=f8e289]:
+                  - generic "Dispatch note" [ref=f8e290] [cursor=pointer]:
+                    - text: Dispatch note
+                    - generic [aria-hidden] [ref=f8e291]: ▾
+            - generic [ref=f8e292]:
+              - generic [ref=f8e293]:
+                - generic [ref=f8e294]:
+                  - paragraph [ref=f8e295]: Highland Feeds
+                  - paragraph [ref=f8e296]: Created 30 Sept 2026 · ₹26,023.05
+                - generic [ref=f8e297]: Approved
+              - generic [ref=f8e298]:
+                - link "View PDF" [ref=f8e299] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/f315753b-35c0-44df-bc77-e77396cc6554
+                - link "Download PDF" [ref=f8e300] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/f315753b-35c0-44df-bc77-e77396cc6554?download=1
+              - generic [ref=f8e302]:
+                - button "Mark dispatched" [ref=f8e303]
+                - group [ref=f8e305]:
+                  - generic "Dispatch note" [ref=f8e306] [cursor=pointer]:
+                    - text: Dispatch note
+                    - generic [aria-hidden] [ref=f8e307]: ▾
+            - generic [ref=f8e308]:
+              - generic [ref=f8e309]:
+                - generic [ref=f8e310]:
+                  - paragraph [ref=f8e311]: Highland Feeds
+                  - paragraph [ref=f8e312]: Created 14 Sept 2026 · ₹23,386.89
+                - generic [ref=f8e313]: Approved
+              - generic [ref=f8e314]:
+                - link "View PDF" [ref=f8e315] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/05803d65-e658-41b5-b8a0-d6796d2ec656
+                - link "Download PDF" [ref=f8e316] [cursor=pointer]:
+                  - /url: /api/documents/sales-order/05803d65-e658-41b5-b8a0-d6796d2ec656?download=1
+              - generic [ref=f8e318]:
+                - button "Mark dispatched" [ref=f8e319]
+                - group [ref=f8e321]:
+                  - generic "Dispatch note" [ref=f8e322] [cursor=pointer]:
+                    - text: Dispatch note
+                    - generic [aria-hidden] [ref=f8e323]: ▾
+        - generic [ref=f8e325]:
+          - generic [ref=f8e326]:
+            - generic [ref=f8e327]:
+              - paragraph [ref=f8e328]: QSA control panel
+              - heading "Dispatched history" [level=2] [ref=f8e329]
+            - paragraph [ref=f8e330]: "History: recent delivery records, dates and tracking notes."
+          - paragraph [ref=f8e332]: No dispatched orders yet.
+    - button "Open ERP assistant" [ref=f8e333]
+  - button "Open Next.js Dev Tools" [ref=f8e341] [cursor=pointer]

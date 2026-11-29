@@ -8,6 +8,15 @@ import { formatDate, formatNumber } from "../../../lib/format";
 
 const roles = ["admin", "production_manager"] as const;
 
+function StepHeading({ label, purpose }: { label: string; purpose: string }) {
+  return (
+    <div className="mb-4">
+      <h2 className="text-lg font-semibold tracking-[-0.03em] text-[#27312d]">{label}</h2>
+      <p className="mt-1 text-sm text-[#718075]">{purpose}</p>
+    </div>
+  );
+}
+
 export default async function ProductionPage() {
   const profile = await requireProfile(roles);
   const [products, rawMaterials, summary, runs] = await Promise.all([
@@ -19,6 +28,7 @@ export default async function ProductionPage() {
   const totalOutput = summary.reduce((sum, row) => sum + Number(row.total_output), 0);
   const totalRaw = summary.reduce((sum, row) => sum + Number(row.total_raw_material_input), 0);
   const averageYield = totalRaw ? totalOutput / totalRaw : 0;
+  const hasSellableProduct = products.some((product) => product.is_sellable);
 
   return (
     <PortalShell
@@ -38,10 +48,20 @@ export default async function ProductionPage() {
         <MetricCard detail="Finished goods produced" label="Total output" value={formatNumber(totalOutput)} />
         <MetricCard detail="Output divided by raw input" label="Average yield" value={averageYield ? averageYield.toFixed(3) : "—"} />
       </section>
-      <div className="mt-6 grid gap-6 lg:grid-cols-[0.85fr_1.15fr]">
+
+      <section className="mt-8">
+        <StepHeading label="1 Record the run" purpose="Log the finished output and the raw materials this run consumed." />
         <DataPanel description="Saving a run consumes raw materials; passed QC also creates finished-goods stock-in." title="Record production run">
-          <ProductionRunForm products={products} rawMaterials={rawMaterials} />
+          {hasSellableProduct ? (
+            <ProductionRunForm products={products} rawMaterials={rawMaterials} />
+          ) : (
+            <EmptyState message="Add a sellable product first, then come back to record a production run." />
+          )}
         </DataPanel>
+      </section>
+
+      <section className="mt-8">
+        <StepHeading label="2 Check the yield" purpose="Compare output with raw input to see how the run converted." />
         <DataPanel description="Output, raw-material input, and yield by run date and product." title="Yield report">
           {summary.length ? (
             <div className="overflow-x-auto">
@@ -73,12 +93,14 @@ export default async function ProductionPage() {
             <EmptyState message="No production summary visible." />
           )}
         </DataPanel>
-      </div>
-      <div className="mt-6">
+      </section>
+
+      <section className="mt-8">
+        <StepHeading label="3 Record the QC verdict" purpose="Decide pass or fail for a pending run here or on the Quality page." />
         <DataPanel description="Only admin or original run creator can update QC fields." title="Update QC status">
           <ProductionQcActions currentUserId={profile.id} role={profile.role} runs={runs} />
         </DataPanel>
-      </div>
+      </section>
     </PortalShell>
   );
 }

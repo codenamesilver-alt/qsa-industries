@@ -1,0 +1,154 @@
+- generic [active] [ref=f16e1]:
+  - main [ref=f16e2]:
+    - navigation "Main navigation" [ref=f16e3]:
+      - list [ref=f16e4]:
+        - listitem [ref=f16e5]:
+          - link "Q QSA ERP" [ref=f16e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f16e7]: Q
+            - generic [ref=f16e8]: QSA ERP
+        - listitem [aria-hidden] [ref=f16e9]
+        - listitem [ref=f16e10]:
+          - link "DH Dashboard" [ref=f16e11] [cursor=pointer]:
+            - /url: /internal
+            - generic [ref=f16e12]: DH
+            - generic [ref=f16e13]: Dashboard
+        - listitem [ref=f16e14]:
+          - link "FI Finance" [ref=f16e15] [cursor=pointer]:
+            - /url: /internal/finance
+            - generic [ref=f16e16]: FI
+            - generic [ref=f16e17]: Finance
+        - listitem [ref=f16e18]:
+          - link "OR Organization" [ref=f16e19] [cursor=pointer]:
+            - /url: /internal/org-chart
+            - generic [ref=f16e20]: OR
+            - generic [ref=f16e21]: Organization
+        - listitem [ref=f16e22]:
+          - link "PI Purchasing" [ref=f16e23] [cursor=pointer]:
+            - /url: /internal/purchasing
+            - generic [ref=f16e24]: PI
+            - generic [ref=f16e25]: Purchasing
+        - listitem [ref=f16e26]:
+          - link "RE Reporting" [ref=f16e27] [cursor=pointer]:
+            - /url: /sales/reports
+            - generic [ref=f16e28]: RE
+            - generic [ref=f16e29]: Reporting
+        - listitem [aria-hidden] [ref=f16e30]
+        - listitem [ref=f16e31]:
+          - button "SO Sign out" [ref=f16e32] [cursor=pointer]:
+            - generic [ref=f16e33]: SO
+            - generic [ref=f16e34]: Sign out
+    - generic [ref=f16e36]:
+      - generic [ref=f16e37]:
+        - generic [ref=f16e38]: Workspace / Internal operations / purchasing
+        - generic [ref=f16e40]:
+          - generic [ref=f16e41]:
+            - textbox "Search" [ref=f16e45]:
+              - /placeholder: Search anything?
+            - button "Search submit" [ref=f16e46]: Go
+          - button "Notifications" [ref=f16e47]
+          - generic [ref=f16e50]:
+            - generic [ref=f16e51]: FF
+            - generic [ref=f16e52]:
+              - generic [ref=f16e53]: Farah Finance
+              - text: Finance
+          - button "Sign out" [ref=f16e54]
+      - generic [ref=f16e56]:
+        - generic [ref=f16e57]: Internal operations / purchasing
+        - heading "Buy what production will ask for." [level=1] [ref=f16e58]
+        - paragraph [ref=f16e59]: Raise purchase orders against raw materials and receive stock against them, so production never has to guess what is on the way.
+        - button "Know more" [ref=f16e61]:
+          - text: Know more
+          - generic [aria-hidden] [ref=f16e62]: ▾
+      - generic [ref=f16e63]:
+        - generic [ref=f16e64]:
+          - generic [ref=f16e65]:
+            - paragraph [ref=f16e66]: Open orders
+            - paragraph [ref=f16e67]: "06"
+            - paragraph [ref=f16e68]: Raised and not yet complete
+          - generic [ref=f16e69]:
+            - paragraph [ref=f16e70]: Awaiting receipt
+            - paragraph [ref=f16e71]: "04"
+            - paragraph [ref=f16e72]: Ordered or partly received
+          - generic [ref=f16e73]:
+            - paragraph [ref=f16e74]: Committed
+            - paragraph [ref=f16e75]: ₹2,66,413.87
+            - paragraph [ref=f16e76]: Value of open orders
+        - generic [ref=f16e77]:
+          - paragraph [ref=f16e78]: Read-only view
+          - paragraph [ref=f16e79]: Creating purchase orders, receiving delivery and adding supplier bills are limited to admin and inventory manager. Your role can review all four steps and their outputs, but the write forms are not available here.
+        - generic [ref=f16e80]:
+          - heading [level=2] [ref=f16e82]:
+            - button "QSA control panel 1 Create purchase order Raw materials only, with supplier and expected date." [ref=f16e83]:
+              - generic [ref=f16e84]:
+                - generic [ref=f16e85]: QSA control panel
+                - generic [ref=f16e86]: 1 Create purchase order
+                - generic [ref=f16e87]: Raw materials only, with supplier and expected date.
+              - generic [aria-hidden] [ref=f16e89]: ▾
+          - generic [ref=f16e90]:
+            - heading [level=2] [ref=f16e91]:
+              - button "QSA control panel 2 Receive delivery Post into stock, full or part, for one order at a time. Search, then open the order you are receiving against. 4 waiting" [expanded] [ref=f16e92]:
+                - generic [ref=f16e93]:
+                  - generic [ref=f16e94]: QSA control panel
+                  - generic [ref=f16e95]: 2 Receive delivery
+                  - generic [ref=f16e96]: Post into stock, full or part, for one order at a time. Search, then open the order you are receiving against.
+                - generic [ref=f16e97]:
+                  - generic [ref=f16e98]: 4 waiting
+                  - generic [aria-hidden] [ref=f16e99]: ▾
+            - generic [ref=f16e101]:
+              - generic [ref=f16e103]:
+                - generic [ref=f16e104]:
+                  - generic [ref=f16e105]: Search purchase orders awaiting receipt
+                  - searchbox "Search purchase orders awaiting receipt" [ref=f16e106]
+                - paragraph [ref=f16e107]: 4 records
+              - list [ref=f16e108]:
+                - listitem [ref=f16e109]:
+                  - button "PO-2026-001 Agri Supplies Ltd · ordered 6 Nov 2026 Ordered" [ref=f16e110]:
+                    - generic [ref=f16e111]:
+                      - generic [ref=f16e112]: PO-2026-001
+                      - generic [ref=f16e113]: Agri Supplies Ltd · ordered 6 Nov 2026
+                    - generic [ref=f16e114]:
+                      - generic [ref=f16e115]: Ordered
+                      - generic [aria-hidden] [ref=f16e117]: ▾
+                - listitem [ref=f16e118]:
+                  - button "PO-2026-1004 Malabar Spice Exports · ordered 4 Nov 2026 · expected 8 Nov 2026 Ordered" [ref=f16e119]:
+                    - generic [ref=f16e120]:
+                      - generic [ref=f16e121]: PO-2026-1004
+                      - generic [ref=f16e122]: Malabar Spice Exports · ordered 4 Nov 2026 · expected 8 Nov 2026
+                    - generic [ref=f16e123]:
+                      - generic [ref=f16e124]: Ordered
+                      - generic [aria-hidden] [ref=f16e126]: ▾
+                - listitem [ref=f16e127]:
+                  - button "PO-2026-1001 Deccan Grain Traders · ordered 4 Nov 2026 · expected 8 Nov 2026 Ordered" [ref=f16e128]:
+                    - generic [ref=f16e129]:
+                      - generic [ref=f16e130]: PO-2026-1001
+                      - generic [ref=f16e131]: Deccan Grain Traders · ordered 4 Nov 2026 · expected 8 Nov 2026
+                    - generic [ref=f16e132]:
+                      - generic [ref=f16e133]: Ordered
+                      - generic [aria-hidden] [ref=f16e135]: ▾
+                - listitem [ref=f16e136]:
+                  - button "PO-2026-1003 Deccan Grain Traders · ordered 9 Oct 2026 · expected 17 Nov 2026 Ordered" [ref=f16e137]:
+                    - generic [ref=f16e138]:
+                      - generic [ref=f16e139]: PO-2026-1003
+                      - generic [ref=f16e140]: Deccan Grain Traders · ordered 9 Oct 2026 · expected 17 Nov 2026
+                    - generic [ref=f16e141]:
+                      - generic [ref=f16e142]: Ordered
+                      - generic [aria-hidden] [ref=f16e144]: ▾
+          - heading [level=2] [ref=f16e146]:
+            - button "QSA control panel 3 Add supplier bill Taxable amount, GST and total, linked to a PO where relevant." [ref=f16e147]:
+              - generic [ref=f16e148]:
+                - generic [ref=f16e149]: QSA control panel
+                - generic [ref=f16e150]: 3 Add supplier bill
+                - generic [ref=f16e151]: Taxable amount, GST and total, linked to a PO where relevant.
+              - generic [aria-hidden] [ref=f16e153]: ▾
+          - heading [level=2] [ref=f16e155]:
+            - button "QSA control panel 4 Review orders Every raised order and how much of it has arrived. 7 orders" [ref=f16e156]:
+              - generic [ref=f16e157]:
+                - generic [ref=f16e158]: QSA control panel
+                - generic [ref=f16e159]: 4 Review orders
+                - generic [ref=f16e160]: Every raised order and how much of it has arrived.
+              - generic [ref=f16e161]:
+                - generic [ref=f16e162]: 7 orders
+                - generic [aria-hidden] [ref=f16e163]: ▾
+    - button "Open ERP assistant" [ref=f16e164]
+  - button "Open Next.js Dev Tools" [ref=f16e172] [cursor=pointer]

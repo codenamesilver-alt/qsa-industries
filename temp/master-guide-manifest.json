@@ -1,0 +1,322 @@
+{
+  "screenshots": [
+    {
+      "id": "core-landing",
+      "file": "temp/master-guide-shots/core_landing.png",
+      "caption": "QSA Industries landing page and portal entry point.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-portal-chooser",
+      "file": "temp/master-guide-shots/core_portal_chooser.png",
+      "caption": "Portal chooser: internal operations, sales management, and dealer portal.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-internal-login",
+      "file": "temp/master-guide-shots/core_internal_login.png",
+      "caption": "Internal operations sign-in screen before credentials are entered.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-sales-login",
+      "file": "temp/master-guide-shots/core_sales_login.png",
+      "caption": "Sales management sign-in screen before credentials are entered.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-dealer-login",
+      "file": "temp/master-guide-shots/core_dealer_login.png",
+      "caption": "Dealer portal sign-in screen before credentials are entered.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-internal-nav-admin",
+      "file": "temp/master-guide-shots/core_internal_nav_admin.png",
+      "caption": "Signed-in navigation available to the Administrator role.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-internal-nav-finance",
+      "file": "temp/master-guide-shots/core_internal_nav_finance.png",
+      "caption": "Signed-in navigation available to the Finance role.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-internal-nav-logistics",
+      "file": "temp/master-guide-shots/core_internal_nav_logistics.png",
+      "caption": "Signed-in navigation available to the Logistics role.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-internal-nav-qc",
+      "file": "temp/master-guide-shots/core_internal_nav_qc.png",
+      "caption": "Signed-in navigation available to the Quality control role.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-sales-nav-manager",
+      "file": "temp/master-guide-shots/core_sales_nav_manager.png",
+      "caption": "Signed-in navigation available to the Sales manager role.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-sales-nav-director",
+      "file": "temp/master-guide-shots/core_sales_nav_director.png",
+      "caption": "Signed-in navigation available to the Sales director role.",
+      "section": "quick-start"
+    },
+    {
+      "id": "core-dealer-nav",
+      "file": "temp/master-guide-shots/core_dealer_nav.png",
+      "caption": "Signed-in navigation available to the Dealer role.",
+      "section": "quick-start"
+    },
+    {
+      "id": "internal-admin-users",
+      "file": "temp/master-guide-shots/internal_admin_users.png",
+      "caption": "Users and roles: create a staff login, assign a role, and edit existing accounts.",
+      "section": "role-admin"
+    },
+    {
+      "id": "internal-admin-roles",
+      "file": "temp/master-guide-shots/internal_admin_roles.png",
+      "caption": "Roles and permissions: permission matrix by designation with write/read/edit/delete/NA choices.",
+      "section": "role-admin"
+    },
+    {
+      "id": "internal-admin-modules",
+      "file": "temp/master-guide-shots/internal_admin_modules.png",
+      "caption": "Modules hub: extended modules grouped into nine categories.",
+      "section": "role-admin"
+    },
+    {
+      "id": "internal-audit",
+      "file": "temp/master-guide-shots/internal_audit.png",
+      "caption": "Audit log: recent activity with user, action, time and IP.",
+      "section": "role-admin"
+    },
+    {
+      "id": "internal-tickets",
+      "file": "temp/master-guide-shots/internal_tickets.png",
+      "caption": "Tickets and complaints: register and the form that routes a new ticket to an approver.",
+      "section": "role-admin"
+    },
+    {
+      "id": "internal-purchasing-form",
+      "file": "temp/master-guide-shots/internal_purchasing_form.png",
+      "caption": "Raise purchase order: two raw-material lines and the computed order total.",
+      "section": "role-procurement"
+    },
+    {
+      "id": "internal-purchasing-receive",
+      "file": "temp/master-guide-shots/internal_purchasing_receive.png",
+      "caption": "Receive against purchase order: one selected order with outstanding lines.",
+      "section": "role-procurement"
+    },
+    {
+      "id": "internal-po-detail",
+      "file": "temp/master-guide-shots/internal_po_detail.png",
+      "caption": "Purchase order detail with View PDF and Download PDF actions.",
+      "section": "documents"
+    },
+    {
+      "id": "internal-inventory",
+      "file": "temp/master-guide-shots/internal_inventory.png",
+      "caption": "Inventory: stock ledger and the record adjustment panel.",
+      "section": "role-procurement"
+    },
+    {
+      "id": "internal-reorder",
+      "file": "temp/master-guide-shots/internal_reorder.png",
+      "caption": "Reorder rules: configure automatic low-stock replenishment.",
+      "section": "role-procurement"
+    },
+    {
+      "id": "internal-forecast",
+      "file": "temp/master-guide-shots/internal_forecast.png",
+      "caption": "Demand forecasts: product and period forecast register.",
+      "section": "role-procurement"
+    },
+    {
+      "id": "internal-production",
+      "file": "temp/master-guide-shots/internal_production.png",
+      "caption": "Production: record a run, consume raw materials, and read the yield report.",
+      "section": "role-production"
+    },
+    {
+      "id": "internal-quality",
+      "file": "temp/master-guide-shots/internal_quality.png",
+      "caption": "Quality: a pending production run selected in the Record QC verdict form.",
+      "section": "role-production"
+    },
+    {
+      "id": "internal-assets",
+      "file": "temp/master-guide-shots/internal_assets.png",
+      "caption": "Assets and maintenance: asset register and add-asset form.",
+      "section": "role-admin"
+    },
+    {
+      "id": "sales-dashboard",
+      "file": "temp/master-guide-shots/sales_dashboard.png",
+      "caption": "Sales dashboard: role-scoped pipeline, exposure and recent order activity.",
+      "section": "role-sales"
+    },
+    {
+      "id": "sales-orders-actions",
+      "file": "temp/master-guide-shots/sales_orders_actions.png",
+      "caption": "Order queue: a pending order opened to show approve, credit override and escalation actions.",
+      "section": "role-sales"
+    },
+    {
+      "id": "sales-order-detail",
+      "file": "temp/master-guide-shots/sales_order_detail.png",
+      "caption": "Sales order document with View PDF and Download PDF actions.",
+      "section": "documents"
+    },
+    {
+      "id": "sales-reports",
+      "file": "temp/master-guide-shots/sales_reports.png",
+      "caption": "Sales reports with an explicit 2026 date range applied and the Excel export control visible.",
+      "section": "role-sales"
+    },
+    {
+      "id": "sales-team",
+      "file": "temp/master-guide-shots/sales_team.png",
+      "caption": "Current limitation: no active sales reps are attached to the manager's team in the seeded data, so the dealer reassignment form is replaced by an empty-team message.",
+      "section": "role-sales"
+    },
+    {
+      "id": "sales-orders-queue",
+      "file": "temp/master-guide-shots/sales_orders_queue.png",
+      "caption": "Current limitation: no seeded order is in Pending director approval, so the director decision state cannot be shown from live data; this is the empty director queue.",
+      "section": "role-sales"
+    },
+    {
+      "id": "dealer-dashboard",
+      "file": "temp/master-guide-shots/dealer_dashboard.png",
+      "caption": "Dealer dashboard: order status, open orders and catalog entry point.",
+      "section": "role-dealer"
+    },
+    {
+      "id": "dealer-catalog-empty",
+      "file": "temp/master-guide-shots/dealer_catalog_empty.png",
+      "caption": "Current limitation: the dealer catalog loader returns an empty list, so the live product catalog and checkout form are not available in this build.",
+      "section": "role-dealer"
+    },
+    {
+      "id": "dealer-orders",
+      "file": "temp/master-guide-shots/dealer_orders.png",
+      "caption": "Dealer order history: one expanded order with status badges, lines and document links.",
+      "section": "role-dealer"
+    },
+    {
+      "id": "logistics-dispatch",
+      "file": "temp/master-guide-shots/logistics_dispatch.png",
+      "caption": "Dispatch queue: an approved order with the Mark dispatched action.",
+      "section": "role-logistics"
+    },
+    {
+      "id": "logistics-delivery-empty",
+      "file": "temp/master-guide-shots/logistics_delivery_empty.png",
+      "caption": "Current limitation: the delivery-board loader returns an empty list, so in-transit and delivered consignments cannot be confirmed from this build.",
+      "section": "role-logistics"
+    },
+    {
+      "id": "crm-leads",
+      "file": "temp/master-guide-shots/crm_leads.png",
+      "caption": "Lead register and add-lead form. There is no lead-to-opportunity conversion action in this screen.",
+      "section": "crm"
+    },
+    {
+      "id": "crm-opportunities",
+      "file": "temp/master-guide-shots/crm_opportunities.png",
+      "caption": "Opportunity pipeline and add-opportunity form.",
+      "section": "crm"
+    },
+    {
+      "id": "crm-quotations",
+      "file": "temp/master-guide-shots/crm_quotations.png",
+      "caption": "Quotation register and create-quotation form. There is no quote-to-order action in this screen.",
+      "section": "crm"
+    },
+    {
+      "id": "finance-hub",
+      "file": "temp/master-guide-shots/finance_hub.png",
+      "caption": "Finance hub: dispatch-to-invoice queue, invoice register, ageing, credit exposure, expense totals, and the Tally CSV export.",
+      "section": "role-finance"
+    },
+    {
+      "id": "finance-invoice-register",
+      "file": "temp/master-guide-shots/finance_invoice_register.png",
+      "caption": "Invoice register: an expanded invoice with document links and the partial-payment form; no payment is submitted.",
+      "section": "role-finance"
+    },
+    {
+      "id": "finance-invoice-detail",
+      "file": "temp/master-guide-shots/finance_invoice_detail.png",
+      "caption": "Invoice document detail: GST line items, totals, and View PDF / Download PDF actions.",
+      "section": "documents"
+    },
+    {
+      "id": "finance-credit-notes",
+      "file": "temp/master-guide-shots/finance_credit_notes.png",
+      "caption": "Credit / debit notes: note register with document links and the create-note form for credit or debit adjustments.",
+      "section": "role-finance"
+    },
+    {
+      "id": "finance-payroll",
+      "file": "temp/master-guide-shots/finance_payroll.png",
+      "caption": "Payroll: the run register with a View / generate link per run and the create-run form.",
+      "section": "role-finance"
+    },
+    {
+      "id": "finance-payslips",
+      "file": "temp/master-guide-shots/finance_payslips.png",
+      "caption": "Salary slips: a seeded payroll run with its slips and the run-scoped generate button. The button is shown but not pressed, so no slips are deleted or regenerated.",
+      "section": "role-finance"
+    },
+    {
+      "id": "finance-bank",
+      "file": "temp/master-guide-shots/finance_bank.png",
+      "caption": "Bank accounts: account register and the add-bank-account form.",
+      "section": "role-finance"
+    },
+    {
+      "id": "finance-bank-statements",
+      "file": "temp/master-guide-shots/finance_bank_statements.png",
+      "caption": "Bank statements: reconciliation entries and the add-entry form.",
+      "section": "role-finance"
+    },
+    {
+      "id": "finance-periods",
+      "file": "temp/master-guide-shots/finance_periods.png",
+      "caption": "Financial periods: period register with the close flag and the create-period form.",
+      "section": "role-finance"
+    },
+    {
+      "id": "finance-settings",
+      "file": "temp/master-guide-shots/finance_settings.png",
+      "caption": "Settings (administrator): ageing and credit thresholds, Tally export, portal links, and the module selector.",
+      "section": "role-finance"
+    },
+    {
+      "id": "people-employees",
+      "file": "temp/master-guide-shots/people_employees.png",
+      "caption": "Employees: employee register and the full onboarding form.",
+      "section": "role-people"
+    },
+    {
+      "id": "people-attendance",
+      "file": "temp/master-guide-shots/people_attendance.png",
+      "caption": "Attendance: daily attendance register and the mark-attendance form.",
+      "section": "role-people"
+    },
+    {
+      "id": "people-leave",
+      "file": "temp/master-guide-shots/people_leave.png",
+      "caption": "Leave requests: leave register and the apply-for-leave form.",
+      "section": "role-people"
+    }
+  ]
+}

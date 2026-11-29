@@ -17,6 +17,15 @@ const qcTone = (status: string) => {
   return "border-[#f0cf86] bg-[#fff7df] text-[#8b6412]";
 };
 
+function StepHeading({ label, purpose }: { label: string; purpose: string }) {
+  return (
+    <div className="mb-4">
+      <h2 className="text-lg font-semibold tracking-[-0.03em] text-[#27312d]">{label}</h2>
+      <p className="mt-1 text-sm text-[#718075]">{purpose}</p>
+    </div>
+  );
+}
+
 export default async function QualityPage() {
   const profile = await requireProfile(roles);
   const [runs, rawMaterials] = await Promise.all([getProductionRuns(), getRawMaterials()]);
@@ -25,6 +34,8 @@ export default async function QualityPage() {
   const failed = runs.filter((run) => run.qc_status === "failed");
   const decided = runs.filter((run) => run.qc_status !== "pending");
   const passRate = decided.length ? Math.round((passed.length / decided.length) * 100) : null;
+  // UI ordering only: pending runs come first; metrics still use every visible run.
+  const orderedRuns = [...runs].sort((a, b) => Number(b.qc_status === "pending") - Number(a.qc_status === "pending"));
 
   return (
     <PortalShell
@@ -49,18 +60,21 @@ export default async function QualityPage() {
         />
       </section>
 
-      <div className="mt-6">
+      <section className="mt-8">
+        <StepHeading label="1 Pick a pending run" purpose="Start with a run that still needs a verdict, pending first." />
+        <StepHeading label="2 Decide pass or fail" purpose="Choose the outcome; notes are required only when a run fails." />
         <DataPanel
           description="Pick a run and record its verdict. A failed verdict requires notes, and a decided run cannot be reopened."
           title="Record QC verdict"
         >
           <ProductionQcActions currentUserId={profile.id} role={profile.role} runs={runs} />
         </DataPanel>
-      </div>
+      </section>
 
-      <div className="mt-6">
-        <DataPanel description="Every run visible to your role, newest first." title="Quality queue">
-          {runs.length ? (
+      <section className="mt-8">
+        <StepHeading label="3 Review the queue" purpose="Check each run, its output, verdict and notes after you decide." />
+        <DataPanel description="Every run visible to your role, pending first and newest first within each group." title="Quality queue">
+          {orderedRuns.length ? (
             <div className="overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead className="border-b border-[#e8ede6] text-xs uppercase tracking-[0.16em] text-[#819083]">
@@ -72,7 +86,7 @@ export default async function QualityPage() {
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#e8ede6]">
-                  {runs.map((run) => (
+                  {orderedRuns.map((run) => (
                     <tr key={run.id}>
                       <td className="py-4 pr-4">
                         <p className="font-semibold">{run.products?.name ?? "Product"}</p>
@@ -96,7 +110,7 @@ export default async function QualityPage() {
             <EmptyState message="No production runs are visible to your role." />
           )}
         </DataPanel>
-      </div>
+      </section>
 
       <div className="mt-6">
         <DataPanel

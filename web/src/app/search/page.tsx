@@ -37,7 +37,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
     <PortalShell description="Search across the entire ERP: products, dealers, staff, orders, invoices, purchase orders, tickets, leads and more." eyebrow="Search" highlights={["Type a name, number, SKU, region or phone to find anything."]} profile={profile} title="Search">
       <form action="/search" className="mb-6 flex gap-2" method="get">
         <input className="flex-1 rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm outline-none focus:border-[#6f8c3b] focus:ring-4 focus:ring-[#d8f35b]/40" name="q" placeholder="Search anything…" type="text" defaultValue={q} />
-        <button className="rounded-2xl bg-[#15221b] px-5 py-3 text-sm font-bold text-[#d8f35b]" type="submit">Search</button>
+        <button className="rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-5 py-3 text-sm font-bold " type="submit">Search</button>
       </form>
 
       {!q ? (

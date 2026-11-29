@@ -41,7 +41,7 @@ export default async function UnauthorizedPage() {
 
         <div className="mt-10 flex flex-wrap items-center gap-4">
           <Link
-            className="rounded-2xl bg-[#15221b] px-6 py-3 text-sm font-bold text-[#d8f35b] transition hover:bg-[#263a2d]"
+            className="rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-6 py-3 text-sm font-bold  transition hover:bg-white/75"
             href={home}
           >
             {profile && portal ? `Back to ${portalConfig[portal].title}` : "Go to sign in"}

@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { businessDate } from "../lib/format";
 import type { ProductRow } from "../lib/data";
+import { MoreOptions } from "./more-options";
 import { PdfHelp } from "./pdf-help";
 
 type MaterialOption = {
@@ -103,8 +104,7 @@ export function ProductionRunForm({
 
   return (
     <form className="space-y-5" onSubmit={handleSubmit}>
-      <div className="flex justify-end"><PdfHelp guide="08-production-runs" /></div>
-      <div className="grid gap-4 md:grid-cols-3">
+      <div className="grid gap-4 md:grid-cols-2">
         <label className="text-sm font-semibold text-[#334536]">
           Finished product
           <select
@@ -120,30 +120,6 @@ export function ProductionRunForm({
           </select>
         </label>
         <label className="text-sm font-semibold text-[#334536]">
-          Run date
-          <input
-            className="mt-2 w-full rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm font-normal"
-            onChange={(event) => setRunDate(event.target.value)}
-            required
-            type="date"
-            value={runDate}
-          />
-        </label>
-        <label className="text-sm font-semibold text-[#334536]">
-          Shift
-          <select
-            className="mt-2 w-full rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm font-normal"
-            onChange={(event) => setShift(event.target.value)}
-            value={shift}
-          >
-            <option value="morning">Morning</option>
-            <option value="evening">Evening</option>
-            <option value="night">Night</option>
-          </select>
-        </label>
-      </div>
-      <div className="grid gap-4 md:grid-cols-2">
-        <label className="text-sm font-semibold text-[#334536]">
           Output quantity
           <input
             className="mt-2 w-full rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm font-normal"
@@ -155,28 +131,34 @@ export function ProductionRunForm({
             value={quantity}
           />
         </label>
-        <label className="text-sm font-semibold text-[#334536]">
-          QC status
-          <select
-            className="mt-2 w-full rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm font-normal"
-            onChange={(event) => setQcStatus(event.target.value)}
-            value={qcStatus}
-          >
-            <option value="pending">Pending</option>
-            <option value="passed">Passed</option>
-            <option value="failed">Failed</option>
-          </select>
-        </label>
       </div>
-      <label className="block text-sm font-semibold text-[#334536]">
-        QC notes
-        <textarea
-          className="mt-2 min-h-24 w-full rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm font-normal"
-           onChange={(event) => setQcNotes(event.target.value)}
-           required={qcStatus === "failed"}
-           value={qcNotes}
-        />
-      </label>
+      <div className="rounded-2xl border border-[#dfe6dc] bg-white/60 p-4">
+        <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#819083]">Run details</p>
+        <div className="mt-3 grid gap-4 sm:grid-cols-2">
+          <label className="text-sm font-semibold text-[#334536]">
+            Run date
+            <input
+              className="mt-2 w-full rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm font-normal"
+              onChange={(event) => setRunDate(event.target.value)}
+              required
+              type="date"
+              value={runDate}
+            />
+          </label>
+          <label className="text-sm font-semibold text-[#334536]">
+            Shift
+            <select
+              className="mt-2 w-full rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm font-normal"
+              onChange={(event) => setShift(event.target.value)}
+              value={shift}
+            >
+              <option value="morning">Morning</option>
+              <option value="evening">Evening</option>
+              <option value="night">Night</option>
+            </select>
+          </label>
+        </div>
+      </div>
       <div>
         <div className="flex items-center justify-between gap-4">
           <p className="text-sm font-semibold text-[#334536]">Raw materials consumed</p>
@@ -224,12 +206,41 @@ export function ProductionRunForm({
       </div>
       {message ? <p className="rounded-2xl bg-[#eef6df] px-4 py-3 text-sm text-[#4e741d]">{message}</p> : null}
       <button
-        className="rounded-2xl bg-[#15221b] px-5 py-3 text-sm font-bold text-[#d8f35b] disabled:cursor-not-allowed disabled:opacity-60"
+        className="rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-5 py-3 text-sm font-bold  disabled:cursor-not-allowed disabled:opacity-60"
          disabled={loading || !productId || !quantity || !hasValidMaterials || (qcStatus === "failed" && !qcNotes.trim())}
         type="submit"
       >
         {loading ? "Saving…" : "Record production run"}
       </button>
+      <p className="text-xs text-[#819083]">QC stays Pending unless you open More options.</p>
+      <MoreOptions label="More options">
+        <div className="space-y-4">
+          <label className="block text-sm font-semibold text-[#334536]">
+            QC status
+            <select
+              className="mt-2 w-full rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm font-normal"
+              onChange={(event) => setQcStatus(event.target.value)}
+              value={qcStatus}
+            >
+              <option value="pending">Pending</option>
+              <option value="passed">Passed</option>
+              <option value="failed">Failed</option>
+            </select>
+          </label>
+          {qcStatus === "failed" ? (
+            <label className="block text-sm font-semibold text-[#334536]">
+              QC notes (required for Failed)
+              <textarea
+                className="mt-2 min-h-24 w-full rounded-2xl border border-[#d6e1ce] bg-white px-4 py-3 text-sm font-normal"
+                onChange={(event) => setQcNotes(event.target.value)}
+                required
+                value={qcNotes}
+              />
+            </label>
+          ) : null}
+          <PdfHelp guide="08-production-runs" />
+        </div>
+      </MoreOptions>
     </form>
   );
 }

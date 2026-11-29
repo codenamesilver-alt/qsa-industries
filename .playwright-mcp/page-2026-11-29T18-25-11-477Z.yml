@@ -1,0 +1,321 @@
+- generic [active] [ref=f12e1]:
+  - main [ref=f12e2]:
+    - navigation "Main navigation" [ref=f12e3]:
+      - list [ref=f12e4]:
+        - listitem [ref=f12e5]:
+          - link "Q QSA ERP" [ref=f12e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f12e7]: Q
+            - generic [ref=f12e8]: QSA ERP
+        - listitem [aria-hidden] [ref=f12e9]
+        - listitem [ref=f12e10]:
+          - link "DH Dashboard" [ref=f12e11] [cursor=pointer]:
+            - /url: /internal
+            - generic [ref=f12e12]: DH
+            - generic [ref=f12e13]: Dashboard
+        - listitem [ref=f12e14]:
+          - link "AE Assets" [ref=f12e15] [cursor=pointer]:
+            - /url: /internal/assets
+            - generic [ref=f12e16]: AE
+            - generic [ref=f12e17]: Assets
+        - listitem [ref=f12e18]:
+          - link "AT Attendance" [ref=f12e19] [cursor=pointer]:
+            - /url: /internal/attendance
+            - generic [ref=f12e20]: AT
+            - generic [ref=f12e21]: Attendance
+        - listitem [ref=f12e22]:
+          - link "AU Audit log" [ref=f12e23] [cursor=pointer]:
+            - /url: /internal/audit
+            - generic [ref=f12e24]: AU
+            - generic [ref=f12e25]: Audit log
+        - listitem [ref=f12e26]:
+          - link "BA Bank accounts" [ref=f12e27] [cursor=pointer]:
+            - /url: /internal/bank
+            - generic [ref=f12e28]: BA
+            - generic [ref=f12e29]: Bank accounts
+        - listitem [ref=f12e30]:
+          - link "BT Bank statements" [ref=f12e31] [cursor=pointer]:
+            - /url: /internal/bank-statements
+            - generic [ref=f12e32]: BT
+            - generic [ref=f12e33]: Bank statements
+        - listitem [ref=f12e34]:
+          - link "CO Communications" [ref=f12e35] [cursor=pointer]:
+            - /url: /internal/communications
+            - generic [ref=f12e36]: CO
+            - generic [ref=f12e37]: Communications
+        - listitem [ref=f12e38]:
+          - link "CR Credit notes" [ref=f12e39] [cursor=pointer]:
+            - /url: /internal/credit-notes
+            - generic [ref=f12e40]: CR
+            - generic [ref=f12e41]: Credit notes
+        - listitem [ref=f12e42]:
+          - link "DE Dealer onboarding" [ref=f12e43] [cursor=pointer]:
+            - /url: /internal/admin/dealers
+            - generic [ref=f12e44]: DE
+            - generic [ref=f12e45]: Dealer onboarding
+        - listitem [ref=f12e46]:
+          - link "DT Demand forecasts" [ref=f12e47] [cursor=pointer]:
+            - /url: /internal/demand-forecasts
+            - generic [ref=f12e48]: DT
+            - generic [ref=f12e49]: Demand forecasts
+        - listitem [ref=f12e50]:
+          - link "DE Departments" [ref=f12e51] [cursor=pointer]:
+            - /url: /internal/departments
+            - generic [ref=f12e52]: DE
+            - generic [ref=f12e53]: Departments
+        - listitem [ref=f12e54]:
+          - link "DE Delivery board" [ref=f12e55] [cursor=pointer]:
+            - /url: /internal/delivery
+            - generic [ref=f12e56]: DE
+            - generic [ref=f12e57]: Delivery board
+        - listitem [ref=f12e58]:
+          - link "DE Delivery tracking" [ref=f12e59] [cursor=pointer]:
+            - /url: /internal/delivery-tracking
+            - generic [ref=f12e60]: DE
+            - generic [ref=f12e61]: Delivery tracking
+        - listitem [ref=f12e62]:
+          - link "DI Designations" [ref=f12e63] [cursor=pointer]:
+            - /url: /internal/designations
+            - generic [ref=f12e64]: DI
+            - generic [ref=f12e65]: Designations
+        - listitem [ref=f12e66]:
+          - link "DC Discount schemes" [ref=f12e67] [cursor=pointer]:
+            - /url: /internal/discount-schemes
+            - generic [ref=f12e68]: DC
+            - generic [ref=f12e69]: Discount schemes
+        - listitem [ref=f12e70]:
+          - link "DP Dispatch queue" [ref=f12e71] [cursor=pointer]:
+            - /url: /internal/orders
+            - generic [ref=f12e72]: DP
+            - generic [ref=f12e73]: Dispatch queue
+        - listitem [ref=f12e74]:
+          - link "EM Employees" [ref=f12e75] [cursor=pointer]:
+            - /url: /internal/employees
+            - generic [ref=f12e76]: EM
+            - generic [ref=f12e77]: Employees
+        - listitem [ref=f12e78]:
+          - link "FI Finance" [ref=f12e79] [cursor=pointer]:
+            - /url: /internal/finance
+            - generic [ref=f12e80]: FI
+            - generic [ref=f12e81]: Finance
+        - listitem [ref=f12e82]:
+          - link "FI Financial periods" [ref=f12e83] [cursor=pointer]:
+            - /url: /internal/periods
+            - generic [ref=f12e84]: FI
+            - generic [ref=f12e85]: Financial periods
+        - listitem [ref=f12e86]:
+          - link "IN Inventory" [ref=f12e87] [cursor=pointer]:
+            - /url: /internal/inventory
+            - generic [ref=f12e88]: IN
+            - generic [ref=f12e89]: Inventory
+        - listitem [ref=f12e90]:
+          - link "LE Leads" [ref=f12e91] [cursor=pointer]:
+            - /url: /internal/leads
+            - generic [ref=f12e92]: LE
+            - generic [ref=f12e93]: Leads
+        - listitem [ref=f12e94]:
+          - link "LE Leave" [ref=f12e95] [cursor=pointer]:
+            - /url: /internal/leave
+            - generic [ref=f12e96]: LE
+            - generic [ref=f12e97]: Leave
+        - listitem [ref=f12e98]:
+          - link "M Modules hub" [ref=f12e99] [cursor=pointer]:
+            - /url: /internal/modules
+            - generic [ref=f12e100]: M
+            - generic [ref=f12e101]: Modules hub
+        - listitem [ref=f12e102]:
+          - link "NO Notifications" [ref=f12e103] [cursor=pointer]:
+            - /url: /internal/notifications
+            - generic [ref=f12e104]: "NO"
+            - generic [ref=f12e105]: Notifications
+        - listitem [ref=f12e106]:
+          - link "OP Opportunities" [ref=f12e107] [cursor=pointer]:
+            - /url: /internal/opportunities
+            - generic [ref=f12e108]: OP
+            - generic [ref=f12e109]: Opportunities
+        - listitem [ref=f12e110]:
+          - link "OR Organization" [ref=f12e111] [cursor=pointer]:
+            - /url: /internal/org-chart
+            - generic [ref=f12e112]: OR
+            - generic [ref=f12e113]: Organization
+        - listitem [ref=f12e114]:
+          - link "PA Payroll" [ref=f12e115] [cursor=pointer]:
+            - /url: /internal/payroll
+            - generic [ref=f12e116]: PA
+            - generic [ref=f12e117]: Payroll
+        - listitem [ref=f12e118]:
+          - link "PR Production" [ref=f12e119] [cursor=pointer]:
+            - /url: /internal/production
+            - generic [ref=f12e120]: PR
+            - generic [ref=f12e121]: Production
+        - listitem [ref=f12e122]:
+          - link "PI Purchasing" [ref=f12e123] [cursor=pointer]:
+            - /url: /internal/purchasing
+            - generic [ref=f12e124]: PI
+            - generic [ref=f12e125]: Purchasing
+        - listitem [ref=f12e126]:
+          - link "QU Quality" [ref=f12e127] [cursor=pointer]:
+            - /url: /internal/quality
+            - generic [ref=f12e128]: QU
+            - generic [ref=f12e129]: Quality
+        - listitem [ref=f12e130]:
+          - link "QU Quotations" [ref=f12e131] [cursor=pointer]:
+            - /url: /internal/quotations
+            - generic [ref=f12e132]: QU
+            - generic [ref=f12e133]: Quotations
+        - listitem [ref=f12e134]:
+          - link "RE Reorder rules" [ref=f12e135] [cursor=pointer]:
+            - /url: /internal/reorder-rules
+            - generic [ref=f12e136]: RE
+            - generic [ref=f12e137]: Reorder rules
+        - listitem [ref=f12e138]:
+          - link "R Roles & permissions" [ref=f12e139] [cursor=pointer]:
+            - /url: /internal/roles-permissions
+            - generic [ref=f12e140]: R
+            - generic [ref=f12e141]: Roles & permissions
+        - listitem [ref=f12e142]:
+          - link "RE Reporting" [ref=f12e143] [cursor=pointer]:
+            - /url: /sales/reports
+            - generic [ref=f12e144]: RE
+            - generic [ref=f12e145]: Reporting
+        - listitem [ref=f12e146]:
+          - link "SL Salary slips" [ref=f12e147] [cursor=pointer]:
+            - /url: /internal/payslips
+            - generic [ref=f12e148]: SL
+            - generic [ref=f12e149]: Salary slips
+        - listitem [ref=f12e150]:
+          - link "S Sales orders" [ref=f12e151] [cursor=pointer]:
+            - /url: /sales/orders
+            - generic [ref=f12e152]: S
+            - generic [ref=f12e153]: Sales orders
+        - listitem [ref=f12e154]:
+          - link "TI Tickets" [ref=f12e155] [cursor=pointer]:
+            - /url: /internal/tickets
+            - generic [ref=f12e156]: TI
+            - generic [ref=f12e157]: Tickets
+        - listitem [ref=f12e158]:
+          - link "VI Visit reports" [ref=f12e159] [cursor=pointer]:
+            - /url: /internal/visit-reports
+            - generic [ref=f12e160]: VI
+            - generic [ref=f12e161]: Visit reports
+        - listitem [ref=f12e162]:
+          - link "SE Settings" [ref=f12e163] [cursor=pointer]:
+            - /url: /internal/settings
+            - generic [ref=f12e164]: SE
+            - generic [ref=f12e165]: Settings
+        - listitem [aria-hidden] [ref=f12e166]
+        - listitem [ref=f12e167]:
+          - button "SO Sign out" [ref=f12e168] [cursor=pointer]:
+            - generic [ref=f12e169]: SO
+            - generic [ref=f12e170]: Sign out
+    - generic [ref=f12e172]:
+      - generic [ref=f12e173]:
+        - generic [ref=f12e174]: Workspace / Internal operations / purchasing
+        - generic [ref=f12e176]:
+          - generic [ref=f12e177]:
+            - textbox "Search" [ref=f12e181]:
+              - /placeholder: Search anything?
+            - button "Search submit" [ref=f12e182]: Go
+          - button "Notifications" [ref=f12e183]
+          - generic [ref=f12e186]:
+            - generic [ref=f12e187]: AM
+            - generic [ref=f12e188]:
+              - generic [ref=f12e189]: Arjun Mehta
+              - text: Admin
+          - button "Sign out" [ref=f12e190]
+      - generic [ref=f12e192]:
+        - generic [ref=f12e193]: Internal operations / purchasing
+        - heading "Buy what production will ask for." [level=1] [ref=f12e194]
+        - paragraph [ref=f12e195]: Raise purchase orders against raw materials and receive stock against them, so production never has to guess what is on the way.
+        - button "Know more" [ref=f12e197]:
+          - text: Know more
+          - generic [aria-hidden] [ref=f12e198]: ▾
+      - generic [ref=f12e199]:
+        - generic [ref=f12e200]:
+          - generic [ref=f12e201]:
+            - paragraph [ref=f12e202]: Open orders
+            - paragraph [ref=f12e203]: "06"
+            - paragraph [ref=f12e204]: Raised and not yet complete
+          - generic [ref=f12e205]:
+            - paragraph [ref=f12e206]: Awaiting receipt
+            - paragraph [ref=f12e207]: "04"
+            - paragraph [ref=f12e208]: Ordered or partly received
+          - generic [ref=f12e209]:
+            - paragraph [ref=f12e210]: Committed
+            - paragraph [ref=f12e211]: ₹2,66,413.87
+            - paragraph [ref=f12e212]: Value of open orders
+        - generic [ref=f12e213]:
+          - heading [level=2] [ref=f12e215]:
+            - button "QSA control panel 1 Create purchase order Raw materials only, with supplier and expected date." [ref=f12e216]:
+              - generic [ref=f12e217]:
+                - generic [ref=f12e218]: QSA control panel
+                - generic [ref=f12e219]: 1 Create purchase order
+                - generic [ref=f12e220]: Raw materials only, with supplier and expected date.
+              - generic [aria-hidden] [ref=f12e222]: ▾
+          - generic [ref=f12e223]:
+            - heading [level=2] [ref=f12e224]:
+              - button "QSA control panel 2 Receive delivery Post into stock, full or part, for one order at a time. Search, then open the order you are receiving against. 4 waiting" [expanded] [ref=f12e225]:
+                - generic [ref=f12e226]:
+                  - generic [ref=f12e227]: QSA control panel
+                  - generic [ref=f12e228]: 2 Receive delivery
+                  - generic [ref=f12e229]: Post into stock, full or part, for one order at a time. Search, then open the order you are receiving against.
+                - generic [ref=f12e230]:
+                  - generic [ref=f12e231]: 4 waiting
+                  - generic [aria-hidden] [ref=f12e232]: ▾
+            - generic [ref=f12e234]:
+              - generic [ref=f12e236]:
+                - generic [ref=f12e237]:
+                  - generic [ref=f12e238]: Search purchase orders awaiting receipt
+                  - searchbox "Search purchase orders awaiting receipt" [ref=f12e239]
+                - paragraph [ref=f12e240]: 4 records
+              - list [ref=f12e241]:
+                - listitem [ref=f12e242]:
+                  - button "PO-2026-001 Agri Supplies Ltd · ordered 6 Nov 2026 Ordered" [ref=f12e243]:
+                    - generic [ref=f12e244]:
+                      - generic [ref=f12e245]: PO-2026-001
+                      - generic [ref=f12e246]: Agri Supplies Ltd · ordered 6 Nov 2026
+                    - generic [ref=f12e247]:
+                      - generic [ref=f12e248]: Ordered
+                      - generic [aria-hidden] [ref=f12e250]: ▾
+                - listitem [ref=f12e251]:
+                  - button "PO-2026-1004 Malabar Spice Exports · ordered 4 Nov 2026 · expected 8 Nov 2026 Ordered" [ref=f12e252]:
+                    - generic [ref=f12e253]:
+                      - generic [ref=f12e254]: PO-2026-1004
+                      - generic [ref=f12e255]: Malabar Spice Exports · ordered 4 Nov 2026 · expected 8 Nov 2026
+                    - generic [ref=f12e256]:
+                      - generic [ref=f12e257]: Ordered
+                      - generic [aria-hidden] [ref=f12e259]: ▾
+                - listitem [ref=f12e260]:
+                  - button "PO-2026-1001 Deccan Grain Traders · ordered 4 Nov 2026 · expected 8 Nov 2026 Ordered" [ref=f12e261]:
+                    - generic [ref=f12e262]:
+                      - generic [ref=f12e263]: PO-2026-1001
+                      - generic [ref=f12e264]: Deccan Grain Traders · ordered 4 Nov 2026 · expected 8 Nov 2026
+                    - generic [ref=f12e265]:
+                      - generic [ref=f12e266]: Ordered
+                      - generic [aria-hidden] [ref=f12e268]: ▾
+                - listitem [ref=f12e269]:
+                  - button "PO-2026-1003 Deccan Grain Traders · ordered 9 Oct 2026 · expected 17 Nov 2026 Ordered" [ref=f12e270]:
+                    - generic [ref=f12e271]:
+                      - generic [ref=f12e272]: PO-2026-1003
+                      - generic [ref=f12e273]: Deccan Grain Traders · ordered 9 Oct 2026 · expected 17 Nov 2026
+                    - generic [ref=f12e274]:
+                      - generic [ref=f12e275]: Ordered
+                      - generic [aria-hidden] [ref=f12e277]: ▾
+          - heading [level=2] [ref=f12e279]:
+            - button "QSA control panel 3 Add supplier bill Taxable amount, GST and total, linked to a PO where relevant." [ref=f12e280]:
+              - generic [ref=f12e281]:
+                - generic [ref=f12e282]: QSA control panel
+                - generic [ref=f12e283]: 3 Add supplier bill
+                - generic [ref=f12e284]: Taxable amount, GST and total, linked to a PO where relevant.
+              - generic [aria-hidden] [ref=f12e286]: ▾
+          - heading [level=2] [ref=f12e288]:
+            - button "QSA control panel 4 Review orders Every raised order and how much of it has arrived. 7 orders" [ref=f12e289]:
+              - generic [ref=f12e290]:
+                - generic [ref=f12e291]: QSA control panel
+                - generic [ref=f12e292]: 4 Review orders
+                - generic [ref=f12e293]: Every raised order and how much of it has arrived.
+              - generic [ref=f12e294]:
+                - generic [ref=f12e295]: 7 orders
+                - generic [aria-hidden] [ref=f12e296]: ▾
+    - button "Open ERP assistant" [ref=f12e297]
+  - button "Open Next.js Dev Tools" [ref=f12e305] [cursor=pointer]

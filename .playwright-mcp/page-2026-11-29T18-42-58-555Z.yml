@@ -1,0 +1,310 @@
+- generic [active] [ref=f5e1]:
+  - main [ref=f5e2]:
+    - navigation "Main navigation" [ref=f5e3]:
+      - list [ref=f5e4]:
+        - listitem [ref=f5e5]:
+          - link "Q QSA ERP" [ref=f5e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f5e7]: Q
+            - generic [ref=f5e8]: QSA ERP
+        - listitem [aria-hidden] [ref=f5e9]
+        - listitem [ref=f5e10]:
+          - link "DH Dashboard" [ref=f5e11] [cursor=pointer]:
+            - /url: /internal
+            - generic [ref=f5e12]: DH
+            - generic [ref=f5e13]: Dashboard
+        - listitem [ref=f5e14]:
+          - link "AE Assets" [ref=f5e15] [cursor=pointer]:
+            - /url: /internal/assets
+            - generic [ref=f5e16]: AE
+            - generic [ref=f5e17]: Assets
+        - listitem [ref=f5e18]:
+          - link "AT Attendance" [ref=f5e19] [cursor=pointer]:
+            - /url: /internal/attendance
+            - generic [ref=f5e20]: AT
+            - generic [ref=f5e21]: Attendance
+        - listitem [ref=f5e22]:
+          - link "AU Audit log" [ref=f5e23] [cursor=pointer]:
+            - /url: /internal/audit
+            - generic [ref=f5e24]: AU
+            - generic [ref=f5e25]: Audit log
+        - listitem [ref=f5e26]:
+          - link "BA Bank accounts" [ref=f5e27] [cursor=pointer]:
+            - /url: /internal/bank
+            - generic [ref=f5e28]: BA
+            - generic [ref=f5e29]: Bank accounts
+        - listitem [ref=f5e30]:
+          - link "BT Bank statements" [ref=f5e31] [cursor=pointer]:
+            - /url: /internal/bank-statements
+            - generic [ref=f5e32]: BT
+            - generic [ref=f5e33]: Bank statements
+        - listitem [ref=f5e34]:
+          - link "CO Communications" [ref=f5e35] [cursor=pointer]:
+            - /url: /internal/communications
+            - generic [ref=f5e36]: CO
+            - generic [ref=f5e37]: Communications
+        - listitem [ref=f5e38]:
+          - link "CR Credit notes" [ref=f5e39] [cursor=pointer]:
+            - /url: /internal/credit-notes
+            - generic [ref=f5e40]: CR
+            - generic [ref=f5e41]: Credit notes
+        - listitem [ref=f5e42]:
+          - link "DE Dealer onboarding" [ref=f5e43] [cursor=pointer]:
+            - /url: /internal/admin/dealers
+            - generic [ref=f5e44]: DE
+            - generic [ref=f5e45]: Dealer onboarding
+        - listitem [ref=f5e46]:
+          - link "DT Demand forecasts" [ref=f5e47] [cursor=pointer]:
+            - /url: /internal/demand-forecasts
+            - generic [ref=f5e48]: DT
+            - generic [ref=f5e49]: Demand forecasts
+        - listitem [ref=f5e50]:
+          - link "DE Departments" [ref=f5e51] [cursor=pointer]:
+            - /url: /internal/departments
+            - generic [ref=f5e52]: DE
+            - generic [ref=f5e53]: Departments
+        - listitem [ref=f5e54]:
+          - link "DE Delivery board" [ref=f5e55] [cursor=pointer]:
+            - /url: /internal/delivery
+            - generic [ref=f5e56]: DE
+            - generic [ref=f5e57]: Delivery board
+        - listitem [ref=f5e58]:
+          - link "DE Delivery tracking" [ref=f5e59] [cursor=pointer]:
+            - /url: /internal/delivery-tracking
+            - generic [ref=f5e60]: DE
+            - generic [ref=f5e61]: Delivery tracking
+        - listitem [ref=f5e62]:
+          - link "DI Designations" [ref=f5e63] [cursor=pointer]:
+            - /url: /internal/designations
+            - generic [ref=f5e64]: DI
+            - generic [ref=f5e65]: Designations
+        - listitem [ref=f5e66]:
+          - link "DC Discount schemes" [ref=f5e67] [cursor=pointer]:
+            - /url: /internal/discount-schemes
+            - generic [ref=f5e68]: DC
+            - generic [ref=f5e69]: Discount schemes
+        - listitem [ref=f5e70]:
+          - link "DP Dispatch queue" [ref=f5e71] [cursor=pointer]:
+            - /url: /internal/orders
+            - generic [ref=f5e72]: DP
+            - generic [ref=f5e73]: Dispatch queue
+        - listitem [ref=f5e74]:
+          - link "EM Employees" [ref=f5e75] [cursor=pointer]:
+            - /url: /internal/employees
+            - generic [ref=f5e76]: EM
+            - generic [ref=f5e77]: Employees
+        - listitem [ref=f5e78]:
+          - link "FI Finance" [ref=f5e79] [cursor=pointer]:
+            - /url: /internal/finance
+            - generic [ref=f5e80]: FI
+            - generic [ref=f5e81]: Finance
+        - listitem [ref=f5e82]:
+          - link "FI Financial periods" [ref=f5e83] [cursor=pointer]:
+            - /url: /internal/periods
+            - generic [ref=f5e84]: FI
+            - generic [ref=f5e85]: Financial periods
+        - listitem [ref=f5e86]:
+          - link "IN Inventory" [ref=f5e87] [cursor=pointer]:
+            - /url: /internal/inventory
+            - generic [ref=f5e88]: IN
+            - generic [ref=f5e89]: Inventory
+        - listitem [ref=f5e90]:
+          - link "LE Leads" [ref=f5e91] [cursor=pointer]:
+            - /url: /internal/leads
+            - generic [ref=f5e92]: LE
+            - generic [ref=f5e93]: Leads
+        - listitem [ref=f5e94]:
+          - link "LE Leave" [ref=f5e95] [cursor=pointer]:
+            - /url: /internal/leave
+            - generic [ref=f5e96]: LE
+            - generic [ref=f5e97]: Leave
+        - listitem [ref=f5e98]:
+          - link "M Modules hub" [ref=f5e99] [cursor=pointer]:
+            - /url: /internal/modules
+            - generic [ref=f5e100]: M
+            - generic [ref=f5e101]: Modules hub
+        - listitem [ref=f5e102]:
+          - link "NO Notifications" [ref=f5e103] [cursor=pointer]:
+            - /url: /internal/notifications
+            - generic [ref=f5e104]: "NO"
+            - generic [ref=f5e105]: Notifications
+        - listitem [ref=f5e106]:
+          - link "OP Opportunities" [ref=f5e107] [cursor=pointer]:
+            - /url: /internal/opportunities
+            - generic [ref=f5e108]: OP
+            - generic [ref=f5e109]: Opportunities
+        - listitem [ref=f5e110]:
+          - link "OR Organization" [ref=f5e111] [cursor=pointer]:
+            - /url: /internal/org-chart
+            - generic [ref=f5e112]: OR
+            - generic [ref=f5e113]: Organization
+        - listitem [ref=f5e114]:
+          - link "PA Payroll" [ref=f5e115] [cursor=pointer]:
+            - /url: /internal/payroll
+            - generic [ref=f5e116]: PA
+            - generic [ref=f5e117]: Payroll
+        - listitem [ref=f5e118]:
+          - link "PR Production" [ref=f5e119] [cursor=pointer]:
+            - /url: /internal/production
+            - generic [ref=f5e120]: PR
+            - generic [ref=f5e121]: Production
+        - listitem [ref=f5e122]:
+          - link "PI Purchasing" [ref=f5e123] [cursor=pointer]:
+            - /url: /internal/purchasing
+            - generic [ref=f5e124]: PI
+            - generic [ref=f5e125]: Purchasing
+        - listitem [ref=f5e126]:
+          - link "QU Quality" [ref=f5e127] [cursor=pointer]:
+            - /url: /internal/quality
+            - generic [ref=f5e128]: QU
+            - generic [ref=f5e129]: Quality
+        - listitem [ref=f5e130]:
+          - link "QU Quotations" [ref=f5e131] [cursor=pointer]:
+            - /url: /internal/quotations
+            - generic [ref=f5e132]: QU
+            - generic [ref=f5e133]: Quotations
+        - listitem [ref=f5e134]:
+          - link "RE Reorder rules" [ref=f5e135] [cursor=pointer]:
+            - /url: /internal/reorder-rules
+            - generic [ref=f5e136]: RE
+            - generic [ref=f5e137]: Reorder rules
+        - listitem [ref=f5e138]:
+          - link "R Roles & permissions" [ref=f5e139] [cursor=pointer]:
+            - /url: /internal/roles-permissions
+            - generic [ref=f5e140]: R
+            - generic [ref=f5e141]: Roles & permissions
+        - listitem [ref=f5e142]:
+          - link "RE Reporting" [ref=f5e143] [cursor=pointer]:
+            - /url: /sales/reports
+            - generic [ref=f5e144]: RE
+            - generic [ref=f5e145]: Reporting
+        - listitem [ref=f5e146]:
+          - link "SL Salary slips" [ref=f5e147] [cursor=pointer]:
+            - /url: /internal/payslips
+            - generic [ref=f5e148]: SL
+            - generic [ref=f5e149]: Salary slips
+        - listitem [ref=f5e150]:
+          - link "S Sales orders" [ref=f5e151] [cursor=pointer]:
+            - /url: /sales/orders
+            - generic [ref=f5e152]: S
+            - generic [ref=f5e153]: Sales orders
+        - listitem [ref=f5e154]:
+          - link "TI Tickets" [ref=f5e155] [cursor=pointer]:
+            - /url: /internal/tickets
+            - generic [ref=f5e156]: TI
+            - generic [ref=f5e157]: Tickets
+        - listitem [ref=f5e158]:
+          - link "VI Visit reports" [ref=f5e159] [cursor=pointer]:
+            - /url: /internal/visit-reports
+            - generic [ref=f5e160]: VI
+            - generic [ref=f5e161]: Visit reports
+        - listitem [ref=f5e162]:
+          - link "SE Settings" [ref=f5e163] [cursor=pointer]:
+            - /url: /internal/settings
+            - generic [ref=f5e164]: SE
+            - generic [ref=f5e165]: Settings
+        - listitem [aria-hidden] [ref=f5e166]
+        - listitem [ref=f5e167]:
+          - button "SO Sign out" [ref=f5e168] [cursor=pointer]:
+            - generic [ref=f5e169]: SO
+            - generic [ref=f5e170]: Sign out
+    - generic [ref=f5e172]:
+      - generic [ref=f5e173]:
+        - generic [ref=f5e174]: Workspace / Internal operations / modules
+        - generic [ref=f5e176]:
+          - generic [ref=f5e177]:
+            - textbox "Search" [ref=f5e181]:
+              - /placeholder: Search anything?
+            - button "Search submit" [ref=f5e182]: Go
+          - button "Notifications" [ref=f5e183]
+          - generic [ref=f5e186]:
+            - generic [ref=f5e187]: AM
+            - generic [ref=f5e188]:
+              - generic [ref=f5e189]: Arjun Mehta
+              - text: Admin
+          - button "Sign out" [ref=f5e190]
+      - generic [ref=f5e192]:
+        - generic [ref=f5e193]: Internal operations / modules
+        - heading "Suppliers" [level=1] [ref=f5e194]
+        - paragraph [ref=f5e195]: Manage suppliers.
+        - button "Know more" [ref=f5e197]:
+          - text: Know more
+          - generic [aria-hidden] [ref=f5e198]: ▾
+      - generic [ref=f5e199]:
+        - generic [ref=f5e200]:
+          - generic [ref=f5e202]:
+            - paragraph [ref=f5e203]: QSA control panel
+            - heading "Suppliers register" [level=2] [ref=f5e204]
+          - table [ref=f5e207]:
+            - rowgroup [ref=f5e208]:
+              - row [ref=f5e209]:
+                - columnheader "name" [ref=f5e210]
+                - columnheader "contact_person" [ref=f5e211]
+                - columnheader "phone" [ref=f5e212]
+                - columnheader "email" [ref=f5e213]
+                - columnheader "gstin" [ref=f5e214]
+                - columnheader "is_active" [ref=f5e215]
+            - rowgroup [ref=f5e216]:
+              - row [ref=f5e276]:
+                - cell "Task6 Baseline Supplier 20261130" [ref=f5e277]
+                - cell "Baseline Contact" [ref=f5e278]
+                - cell "9000000001" [ref=f5e279]
+                - cell "task6.baseline@example.com" [ref=f5e280]
+                - cell "BASEGSTIN1" [ref=f5e281]
+                - cell "1" [ref=f5e282]
+              - row [ref=f5e217]:
+                - cell "Priya Sharma" [ref=f5e218]
+                - cell "Sample contact_person" [ref=f5e219]
+                - cell "9741362099" [ref=f5e220]
+                - cell "user0@example.com" [ref=f5e221]
+                - cell "Sample gstin" [ref=f5e222]
+                - cell "1" [ref=f5e223]
+              - row [ref=f5e224]:
+                - cell "Vikram Singh" [ref=f5e225]
+                - cell "Sample contact_person" [ref=f5e226]
+                - cell "9107994351" [ref=f5e227]
+                - cell "user1@example.com" [ref=f5e228]
+                - cell "Sample gstin" [ref=f5e229]
+                - cell "0" [ref=f5e230]
+              - row [ref=f5e231]:
+                - cell "Anita Desai" [ref=f5e232]
+                - cell "Sample contact_person" [ref=f5e233]
+                - cell "9811622586" [ref=f5e234]
+                - cell "user2@example.com" [ref=f5e235]
+                - cell "Sample gstin" [ref=f5e236]
+                - cell "1" [ref=f5e237]
+        - generic [ref=f5e239]:
+          - generic [ref=f5e241]:
+            - paragraph [ref=f5e242]: QSA control panel
+            - heading "Create Suppliers" [level=2] [ref=f5e243]
+          - generic [ref=f5e245]:
+            - generic [ref=f5e246]:
+              - generic [ref=f5e247]:
+                - text: Name
+                - textbox "Name" [ref=f5e248]
+              - generic [ref=f5e249]:
+                - text: Contact
+                - textbox "Contact" [ref=f5e250]
+              - generic [ref=f5e251]:
+                - text: Phone
+                - textbox "Phone" [ref=f5e252]
+              - generic [ref=f5e253]:
+                - text: Email
+                - textbox "Email" [ref=f5e254]
+              - generic [ref=f5e255]:
+                - text: GSTIN
+                - textbox "GSTIN" [ref=f5e256]
+              - generic [ref=f5e257]:
+                - text: Address
+                - textbox "Address" [ref=f5e258]
+              - generic [ref=f5e259]:
+                - text: Payment terms
+                - textbox "Payment terms" [ref=f5e260]
+              - generic [ref=f5e261]:
+                - text: Active (1/0)
+                - textbox "Active (1/0)" [ref=f5e262]
+            - paragraph [ref=f5e283]: Created successfully.
+            - button "Create" [ref=f5e263]
+    - button "Open ERP assistant" [ref=f5e264]
+  - button "Open Next.js Dev Tools" [ref=f5e272] [cursor=pointer]
+  - alert [ref=f5e284]

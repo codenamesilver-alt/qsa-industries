@@ -1,0 +1,32 @@
+- generic [active] [ref=f1e1]:
+  - button "Open Next.js Dev Tools" [ref=f1e398] [cursor=pointer]
+  - alert [ref=f1e456]: Choose your workspace.
+  - main [ref=f1e475]:
+    - generic [ref=f1e476]:
+      - link "Q QSA INDUSTRIES" [ref=f1e477] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e478]: Q
+        - text: QSA INDUSTRIES
+      - generic [ref=f1e479]:
+        - paragraph [ref=f1e480]: Role-aware access
+        - heading "Choose your workspace." [level=1] [ref=f1e481]
+        - paragraph [ref=f1e482]: One operating core. Three focused portals. Each account sees only the data allowed by its role.
+      - generic [ref=f1e483]:
+        - link "Secure portal Internal operations Production, quality, inventory, logistics, finance, and administration access. Continue →" [ref=f1e484] [cursor=pointer]:
+          - /url: /login/internal
+          - generic [ref=f1e485]: Secure portal
+          - heading "Internal operations" [level=2] [ref=f1e486]
+          - paragraph [ref=f1e487]: Production, quality, inventory, logistics, finance, and administration access.
+          - generic [ref=f1e488]: Continue →
+        - link "Secure portal Sales management Territory coverage, dealer accounts, approvals, and commercial operations. Continue →" [ref=f1e489] [cursor=pointer]:
+          - /url: /login/sales
+          - generic [ref=f1e490]: Secure portal
+          - heading "Sales management" [level=2] [ref=f1e491]
+          - paragraph [ref=f1e492]: Territory coverage, dealer accounts, approvals, and commercial operations.
+          - generic [ref=f1e493]: Continue →
+        - link "Secure portal Dealer portal Account details, catalog pricing, orders, and delivery visibility. Continue →" [ref=f1e494] [cursor=pointer]:
+          - /url: /login/dealer
+          - generic [ref=f1e495]: Secure portal
+          - heading "Dealer portal" [level=2] [ref=f1e496]
+          - paragraph [ref=f1e497]: Account details, catalog pricing, orders, and delivery visibility.
+          - generic [ref=f1e498]: Continue →

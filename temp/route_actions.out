@@ -1,0 +1,171 @@
+﻿dealer/catalog/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+dealer/orders/page.tsx
+  buttons: ΓÇö
+  links: View document | View PDF | Download PDF
+dealer/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/admin/dealers/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/admin/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/assets/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/attendance/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/audit/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/bank/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/bank-statements/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/communications/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/credit-notes/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/delivery/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/delivery-tracking/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/demand-forecasts/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/departments/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/designations/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/discount-schemes/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/employees/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/finance/invoices/[id]/page.tsx
+  buttons: ΓÇö
+  links: ΓåÉ Back | View PDF | Download PDF
+internal/finance/page.tsx
+  buttons: ΓÇö
+  links: View document | View PDF | Download PDF | Download Tally CSV
+internal/inventory/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/leads/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/leave/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/modules/[slug]/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/modules/page.tsx
+  buttons: ΓÇö
+  links: {m.title}
+internal/notifications/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/opportunities/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/orders/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/org-chart/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/payroll/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/payslips/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/periods/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/production/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/purchasing/[id]/page.tsx
+  buttons: ΓÇö
+  links: ΓåÉ Back | View PDF | Download PDF
+internal/purchasing/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/quality/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/quotations/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/reorder-rules/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/roles-permissions/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/settings/page.tsx
+  buttons: ΓÇö
+  links: Download Tally CSV (this month) | Users &amp; Roles | Administration | Products &amp; prices
+internal/tickets/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/users/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+internal/visit-reports/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+login/dealer/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+login/internal/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+login/page.tsx
+  buttons: ΓÇö
+  links: Q QSA INDUSTRIES | Secure portal {config.title} {config.description} Continue ΓåÆ
+login/sales/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+page.tsx
+  buttons: ΓÇö
+  links: Portal sign in
+sales/orders/[id]/page.tsx
+  buttons: ΓÇö
+  links: ΓåÉ Back | View PDF | Download PDF
+sales/orders/page.tsx
+  buttons: ΓÇö
+  links: View document | View PDF | Download PDF
+sales/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+sales/reports/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+sales/team/page.tsx
+  buttons: ΓÇö
+  links: ΓÇö
+search/page.tsx
+  buttons: Search
+  links: {r.name} SKU: {r.sku} | {r.name} {r.email ?? ""} ┬╖ {r.phone ?? ""} ┬╖ {r.region} | {r.full_name} {r.email} ┬╖ {r.phone ?? ""} ┬╖ {r.role} | {r.dealer_name ?? "Order"} ┬╖ {r.status} ID: {r.id} ┬╖ Γé╣{r.total_amount} | {r.invoice_number} Γé╣{r.total_amount} ┬╖ {r.invoice_date} | {r.po_number} ┬╖ {r.supplier_name} {r.status} | {r.name} | {r.ticket_number} ┬╖ {r.subject} {r.status}
+unauthorized/page.tsx
+  buttons: ΓÇö
+  links: Q QSA INDUSTRIES | {profile && portal ? `Back to ${portalConfig[portal].title}` : "Go to sign in"} | Choose another portal

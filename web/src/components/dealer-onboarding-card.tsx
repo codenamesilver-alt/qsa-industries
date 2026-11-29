@@ -306,7 +306,7 @@ export function DealerOnboardingCard({ record, salesReps, dealerEmail }: Props) 
             the record stays open for a different figure. Declining the onboarding is the separate act below.
           </p>
           <button
-            className="rounded-2xl bg-[#15221b] px-5 py-2.5 text-sm font-bold text-[#d8f35b] disabled:cursor-not-allowed disabled:opacity-60"
+            className="rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-5 py-2.5 text-sm font-bold  disabled:cursor-not-allowed disabled:opacity-60"
             disabled={busy !== null || (decision === "approve" && !canApprove)}
             type="submit"
           >
@@ -337,7 +337,7 @@ export function DealerOnboardingCard({ record, salesReps, dealerEmail }: Props) 
             </label>
             <div className="flex items-end">
               <button
-                className="w-full rounded-2xl bg-[#15221b] px-5 py-2.5 text-sm font-bold text-[#d8f35b] disabled:cursor-not-allowed disabled:opacity-60"
+                className="w-full rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-5 py-2.5 text-sm font-bold  disabled:cursor-not-allowed disabled:opacity-60"
                 disabled={busy !== null || repId === (record.sales_rep_id ?? "")}
                 type="submit"
               >
@@ -390,7 +390,7 @@ export function DealerOnboardingCard({ record, salesReps, dealerEmail }: Props) 
             database before it creates anything, so it is not trusting this screen&apos;s own gate.
           </p>
           <button
-            className="rounded-2xl bg-[#15221b] px-5 py-2.5 text-sm font-bold text-[#d8f35b] disabled:cursor-not-allowed disabled:opacity-60"
+            className="rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-5 py-2.5 text-sm font-bold  disabled:cursor-not-allowed disabled:opacity-60"
             disabled={busy !== null || loginEmail.trim() === "" || loginPassword === ""}
             type="submit"
           >
@@ -409,7 +409,7 @@ export function DealerOnboardingCard({ record, salesReps, dealerEmail }: Props) 
             only way a newly onboarded dealer gets one.
           </p>
           <button
-            className="mt-3 rounded-2xl bg-[#15221b] px-5 py-2.5 text-sm font-bold text-[#d8f35b] disabled:cursor-not-allowed disabled:opacity-60"
+            className="mt-3 rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-5 py-2.5 text-sm font-bold  disabled:cursor-not-allowed disabled:opacity-60"
             disabled={busy !== null || !canActivate}
             onClick={submitActivate}
             type="button"

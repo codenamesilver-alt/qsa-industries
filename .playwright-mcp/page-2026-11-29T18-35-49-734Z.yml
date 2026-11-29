@@ -1,0 +1,359 @@
+- generic [active] [ref=f24e1]:
+  - main [ref=f24e2]:
+    - navigation "Main navigation" [ref=f24e3]:
+      - list [ref=f24e4]:
+        - listitem [ref=f24e5]:
+          - link "Q QSA ERP" [ref=f24e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f24e7]: Q
+            - generic [ref=f24e8]: QSA ERP
+        - listitem [aria-hidden] [ref=f24e9]
+        - listitem [ref=f24e10]:
+          - link "DH Dashboard" [ref=f24e11] [cursor=pointer]:
+            - /url: /internal
+            - generic [ref=f24e12]: DH
+            - generic [ref=f24e13]: Dashboard
+        - listitem [ref=f24e14]:
+          - link "FI Finance" [ref=f24e15] [cursor=pointer]:
+            - /url: /internal/finance
+            - generic [ref=f24e16]: FI
+            - generic [ref=f24e17]: Finance
+        - listitem [ref=f24e18]:
+          - link "OR Organization" [ref=f24e19] [cursor=pointer]:
+            - /url: /internal/org-chart
+            - generic [ref=f24e20]: OR
+            - generic [ref=f24e21]: Organization
+        - listitem [ref=f24e22]:
+          - link "PI Purchasing" [ref=f24e23] [cursor=pointer]:
+            - /url: /internal/purchasing
+            - generic [ref=f24e24]: PI
+            - generic [ref=f24e25]: Purchasing
+        - listitem [ref=f24e26]:
+          - link "RE Reporting" [ref=f24e27] [cursor=pointer]:
+            - /url: /sales/reports
+            - generic [ref=f24e28]: RE
+            - generic [ref=f24e29]: Reporting
+        - listitem [aria-hidden] [ref=f24e30]
+        - listitem [ref=f24e31]:
+          - button "SO Sign out" [ref=f24e32] [cursor=pointer]:
+            - generic [ref=f24e33]: SO
+            - generic [ref=f24e34]: Sign out
+    - generic [ref=f24e36]:
+      - generic [ref=f24e37]:
+        - generic [ref=f24e38]: Workspace / Internal operations / finance
+        - generic [ref=f24e40]:
+          - generic [ref=f24e41]:
+            - textbox "Search" [ref=f24e45]:
+              - /placeholder: Search anything?
+            - button "Search submit" [ref=f24e46]: Go
+          - button "Notifications" [ref=f24e47]
+          - generic [ref=f24e50]:
+            - generic [ref=f24e51]: FF
+            - generic [ref=f24e52]:
+              - generic [ref=f24e53]: Farah Finance
+              - text: Finance
+          - button "Sign out" [ref=f24e54]
+      - generic [ref=f24e56]:
+        - generic [ref=f24e57]: Internal operations / finance
+        - heading "Know where every rupee stands." [level=1] [ref=f24e58]
+        - paragraph [ref=f24e59]: Generate GST invoices, record partial payments, and monitor dealer credit exposure against open orders and invoice balances.
+        - button "Know more" [ref=f24e61]:
+          - text: Know more
+          - generic [aria-hidden] [ref=f24e62]: ▾
+      - generic [ref=f24e63]:
+        - generic [ref=f24e64]:
+          - generic [ref=f24e65]:
+            - paragraph [ref=f24e66]: Dispatch queue
+            - paragraph [ref=f24e67]: "00"
+            - paragraph [ref=f24e68]: Ready for manual invoicing
+          - generic [ref=f24e69]:
+            - paragraph [ref=f24e70]: Invoiced
+            - paragraph [ref=f24e71]: ₹3,61,579.45
+            - paragraph [ref=f24e72]: Issued invoice value
+          - generic [ref=f24e73]:
+            - paragraph [ref=f24e74]: Payments
+            - paragraph [ref=f24e75]: ₹1,67,747.02
+            - paragraph [ref=f24e76]: All recorded receipts
+          - generic [ref=f24e77]:
+            - paragraph [ref=f24e78]: Outstanding
+            - paragraph [ref=f24e79]: ₹0
+            - paragraph [ref=f24e80]: Invoice value less allocated receipts
+          - generic [ref=f24e81]:
+            - paragraph [ref=f24e82]: Expense spend
+            - paragraph [ref=f24e83]: ₹3,53,286.17
+            - paragraph [ref=f24e84]: Nothing written off yet
+          - generic [ref=f24e85]:
+            - paragraph [ref=f24e86]: Expense entries
+            - paragraph [ref=f24e87]: "26"
+            - paragraph [ref=f24e88]: Recorded, before voids
+        - link "Download Tally CSV" [ref=f24e90] [cursor=pointer]:
+          - /url: /api/tally/export
+        - generic [ref=f24e91]:
+          - region "Invoice and collect" [ref=f24e92]:
+            - generic [ref=f24e93]:
+              - heading "Invoice and collect" [level=2] [ref=f24e94]
+              - paragraph [ref=f24e95]: Create an invoice, collect against it, and find dispatched orders still waiting.
+            - generic [ref=f24e96]:
+              - heading [level=2] [ref=f24e98]:
+                - button "QSA control panel Create invoice Create an invoice for an existing dealer, with taxable amount, GST and total. Not tied to an order. PDF Help" [ref=f24e99]:
+                  - generic [ref=f24e100]:
+                    - generic [ref=f24e101]: QSA control panel
+                    - generic [ref=f24e102]: Create invoice
+                    - generic [ref=f24e103]: Create an invoice for an existing dealer, with taxable amount, GST and total. Not tied to an order.
+                  - generic [ref=f24e104]:
+                    - link "PDF Help" [ref=f24e105] [cursor=pointer]:
+                      - /url: /guides/29-manual-invoices.pdf
+                    - generic [aria-hidden] [ref=f24e109]: ▾
+              - generic [ref=f24e110]:
+                - heading [level=2] [ref=f24e111]:
+                  - button "QSA control panel Invoices — record a payment Record a payment against an invoice. Partial payments remain supported. Search by invoice number or dealer, then open the invoice you mean. 18 invoices" [expanded] [ref=f24e112]:
+                    - generic [ref=f24e113]:
+                      - generic [ref=f24e114]: QSA control panel
+                      - generic [ref=f24e115]: Invoices — record a payment
+                      - generic [ref=f24e116]: Record a payment against an invoice. Partial payments remain supported. Search by invoice number or dealer, then open the invoice you mean.
+                    - generic [ref=f24e117]:
+                      - generic [ref=f24e118]: 18 invoices
+                      - generic [aria-hidden] [ref=f24e119]: ▾
+                - generic [ref=f24e121]:
+                  - generic [ref=f24e122]:
+                    - generic [ref=f24e123]:
+                      - generic [ref=f24e124]:
+                        - generic [ref=f24e125]: Search the invoice register
+                        - searchbox "Search the invoice register" [ref=f24e126]
+                      - paragraph [ref=f24e127]: 18 records
+                    - button "Expand all" [ref=f24e128]
+                  - list [ref=f24e129]:
+                    - listitem [ref=f24e130]:
+                      - button "INV-1794071343850 Highland Feeds · 7 Nov 2026 · ₹24,762.23 ₹24,762.23 due" [ref=f24e131]:
+                        - generic [ref=f24e132]:
+                          - generic [ref=f24e133]: INV-1794071343850
+                          - generic [ref=f24e134]: Highland Feeds · 7 Nov 2026 · ₹24,762.23
+                        - generic [ref=f24e135]:
+                          - generic [ref=f24e136]: ₹24,762.23 due
+                          - generic [aria-hidden] [ref=f24e138]: ▾
+                    - listitem [ref=f24e139]:
+                      - button "INV-1794071347163 Coastal Agri Enterprises · 7 Nov 2026 · ₹17,140.05 ₹17,140.05 due" [ref=f24e140]:
+                        - generic [ref=f24e141]:
+                          - generic [ref=f24e142]: INV-1794071347163
+                          - generic [ref=f24e143]: Coastal Agri Enterprises · 7 Nov 2026 · ₹17,140.05
+                        - generic [ref=f24e144]:
+                          - generic [ref=f24e145]: ₹17,140.05 due
+                          - generic [aria-hidden] [ref=f24e147]: ▾
+                    - listitem [ref=f24e148]:
+                      - button "INV-2026-001 GreenFields Agro · 6 Nov 2026 · ₹25,200 ₹25,200 due" [ref=f24e149]:
+                        - generic [ref=f24e150]:
+                          - generic [ref=f24e151]: INV-2026-001
+                          - generic [ref=f24e152]: GreenFields Agro · 6 Nov 2026 · ₹25,200
+                        - generic [ref=f24e153]:
+                          - generic [ref=f24e154]: ₹25,200 due
+                          - generic [aria-hidden] [ref=f24e156]: ▾
+                    - listitem [ref=f24e157]:
+                      - button "INV-MANUAL-1793985603029 GreenFields Agro · 6 Nov 2026 · ₹10,500 ₹10,500 due" [ref=f24e158]:
+                        - generic [ref=f24e159]:
+                          - generic [ref=f24e160]: INV-MANUAL-1793985603029
+                          - generic [ref=f24e161]: GreenFields Agro · 6 Nov 2026 · ₹10,500
+                        - generic [ref=f24e162]:
+                          - generic [ref=f24e163]: ₹10,500 due
+                          - generic [aria-hidden] [ref=f24e165]: ▾
+                    - listitem [ref=f24e166]:
+                      - button "INV-2026-101 Coastal Agri Enterprises · 3 Nov 2026 · ₹43,799.12 ₹43,799.12 due" [ref=f24e167]:
+                        - generic [ref=f24e168]:
+                          - generic [ref=f24e169]: INV-2026-101
+                          - generic [ref=f24e170]: Coastal Agri Enterprises · 3 Nov 2026 · ₹43,799.12
+                        - generic [ref=f24e171]:
+                          - generic [ref=f24e172]: ₹43,799.12 due
+                          - generic [aria-hidden] [ref=f24e174]: ▾
+                    - listitem [ref=f24e175]:
+                      - button "INV-2026-106 Coastal Agri Enterprises · 27 Oct 2026 · ₹6,900.14 ₹6,900.14 due" [ref=f24e176]:
+                        - generic [ref=f24e177]:
+                          - generic [ref=f24e178]: INV-2026-106
+                          - generic [ref=f24e179]: Coastal Agri Enterprises · 27 Oct 2026 · ₹6,900.14
+                        - generic [ref=f24e180]:
+                          - generic [ref=f24e181]: ₹6,900.14 due
+                          - generic [aria-hidden] [ref=f24e183]: ▾
+                    - listitem [ref=f24e184]:
+                      - button "INV-2026-102 Highland Feeds · 27 Oct 2026 · ₹23,583.08 ₹23,583.08 due" [ref=f24e185]:
+                        - generic [ref=f24e186]:
+                          - generic [ref=f24e187]: INV-2026-102
+                          - generic [ref=f24e188]: Highland Feeds · 27 Oct 2026 · ₹23,583.08
+                        - generic [ref=f24e189]:
+                          - generic [ref=f24e190]: ₹23,583.08 due
+                          - generic [aria-hidden] [ref=f24e192]: ▾
+                    - listitem [ref=f24e193]:
+                      - button "INV-2026-113 Coastal Agri Enterprises · 24 Oct 2026 · ₹8,935.5 ₹8,935.5 due" [ref=f24e194]:
+                        - generic [ref=f24e195]:
+                          - generic [ref=f24e196]: INV-2026-113
+                          - generic [ref=f24e197]: Coastal Agri Enterprises · 24 Oct 2026 · ₹8,935.5
+                        - generic [ref=f24e198]:
+                          - generic [ref=f24e199]: ₹8,935.5 due
+                          - generic [aria-hidden] [ref=f24e201]: ▾
+                    - listitem [ref=f24e202]:
+                      - button "INV-2026-116 Sunrise Poultry · 17 Oct 2026 · ₹29,690.69 ₹29,690.69 due" [ref=f24e203]:
+                        - generic [ref=f24e204]:
+                          - generic [ref=f24e205]: INV-2026-116
+                          - generic [ref=f24e206]: Sunrise Poultry · 17 Oct 2026 · ₹29,690.69
+                        - generic [ref=f24e207]:
+                          - generic [ref=f24e208]: ₹29,690.69 due
+                          - generic [aria-hidden] [ref=f24e210]: ▾
+                    - listitem [ref=f24e211]:
+                      - button "INV-2026-103 Coastal Agri Enterprises · 16 Oct 2026 · ₹16,323.86 ₹16,323.86 due" [ref=f24e212]:
+                        - generic [ref=f24e213]:
+                          - generic [ref=f24e214]: INV-2026-103
+                          - generic [ref=f24e215]: Coastal Agri Enterprises · 16 Oct 2026 · ₹16,323.86
+                        - generic [ref=f24e216]:
+                          - generic [ref=f24e217]: ₹16,323.86 due
+                          - generic [aria-hidden] [ref=f24e219]: ▾
+                    - listitem [ref=f24e220]:
+                      - button "INV-2026-100 Sunrise Poultry · 14 Oct 2026 · ₹37,041.57 ₹37,041.57 due" [ref=f24e221]:
+                        - generic [ref=f24e222]:
+                          - generic [ref=f24e223]: INV-2026-100
+                          - generic [ref=f24e224]: Sunrise Poultry · 14 Oct 2026 · ₹37,041.57
+                        - generic [ref=f24e225]:
+                          - generic [ref=f24e226]: ₹37,041.57 due
+                          - generic [aria-hidden] [ref=f24e228]: ▾
+                    - listitem [ref=f24e229]:
+                      - button "INV-2026-105 Coastal Agri Enterprises · 13 Oct 2026 · ₹8,737.26 ₹8,737.26 due" [ref=f24e230]:
+                        - generic [ref=f24e231]:
+                          - generic [ref=f24e232]: INV-2026-105
+                          - generic [ref=f24e233]: Coastal Agri Enterprises · 13 Oct 2026 · ₹8,737.26
+                        - generic [ref=f24e234]:
+                          - generic [ref=f24e235]: ₹8,737.26 due
+                          - generic [aria-hidden] [ref=f24e237]: ▾
+                    - listitem [ref=f24e238]:
+                      - button "INV-2026-107 Riverbend Traders · 28 Sept 2026 · ₹21,333.16 ₹21,333.16 due" [ref=f24e239]:
+                        - generic [ref=f24e240]:
+                          - generic [ref=f24e241]: INV-2026-107
+                          - generic [ref=f24e242]: Riverbend Traders · 28 Sept 2026 · ₹21,333.16
+                        - generic [ref=f24e243]:
+                          - generic [ref=f24e244]: ₹21,333.16 due
+                          - generic [aria-hidden] [ref=f24e246]: ▾
+                    - listitem [ref=f24e247]:
+                      - button "INV-2026-110 Highland Feeds · 22 Sept 2026 · ₹21,671.66 ₹21,671.66 due" [ref=f24e248]:
+                        - generic [ref=f24e249]:
+                          - generic [ref=f24e250]: INV-2026-110
+                          - generic [ref=f24e251]: Highland Feeds · 22 Sept 2026 · ₹21,671.66
+                        - generic [ref=f24e252]:
+                          - generic [ref=f24e253]: ₹21,671.66 due
+                          - generic [aria-hidden] [ref=f24e255]: ▾
+                    - listitem [ref=f24e256]:
+                      - button "INV-2026-118 Riverbend Traders · 22 Sept 2026 · ₹11,720.44 ₹11,720.44 due" [ref=f24e257]:
+                        - generic [ref=f24e258]:
+                          - generic [ref=f24e259]: INV-2026-118
+                          - generic [ref=f24e260]: Riverbend Traders · 22 Sept 2026 · ₹11,720.44
+                        - generic [ref=f24e261]:
+                          - generic [ref=f24e262]: ₹11,720.44 due
+                          - generic [aria-hidden] [ref=f24e264]: ▾
+                  - button "Show all 18 — or search to find one" [ref=f24e265]
+              - heading [level=2] [ref=f24e267]:
+                - button "QSA control panel Orders ready to invoice Dispatched orders waiting to be invoiced. Invoice creation is manual and sequential. 0 waiting" [ref=f24e268]:
+                  - generic [ref=f24e269]:
+                    - generic [ref=f24e270]: QSA control panel
+                    - generic [ref=f24e271]: Orders ready to invoice
+                    - generic [ref=f24e272]: Dispatched orders waiting to be invoiced. Invoice creation is manual and sequential.
+                  - generic [ref=f24e273]:
+                    - generic [ref=f24e274]: 0 waiting
+                    - generic [aria-hidden] [ref=f24e275]: ▾
+          - region "Pay out" [ref=f24e276]:
+            - generic [ref=f24e277]:
+              - heading "Pay out" [level=2] [ref=f24e278]
+              - paragraph [ref=f24e279]: Record, classify and review money that left the bank.
+            - generic [ref=f24e280]:
+              - heading [level=2] [ref=f24e282]:
+                - button "QSA control panel Record an expense What money left the bank, and under which head? A recorded expense is final — there is no edit, so a correction means voiding with a reason and filing again, which keeps the original visible instead of leaving a gap. 7 active heads" [ref=f24e283]:
+                  - generic [ref=f24e284]:
+                    - generic [ref=f24e285]: QSA control panel
+                    - generic [ref=f24e286]: Record an expense
+                    - generic [ref=f24e287]: What money left the bank, and under which head? A recorded expense is final — there is no edit, so a correction means voiding with a reason and filing again, which keeps the original visible instead of leaving a gap.
+                  - generic [ref=f24e288]:
+                    - generic [ref=f24e289]: 7 active heads
+                    - generic [aria-hidden] [ref=f24e290]: ▾
+              - heading [level=2] [ref=f24e292]:
+                - button "QSA control panel Expense heads What can an expense be filed under, and which heads are still active? Finance maintains this too — an officer who cannot name a head files rent under Miscellaneous, and a Miscellaneous bucket is how a register stops being readable by December. Retiring a head takes it out of the picker and leaves everything already filed under it alone. 7 heads" [ref=f24e293]:
+                  - generic [ref=f24e294]:
+                    - generic [ref=f24e295]: QSA control panel
+                    - generic [ref=f24e296]: Expense heads
+                    - generic [ref=f24e297]: What can an expense be filed under, and which heads are still active? Finance maintains this too — an officer who cannot name a head files rent under Miscellaneous, and a Miscellaneous bucket is how a register stops being readable by December. Retiring a head takes it out of the picker and leaves everything already filed under it alone.
+                  - generic [ref=f24e298]:
+                    - generic [ref=f24e299]: 7 heads
+                    - generic [aria-hidden] [ref=f24e300]: ▾
+              - heading [level=2] [ref=f24e302]:
+                - button "QSA control panel Expense register Which expenses were recorded, and were any voided rather than silently edited? Every expense recorded, newest first. Voided rows stay in place struck through, because the first question after spotting a duplicate is whether it was paid twice, and a register that quietly drops what it retracted cannot answer that. 26 entries" [ref=f24e303]:
+                  - generic [ref=f24e304]:
+                    - generic [ref=f24e305]: QSA control panel
+                    - generic [ref=f24e306]: Expense register
+                    - generic [ref=f24e307]: Which expenses were recorded, and were any voided rather than silently edited? Every expense recorded, newest first. Voided rows stay in place struck through, because the first question after spotting a duplicate is whether it was paid twice, and a register that quietly drops what it retracted cannot answer that.
+                  - generic [ref=f24e308]:
+                    - generic [ref=f24e309]: 26 entries
+                    - generic [aria-hidden] [ref=f24e310]: ▾
+              - heading [level=2] [ref=f24e312]:
+                - button "QSA control panel Expense totals by head How much was spent under each head, net of voids? A head with nothing filed under it still appears — it is still a head somebody is about to use. ₹3,53,286.17 gross" [ref=f24e313]:
+                  - generic [ref=f24e314]:
+                    - generic [ref=f24e315]: QSA control panel
+                    - generic [ref=f24e316]: Expense totals by head
+                    - generic [ref=f24e317]: How much was spent under each head, net of voids? A head with nothing filed under it still appears — it is still a head somebody is about to use.
+                  - generic [ref=f24e318]:
+                    - generic [ref=f24e319]: ₹3,53,286.17 gross
+                    - generic [aria-hidden] [ref=f24e320]: ▾
+          - region "Watch credit" [ref=f24e321]:
+            - generic [ref=f24e322]:
+              - heading "Watch credit" [level=2] [ref=f24e323]
+              - paragraph [ref=f24e324]: See who owes what, how long it has been due, and where credit is close to its limit.
+            - generic [ref=f24e325]:
+              - heading [level=2] [ref=f24e327]:
+                - button "QSA control panel Dealer account payments Which dealer needs an advance receipt for later invoice allocation or account credit? 5 dealers" [ref=f24e328]:
+                  - generic [ref=f24e329]:
+                    - generic [ref=f24e330]: QSA control panel
+                    - generic [ref=f24e331]: Dealer account payments
+                    - generic [ref=f24e332]: Which dealer needs an advance receipt for later invoice allocation or account credit?
+                  - generic [ref=f24e333]:
+                    - generic [ref=f24e334]: 5 dealers
+                    - generic [aria-hidden] [ref=f24e335]: ▾
+              - heading [level=2] [ref=f24e337]:
+                - button "QSA control panel Invoice ageing Which invoices have passed their grace period and by how long? Buckets are driven by the grace period and thresholds set in the settings section. 5 dealers" [ref=f24e338]:
+                  - generic [ref=f24e339]:
+                    - generic [ref=f24e340]: QSA control panel
+                    - generic [ref=f24e341]: Invoice ageing
+                    - generic [ref=f24e342]: Which invoices have passed their grace period and by how long? Buckets are driven by the grace period and thresholds set in the settings section.
+                  - generic [ref=f24e343]:
+                    - generic [ref=f24e344]: 5 dealers
+                    - generic [aria-hidden] [ref=f24e345]: ▾
+              - heading [level=2] [ref=f24e347]:
+                - button "QSA control panel Payment register What receipts have arrived, by dealer and invoice, newest first? 13 receipts" [ref=f24e348]:
+                  - generic [ref=f24e349]:
+                    - generic [ref=f24e350]: QSA control panel
+                    - generic [ref=f24e351]: Payment register
+                    - generic [ref=f24e352]: What receipts have arrived, by dealer and invoice, newest first?
+                  - generic [ref=f24e353]:
+                    - generic [ref=f24e354]: 13 receipts
+                    - generic [aria-hidden] [ref=f24e355]: ▾
+              - heading [level=2] [ref=f24e357]:
+                - button "QSA control panel Dealer credit and region What credit limit, region and commercial terms does each dealer have? You can change commercial columns. Reassigning a sales rep is an admin-only decision. 5 dealers" [ref=f24e358]:
+                  - generic [ref=f24e359]:
+                    - generic [ref=f24e360]: QSA control panel
+                    - generic [ref=f24e361]: Dealer credit and region
+                    - generic [ref=f24e362]: What credit limit, region and commercial terms does each dealer have? You can change commercial columns. Reassigning a sales rep is an admin-only decision.
+                  - generic [ref=f24e363]:
+                    - generic [ref=f24e364]: 5 dealers
+                    - generic [aria-hidden] [ref=f24e365]: ▾
+              - heading [level=2] [ref=f24e367]:
+                - button "QSA control panel Dealer credit exposure Which dealers are near or over their credit limit? Open orders plus unpaid invoice balances within role scope. 5 dealers" [ref=f24e368]:
+                  - generic [ref=f24e369]:
+                    - generic [ref=f24e370]: QSA control panel
+                    - generic [ref=f24e371]: Dealer credit exposure
+                    - generic [ref=f24e372]: Which dealers are near or over their credit limit? Open orders plus unpaid invoice balances within role scope.
+                  - generic [ref=f24e373]:
+                    - generic [ref=f24e374]: 5 dealers
+                    - generic [aria-hidden] [ref=f24e375]: ▾
+          - region "Settings" [ref=f24e376]:
+            - generic [ref=f24e377]:
+              - heading "Settings" [level=2] [ref=f24e378]
+              - paragraph [ref=f24e379]: Ageing and credit rules that the figures above use.
+            - heading [level=2] [ref=f24e382]:
+              - button "QSA control panel Ageing and credit settings Ageing thresholds and whether credit exposure counts invoices that are not yet due. Everything else on this screen ages by these numbers." [ref=f24e383]:
+                - generic [ref=f24e384]:
+                  - generic [ref=f24e385]: QSA control panel
+                  - generic [ref=f24e386]: Ageing and credit settings
+                  - generic [ref=f24e387]: Ageing thresholds and whether credit exposure counts invoices that are not yet due. Everything else on this screen ages by these numbers.
+                - generic [aria-hidden] [ref=f24e389]: ▾
+    - button "Open ERP assistant" [ref=f24e390]
+  - button "Open Next.js Dev Tools" [ref=f24e398] [cursor=pointer]

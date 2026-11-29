@@ -33,7 +33,7 @@ export function GenerateInvoiceButton({ orderId }: { orderId: string }) {
   return (
     <div>
       <button
-        className="rounded-xl bg-[#15221b] px-3 py-2 text-xs font-bold text-[#d8f35b] disabled:opacity-60"
+        className="rounded-xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-3 py-2 text-xs font-bold  disabled:opacity-60"
         disabled={loading}
         onClick={generateInvoice}
         type="button"

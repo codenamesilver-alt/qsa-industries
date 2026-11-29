@@ -77,7 +77,7 @@ export function RolesPermissionsManager({ designations }: { designations: Desig[
             {designations.map((d) => <option key={d.id} value={d.id}>{d.name}</option>)}
           </select>
         </label>
-        <button className="rounded-2xl bg-[#15221b] px-5 py-2 text-sm font-bold text-[#d8f35b] disabled:opacity-60" disabled={saving} onClick={save} type="button">
+        <button className="rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-5 py-2 text-sm font-bold  disabled:opacity-60" disabled={saving} onClick={save} type="button">
           {saving ? "Saving…" : "Save permissions"}
         </button>
         {msg ? <span className="text-sm text-[#4e741d]">{msg}</span> : null}

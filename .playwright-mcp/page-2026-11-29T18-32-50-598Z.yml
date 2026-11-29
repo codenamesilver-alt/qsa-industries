@@ -1,0 +1,565 @@
+- generic [active] [ref=f18e1]:
+  - button "Open Next.js Dev Tools" [ref=f18e37] [cursor=pointer]
+  - alert [ref=f18e41]: Run the business.
+  - main [ref=f18e42]:
+    - navigation "Main navigation" [ref=f18e43]:
+      - list [ref=f18e44]:
+        - listitem [ref=f18e45]:
+          - link "Q QSA ERP" [ref=f18e46] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f18e47]: Q
+            - generic [ref=f18e48]: QSA ERP
+        - listitem [aria-hidden] [ref=f18e49]
+        - listitem [ref=f18e50]:
+          - link "DH Dashboard" [ref=f18e51] [cursor=pointer]:
+            - /url: /internal
+            - generic [ref=f18e52]: DH
+            - generic [ref=f18e53]: Dashboard
+        - listitem [ref=f18e54]:
+          - link "AE Assets" [ref=f18e55] [cursor=pointer]:
+            - /url: /internal/assets
+            - generic [ref=f18e56]: AE
+            - generic [ref=f18e57]: Assets
+        - listitem [ref=f18e58]:
+          - link "AT Attendance" [ref=f18e59] [cursor=pointer]:
+            - /url: /internal/attendance
+            - generic [ref=f18e60]: AT
+            - generic [ref=f18e61]: Attendance
+        - listitem [ref=f18e62]:
+          - link "AU Audit log" [ref=f18e63] [cursor=pointer]:
+            - /url: /internal/audit
+            - generic [ref=f18e64]: AU
+            - generic [ref=f18e65]: Audit log
+        - listitem [ref=f18e66]:
+          - link "BA Bank accounts" [ref=f18e67] [cursor=pointer]:
+            - /url: /internal/bank
+            - generic [ref=f18e68]: BA
+            - generic [ref=f18e69]: Bank accounts
+        - listitem [ref=f18e70]:
+          - link "BT Bank statements" [ref=f18e71] [cursor=pointer]:
+            - /url: /internal/bank-statements
+            - generic [ref=f18e72]: BT
+            - generic [ref=f18e73]: Bank statements
+        - listitem [ref=f18e74]:
+          - link "CO Communications" [ref=f18e75] [cursor=pointer]:
+            - /url: /internal/communications
+            - generic [ref=f18e76]: CO
+            - generic [ref=f18e77]: Communications
+        - listitem [ref=f18e78]:
+          - link "CR Credit notes" [ref=f18e79] [cursor=pointer]:
+            - /url: /internal/credit-notes
+            - generic [ref=f18e80]: CR
+            - generic [ref=f18e81]: Credit notes
+        - listitem [ref=f18e82]:
+          - link "DE Dealer onboarding" [ref=f18e83] [cursor=pointer]:
+            - /url: /internal/admin/dealers
+            - generic [ref=f18e84]: DE
+            - generic [ref=f18e85]: Dealer onboarding
+        - listitem [ref=f18e86]:
+          - link "DT Demand forecasts" [ref=f18e87] [cursor=pointer]:
+            - /url: /internal/demand-forecasts
+            - generic [ref=f18e88]: DT
+            - generic [ref=f18e89]: Demand forecasts
+        - listitem [ref=f18e90]:
+          - link "DE Departments" [ref=f18e91] [cursor=pointer]:
+            - /url: /internal/departments
+            - generic [ref=f18e92]: DE
+            - generic [ref=f18e93]: Departments
+        - listitem [ref=f18e94]:
+          - link "DE Delivery board" [ref=f18e95] [cursor=pointer]:
+            - /url: /internal/delivery
+            - generic [ref=f18e96]: DE
+            - generic [ref=f18e97]: Delivery board
+        - listitem [ref=f18e98]:
+          - link "DE Delivery tracking" [ref=f18e99] [cursor=pointer]:
+            - /url: /internal/delivery-tracking
+            - generic [ref=f18e100]: DE
+            - generic [ref=f18e101]: Delivery tracking
+        - listitem [ref=f18e102]:
+          - link "DI Designations" [ref=f18e103] [cursor=pointer]:
+            - /url: /internal/designations
+            - generic [ref=f18e104]: DI
+            - generic [ref=f18e105]: Designations
+        - listitem [ref=f18e106]:
+          - link "DC Discount schemes" [ref=f18e107] [cursor=pointer]:
+            - /url: /internal/discount-schemes
+            - generic [ref=f18e108]: DC
+            - generic [ref=f18e109]: Discount schemes
+        - listitem [ref=f18e110]:
+          - link "DP Dispatch queue" [ref=f18e111] [cursor=pointer]:
+            - /url: /internal/orders
+            - generic [ref=f18e112]: DP
+            - generic [ref=f18e113]: Dispatch queue
+        - listitem [ref=f18e114]:
+          - link "EM Employees" [ref=f18e115] [cursor=pointer]:
+            - /url: /internal/employees
+            - generic [ref=f18e116]: EM
+            - generic [ref=f18e117]: Employees
+        - listitem [ref=f18e118]:
+          - link "FI Finance" [ref=f18e119] [cursor=pointer]:
+            - /url: /internal/finance
+            - generic [ref=f18e120]: FI
+            - generic [ref=f18e121]: Finance
+        - listitem [ref=f18e122]:
+          - link "FI Financial periods" [ref=f18e123] [cursor=pointer]:
+            - /url: /internal/periods
+            - generic [ref=f18e124]: FI
+            - generic [ref=f18e125]: Financial periods
+        - listitem [ref=f18e126]:
+          - link "IN Inventory" [ref=f18e127] [cursor=pointer]:
+            - /url: /internal/inventory
+            - generic [ref=f18e128]: IN
+            - generic [ref=f18e129]: Inventory
+        - listitem [ref=f18e130]:
+          - link "LE Leads" [ref=f18e131] [cursor=pointer]:
+            - /url: /internal/leads
+            - generic [ref=f18e132]: LE
+            - generic [ref=f18e133]: Leads
+        - listitem [ref=f18e134]:
+          - link "LE Leave" [ref=f18e135] [cursor=pointer]:
+            - /url: /internal/leave
+            - generic [ref=f18e136]: LE
+            - generic [ref=f18e137]: Leave
+        - listitem [ref=f18e138]:
+          - link "M Modules hub" [ref=f18e139] [cursor=pointer]:
+            - /url: /internal/modules
+            - generic [ref=f18e140]: M
+            - generic [ref=f18e141]: Modules hub
+        - listitem [ref=f18e142]:
+          - link "NO Notifications" [ref=f18e143] [cursor=pointer]:
+            - /url: /internal/notifications
+            - generic [ref=f18e144]: "NO"
+            - generic [ref=f18e145]: Notifications
+        - listitem [ref=f18e146]:
+          - link "OP Opportunities" [ref=f18e147] [cursor=pointer]:
+            - /url: /internal/opportunities
+            - generic [ref=f18e148]: OP
+            - generic [ref=f18e149]: Opportunities
+        - listitem [ref=f18e150]:
+          - link "OR Organization" [ref=f18e151] [cursor=pointer]:
+            - /url: /internal/org-chart
+            - generic [ref=f18e152]: OR
+            - generic [ref=f18e153]: Organization
+        - listitem [ref=f18e154]:
+          - link "PA Payroll" [ref=f18e155] [cursor=pointer]:
+            - /url: /internal/payroll
+            - generic [ref=f18e156]: PA
+            - generic [ref=f18e157]: Payroll
+        - listitem [ref=f18e158]:
+          - link "PR Production" [ref=f18e159] [cursor=pointer]:
+            - /url: /internal/production
+            - generic [ref=f18e160]: PR
+            - generic [ref=f18e161]: Production
+        - listitem [ref=f18e162]:
+          - link "PI Purchasing" [ref=f18e163] [cursor=pointer]:
+            - /url: /internal/purchasing
+            - generic [ref=f18e164]: PI
+            - generic [ref=f18e165]: Purchasing
+        - listitem [ref=f18e166]:
+          - link "QU Quality" [ref=f18e167] [cursor=pointer]:
+            - /url: /internal/quality
+            - generic [ref=f18e168]: QU
+            - generic [ref=f18e169]: Quality
+        - listitem [ref=f18e170]:
+          - link "QU Quotations" [ref=f18e171] [cursor=pointer]:
+            - /url: /internal/quotations
+            - generic [ref=f18e172]: QU
+            - generic [ref=f18e173]: Quotations
+        - listitem [ref=f18e174]:
+          - link "RE Reorder rules" [ref=f18e175] [cursor=pointer]:
+            - /url: /internal/reorder-rules
+            - generic [ref=f18e176]: RE
+            - generic [ref=f18e177]: Reorder rules
+        - listitem [ref=f18e178]:
+          - link "R Roles & permissions" [ref=f18e179] [cursor=pointer]:
+            - /url: /internal/roles-permissions
+            - generic [ref=f18e180]: R
+            - generic [ref=f18e181]: Roles & permissions
+        - listitem [ref=f18e182]:
+          - link "RE Reporting" [ref=f18e183] [cursor=pointer]:
+            - /url: /sales/reports
+            - generic [ref=f18e184]: RE
+            - generic [ref=f18e185]: Reporting
+        - listitem [ref=f18e186]:
+          - link "SL Salary slips" [ref=f18e187] [cursor=pointer]:
+            - /url: /internal/payslips
+            - generic [ref=f18e188]: SL
+            - generic [ref=f18e189]: Salary slips
+        - listitem [ref=f18e190]:
+          - link "S Sales orders" [ref=f18e191] [cursor=pointer]:
+            - /url: /sales/orders
+            - generic [ref=f18e192]: S
+            - generic [ref=f18e193]: Sales orders
+        - listitem [ref=f18e194]:
+          - link "TI Tickets" [ref=f18e195] [cursor=pointer]:
+            - /url: /internal/tickets
+            - generic [ref=f18e196]: TI
+            - generic [ref=f18e197]: Tickets
+        - listitem [ref=f18e198]:
+          - link "VI Visit reports" [ref=f18e199] [cursor=pointer]:
+            - /url: /internal/visit-reports
+            - generic [ref=f18e200]: VI
+            - generic [ref=f18e201]: Visit reports
+        - listitem [ref=f18e202]:
+          - link "SE Settings" [ref=f18e203] [cursor=pointer]:
+            - /url: /internal/settings
+            - generic [ref=f18e204]: SE
+            - generic [ref=f18e205]: Settings
+        - listitem [aria-hidden] [ref=f18e206]
+        - listitem [ref=f18e207]:
+          - button "SO Sign out" [ref=f18e208] [cursor=pointer]:
+            - generic [ref=f18e209]: SO
+            - generic [ref=f18e210]: Sign out
+    - generic [ref=f18e212]:
+      - generic [ref=f18e213]:
+        - generic [ref=f18e214]: Workspace / Internal operations portal
+        - generic [ref=f18e216]:
+          - generic [ref=f18e217]:
+            - textbox "Search" [ref=f18e221]:
+              - /placeholder: Search anything?
+            - button "Search submit" [ref=f18e222]: Go
+          - button "Notifications" [ref=f18e223]
+          - generic [ref=f18e226]:
+            - generic [ref=f18e227]: AM
+            - generic [ref=f18e228]:
+              - generic [ref=f18e229]: Arjun Mehta
+              - text: Admin
+          - button "Sign out" [ref=f18e230]
+      - generic [ref=f18e232]:
+        - generic [ref=f18e233]: Internal operations portal
+        - heading "Run the business." [level=1] [ref=f18e234]
+        - paragraph [ref=f18e235]: One protected workspace for production, inventory, logistics, finance, and administration controls.
+        - button "Know more" [ref=f18e237]:
+          - text: Know more
+          - generic [aria-hidden] [ref=f18e238]: ▾
+      - generic [ref=f18e239]:
+        - generic [ref=f18e241]:
+          - generic [ref=f18e242]:
+            - paragraph [ref=f18e243]: Live operations
+            - heading "25" [level=2] [ref=f18e244]
+            - paragraph [ref=f18e245]: open orders in the pipeline
+            - paragraph [ref=f18e246]: 5,89,071.79 total order value across 27 orders. 10 delivered to date.
+          - generic [ref=f18e247]:
+            - generic [ref=f18e248]:
+              - paragraph [ref=f18e249]: Output recorded
+              - paragraph [ref=f18e250]: 1,886.71
+              - paragraph [ref=f18e251]: units across runs
+            - generic [ref=f18e252]:
+              - paragraph [ref=f18e253]: Stock positions
+              - paragraph [ref=f18e254]: 7,304.58
+              - paragraph [ref=f18e255]: 7 tracked products
+            - generic [ref=f18e256]:
+              - paragraph [ref=f18e257]: Low-stock alerts
+              - paragraph [ref=f18e258]: "00"
+              - paragraph [ref=f18e259]: 2 not moved in 60d
+            - generic [ref=f18e260]:
+              - paragraph [ref=f18e261]: QC queue
+              - paragraph [ref=f18e262]: "0"
+              - paragraph [ref=f18e263]: runs awaiting verdict
+        - generic [ref=f18e264]:
+          - generic [ref=f18e265]:
+            - paragraph [ref=f18e266]: Stock positions
+            - paragraph [ref=f18e267]: 7,304.58
+            - paragraph [ref=f18e268]: 7 tracked products
+          - generic [ref=f18e269]:
+            - paragraph [ref=f18e270]: Low-stock alerts
+            - paragraph [ref=f18e271]: "00"
+            - paragraph [ref=f18e272]: 2 not moved in 60 days
+          - generic [ref=f18e273]:
+            - paragraph [ref=f18e274]: Output recorded
+            - paragraph [ref=f18e275]: 1,886.71
+            - paragraph [ref=f18e276]: Across visible production runs
+          - generic [ref=f18e277]:
+            - paragraph [ref=f18e278]: Open orders
+            - paragraph [ref=f18e279]: "25"
+            - paragraph [ref=f18e280]: Pending through dispatch
+        - generic [ref=f18e281]:
+          - generic [ref=f18e282]:
+            - generic [ref=f18e283]:
+              - generic [ref=f18e284]:
+                - paragraph [ref=f18e285]: QSA control panel
+                - heading "Production output and input" [level=2] [ref=f18e286]
+              - paragraph [ref=f18e287]: Output against raw material consumed, by day. Both are unit counts, not rupees.
+            - figure "Daily output against material consumed Realized Pipeline Rejected" [ref=f18e289]:
+              - generic [ref=f18e290]:
+                - generic [ref=f18e291]: Daily output against material consumed
+                - generic [ref=f18e292]:
+                  - generic [ref=f18e293]: Realized
+                  - generic [ref=f18e295]: Pipeline
+                  - generic [ref=f18e297]: Rejected
+              - paragraph [ref=f18e299]: Passed runs only. A hold or a fail produced nothing, so counting it as output would flatter the line.
+              - 'img "Daily output against material consumed: grouped bars by period" [ref=f18e301]':
+                - generic [ref=f18e302]: "0"
+                - generic [ref=f18e304]: "250"
+                - generic [ref=f18e306]: "500"
+                - generic [ref=f18e308]: "750"
+                - generic [ref=f18e310]: 1k
+                - generic "28 Aug · realized 162.64 · pipeline 0" [ref=f18e312]: 28 Aug
+                - generic "13 Sept · realized 186.2 · pipeline 0" [ref=f18e315]: 13 Sept
+                - generic "03 Oct · realized 61.69 · pipeline 0" [ref=f18e318]: 03 Oct
+                - generic "10 Oct · realized 153.29 · pipeline 0" [ref=f18e321]: 10 Oct
+                - generic "12 Oct · realized 170.78 · pipeline 854.22" [ref=f18e324]: 12 Oct
+                - generic "13 Oct · realized 83.89 · pipeline 0" [ref=f18e328]: 13 Oct
+                - generic "18 Oct · realized 71.89 · pipeline 0" [ref=f18e331]: 18 Oct
+                - generic "20 Oct · realized 216.07 · pipeline 275.32" [ref=f18e334]: 20 Oct
+                - generic "26 Oct · realized 74.76 · pipeline 0" [ref=f18e338]: 26 Oct
+                - generic "06 Nov · realized 500 · pipeline 0" [ref=f18e341]: 06 Nov
+                - generic "29 Nov · realized 205.5 · pipeline 300" [ref=f18e344]: 29 Nov
+          - generic [ref=f18e348]:
+            - generic [ref=f18e349]:
+              - generic [ref=f18e350]:
+                - paragraph [ref=f18e351]: QSA control panel
+                - heading "Order mix" [level=2] [ref=f18e352]
+              - paragraph [ref=f18e353]: How much of the order book sits at each stage. Waiting stages are amber, moving stages are teal.
+            - figure "Order count by status" [ref=f18e355]:
+              - paragraph [ref=f18e357]: Share of orders by count, across your role scope.
+              - generic [ref=f18e358]:
+                - 'img "Order count by status: part to whole" [ref=f18e359]':
+                  - generic [ref=f18e360]:
+                    - generic "Delivered · 8 (30%)" [ref=f18e361]
+                    - generic "Approved · 6 (22%)" [ref=f18e362]
+                    - generic "Director Approved · 4 (15%)" [ref=f18e363]
+                    - generic "Escalated · 3 (11%)" [ref=f18e364]
+                    - generic "Cancelled · 2 (7%)" [ref=f18e365]
+                    - generic "Invoiced · 2 (7%)" [ref=f18e366]
+                    - generic "Pending · 2 (7%)" [ref=f18e367]
+                  - generic [ref=f18e368]: "27"
+                  - generic [ref=f18e369]: total
+                - list [ref=f18e370]:
+                  - listitem [ref=f18e371]:
+                    - generic [ref=f18e372]: Delivered
+                    - generic [ref=f18e375]: 30%
+                  - listitem [ref=f18e376]:
+                    - generic [ref=f18e377]: Approved
+                    - generic [ref=f18e380]: 22%
+                  - listitem [ref=f18e381]:
+                    - generic [ref=f18e382]: Director Approved
+                    - generic [ref=f18e385]: 15%
+                  - listitem [ref=f18e386]:
+                    - generic [ref=f18e387]: Escalated
+                    - generic [ref=f18e390]: 11%
+                  - listitem [ref=f18e391]:
+                    - generic [ref=f18e392]: Cancelled
+                    - generic [ref=f18e395]: 7%
+                  - listitem [ref=f18e396]:
+                    - generic [ref=f18e397]: Invoiced
+                    - generic [ref=f18e400]: 7%
+                  - listitem [ref=f18e401]:
+                    - generic [ref=f18e402]: Pending
+                    - generic [ref=f18e405]: 7%
+        - generic [ref=f18e406]:
+          - generic [ref=f18e407]:
+            - generic [ref=f18e408]:
+              - generic [ref=f18e409]:
+                - paragraph [ref=f18e410]: QSA control panel
+                - heading "Order stages" [level=2] [ref=f18e411]
+              - paragraph [ref=f18e412]: Where every order in scope currently sits. A stage wider than the one before it is where work is piling up.
+            - figure "Orders by lifecycle stage" [ref=f18e414]:
+              - paragraph [ref=f18e416]: Ordered along the lifecycle, not alphabetically, so a rejection does not appear mid-pipeline.
+              - list [ref=f18e417]:
+                - listitem [ref=f18e418]:
+                  - generic [ref=f18e419]:
+                    - generic [ref=f18e420]: Pending
+                    - generic [ref=f18e421]: 2 orders · ₹76,960.67
+                - listitem [ref=f18e424]:
+                  - generic [ref=f18e425]:
+                    - generic [ref=f18e426]: Approved
+                    - generic [ref=f18e427]: 6 orders · ₹1,18,409.94
+                - listitem [ref=f18e430]:
+                  - generic [ref=f18e431]:
+                    - generic [ref=f18e432]: Invoiced
+                    - generic [ref=f18e433]: 2 orders · ₹39,906.94
+                - listitem [ref=f18e436]:
+                  - generic [ref=f18e437]:
+                    - generic [ref=f18e438]: Delivered
+                    - generic [ref=f18e439]: 8 orders · ₹1,77,183.99
+                - listitem [ref=f18e442]:
+                  - generic [ref=f18e443]:
+                    - generic [ref=f18e444]: Escalated
+                    - generic [ref=f18e445]: 3 orders · ₹80,105.41
+                - listitem [ref=f18e448]:
+                  - generic [ref=f18e449]:
+                    - generic [ref=f18e450]: Cancelled
+                    - generic [ref=f18e451]: 2 orders · ₹29,618.6
+                - listitem [ref=f18e454]:
+                  - generic [ref=f18e455]:
+                    - generic [ref=f18e456]: Director Approved
+                    - generic [ref=f18e457]: 4 orders · ₹66,886.24
+          - generic [ref=f18e460]:
+            - generic [ref=f18e461]:
+              - generic [ref=f18e462]:
+                - paragraph [ref=f18e463]: QSA control panel
+                - heading "Stock against reorder point" [level=2] [ref=f18e464]
+              - paragraph [ref=f18e465]: The tick on each bar is the reorder point. A product whose fill stops short of its tick needs replenishment.
+            - figure "Stock levels" [ref=f18e467]:
+              - list [ref=f18e469]:
+                - listitem [ref=f18e470]:
+                  - generic [ref=f18e471]:
+                    - generic [ref=f18e472]: Wheat Bran
+                    - generic [ref=f18e473]:
+                      - text: 342.85 kg
+                      - generic [ref=f18e474]: reorder at 200
+                  - paragraph [ref=f18e478]: Healthy · last moved 24d ago
+                - listitem [ref=f18e479]:
+                  - generic [ref=f18e480]:
+                    - generic [ref=f18e481]: Fish Feed 25kg
+                    - generic [ref=f18e482]:
+                      - text: 195.31 bag
+                      - generic [ref=f18e483]: reorder at 100
+                  - paragraph [ref=f18e487]: Healthy · no movement in 60+ days
+                - listitem [ref=f18e488]:
+                  - generic [ref=f18e489]:
+                    - generic [ref=f18e490]: Cattle Feed 50kg
+                    - generic [ref=f18e491]:
+                      - text: 266.42 bag
+                      - generic [ref=f18e492]: reorder at 100
+                  - paragraph [ref=f18e496]: Healthy · last moved 24d ago
+                - listitem [ref=f18e497]:
+                  - generic [ref=f18e498]:
+                    - generic [ref=f18e499]: Soybean Meal
+                    - generic [ref=f18e500]:
+                      - text: 1,500 kg
+                      - generic [ref=f18e501]: reorder at 200
+                  - paragraph [ref=f18e505]: Healthy · no movement in 60+ days
+                - listitem [ref=f18e506]:
+                  - generic [ref=f18e507]:
+                    - generic [ref=f18e508]: Broiler Feed 50kg
+                    - generic [ref=f18e509]:
+                      - text: 800 bag
+                      - generic [ref=f18e510]: reorder at 100
+                  - paragraph [ref=f18e514]: Healthy · last moved 29d ago
+                - listitem [ref=f18e515]:
+                  - generic [ref=f18e516]:
+                    - generic [ref=f18e517]: Layer Feed 50kg
+                    - generic [ref=f18e518]:
+                      - text: 1,200 bag
+                      - generic [ref=f18e519]: reorder at 100
+                  - paragraph [ref=f18e523]: Healthy · last moved 29d ago
+                - listitem [ref=f18e524]:
+                  - generic [ref=f18e525]:
+                    - generic [ref=f18e526]: Maize
+                    - generic [ref=f18e527]:
+                      - text: 3,000 kg
+                      - generic [ref=f18e528]: reorder at 200
+                  - paragraph [ref=f18e532]: Healthy · last moved 24d ago
+        - generic [ref=f18e533]:
+          - generic [ref=f18e534]:
+            - generic [ref=f18e535]:
+              - generic [ref=f18e536]:
+                - paragraph [ref=f18e537]: QSA control panel
+                - heading "Yield trend" [level=2] [ref=f18e538]
+              - paragraph [ref=f18e539]: Output per unit of raw material. The line is a ratio, not a quantity, which is why it is a line and not bars.
+            - figure "Daily yield mean 0.56 output per unit of input" [ref=f18e541]:
+              - generic [ref=f18e542]:
+                - generic [ref=f18e543]: Daily yield
+                - generic [ref=f18e544]: mean 0.56 output per unit of input
+              - paragraph [ref=f18e545]: A day with no recorded material input is left out rather than plotted as zero, because a zero would read as a total failure to produce.
+              - 'img "Daily yield: daily yield ratio" [ref=f18e547]':
+                - generic [ref=f18e548]: "0.00"
+                - generic [ref=f18e550]: "0.23"
+                - generic [ref=f18e552]: "0.45"
+                - generic [ref=f18e554]: "0.68"
+                - generic [ref=f18e556]: "0.90"
+                - generic [ref=f18e560]:
+                  - generic "12 Oct · yield 0.20 output per unit of input" [ref=f18e561]
+                  - generic [ref=f18e562]: 12 Oct
+                - generic [ref=f18e563]:
+                  - generic "20 Oct · yield 0.78 output per unit of input" [ref=f18e564]
+                  - generic [ref=f18e565]: 20 Oct
+                - generic [ref=f18e566]:
+                  - generic "29 Nov · yield 0.69 output per unit of input" [ref=f18e567]
+                  - generic [ref=f18e568]: 29 Nov
+          - generic [ref=f18e569]:
+            - generic [ref=f18e570]:
+              - generic [ref=f18e571]:
+                - paragraph [ref=f18e572]: QSA control panel
+                - heading "Yield by product" [level=2] [ref=f18e573]
+              - paragraph [ref=f18e574]: Ranked worst first. Summing a yield ratio across products is meaningless, so each bar is its own product.
+            - figure "Output by product All time" [ref=f18e576]:
+              - generic [ref=f18e577]:
+                - generic [ref=f18e578]: Output by product
+                - generic [ref=f18e579]: All time
+              - list [ref=f18e580]:
+                - listitem [ref=f18e581]:
+                  - generic [ref=f18e582]:
+                    - generic [ref=f18e583]: Layer Feed 50kg
+                    - generic [ref=f18e584]: "500"
+                  - paragraph [ref=f18e587]: No material input recorded · last run 2026-11-06
+                - listitem [ref=f18e588]:
+                  - generic [ref=f18e589]:
+                    - generic [ref=f18e590]: Broiler Feed 50kg
+                    - generic [ref=f18e591]:
+                      - text: "440.03"
+                      - generic [ref=f18e592]: 1.47 input
+                  - paragraph [ref=f18e595]: Yield 1.47 per unit · 4 runs
+                - listitem [ref=f18e596]:
+                  - generic [ref=f18e597]:
+                    - generic [ref=f18e598]: Fish Feed 25kg
+                    - generic [ref=f18e599]: "220.34"
+                  - paragraph [ref=f18e602]: No material input recorded · last run 2026-10-26
+                - listitem [ref=f18e603]:
+                  - generic [ref=f18e604]:
+                    - generic [ref=f18e605]: Cattle Feed 50kg
+                    - generic [ref=f18e606]:
+                      - text: "726.34"
+                      - generic [ref=f18e607]: 0.64 input
+                  - paragraph [ref=f18e610]: Yield 0.64 per unit · 4 runs
+        - generic [ref=f18e611]:
+          - generic [ref=f18e612]:
+            - generic [ref=f18e613]:
+              - generic [ref=f18e614]:
+                - paragraph [ref=f18e615]: QSA control panel
+                - heading "Inventory signals" [level=2] [ref=f18e616]
+              - paragraph [ref=f18e617]: "Low-stock positions update from stock levels after every movement. A product with stock but no movement for 60 days is listed too: it is not short, it is not selling."
+            - generic [ref=f18e619]:
+              - generic [ref=f18e620]:
+                - paragraph [ref=f18e621]: Fish Feed 25kg
+                - paragraph [ref=f18e622]: 195.31 bag unmoved
+                - paragraph [ref=f18e623]: No movement for 99 days
+              - generic [ref=f18e624]:
+                - paragraph [ref=f18e625]: Soybean Meal
+                - paragraph [ref=f18e626]: 1,500 kg unmoved
+                - paragraph [ref=f18e627]: No movement for 99 days
+          - generic [ref=f18e628]:
+            - generic [ref=f18e629]:
+              - generic [ref=f18e630]:
+                - paragraph [ref=f18e631]: QSA control panel
+                - heading "Order board" [level=2] [ref=f18e632]
+              - paragraph [ref=f18e633]: Order movement across the full lifecycle.
+            - generic [ref=f18e635]:
+              - generic [ref=f18e636]:
+                - generic [ref=f18e637]: Approved
+                - generic [ref=f18e638]:
+                  - paragraph [ref=f18e639]: 6 orders
+                  - paragraph [ref=f18e640]: ₹1,18,409.94
+              - generic [ref=f18e641]:
+                - generic [ref=f18e642]: Cancelled
+                - generic [ref=f18e643]:
+                  - paragraph [ref=f18e644]: 2 orders
+                  - paragraph [ref=f18e645]: ₹29,618.6
+              - generic [ref=f18e646]:
+                - generic [ref=f18e647]: Delivered
+                - generic [ref=f18e648]:
+                  - paragraph [ref=f18e649]: 8 orders
+                  - paragraph [ref=f18e650]: ₹1,77,183.99
+              - generic [ref=f18e651]:
+                - generic [ref=f18e652]: Director Approved
+                - generic [ref=f18e653]:
+                  - paragraph [ref=f18e654]: 4 orders
+                  - paragraph [ref=f18e655]: ₹66,886.24
+              - generic [ref=f18e656]:
+                - generic [ref=f18e657]: Escalated
+                - generic [ref=f18e658]:
+                  - paragraph [ref=f18e659]: 3 orders
+                  - paragraph [ref=f18e660]: ₹80,105.41
+              - generic [ref=f18e661]:
+                - generic [ref=f18e662]: Invoiced
+                - generic [ref=f18e663]:
+                  - paragraph [ref=f18e664]: 2 orders
+                  - paragraph [ref=f18e665]: ₹39,906.94
+              - generic [ref=f18e666]:
+                - generic [ref=f18e667]: Pending
+                - generic [ref=f18e668]:
+                  - paragraph [ref=f18e669]: 2 orders
+                  - paragraph [ref=f18e670]: ₹76,960.67
+    - button "Open ERP assistant" [ref=f18e671]

@@ -1,0 +1,32 @@
+- generic [active] [ref=f22e1]:
+  - button "Open Next.js Dev Tools" [ref=f22e534] [cursor=pointer]
+  - alert [ref=f22e538]: Choose your workspace.
+  - main [ref=f22e539]:
+    - generic [ref=f22e540]:
+      - link "Q QSA INDUSTRIES" [ref=f22e541] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f22e542]: Q
+        - text: QSA INDUSTRIES
+      - generic [ref=f22e543]:
+        - paragraph [ref=f22e544]: Role-aware access
+        - heading "Choose your workspace." [level=1] [ref=f22e545]
+        - paragraph [ref=f22e546]: One operating core. Three focused portals. Each account sees only the data allowed by its role.
+      - generic [ref=f22e547]:
+        - link "Secure portal Internal operations Production, quality, inventory, logistics, finance, and administration access. Continue →" [ref=f22e548] [cursor=pointer]:
+          - /url: /login/internal
+          - generic [ref=f22e549]: Secure portal
+          - heading "Internal operations" [level=2] [ref=f22e550]
+          - paragraph [ref=f22e551]: Production, quality, inventory, logistics, finance, and administration access.
+          - generic [ref=f22e552]: Continue →
+        - link "Secure portal Sales management Territory coverage, dealer accounts, approvals, and commercial operations. Continue →" [ref=f22e553] [cursor=pointer]:
+          - /url: /login/sales
+          - generic [ref=f22e554]: Secure portal
+          - heading "Sales management" [level=2] [ref=f22e555]
+          - paragraph [ref=f22e556]: Territory coverage, dealer accounts, approvals, and commercial operations.
+          - generic [ref=f22e557]: Continue →
+        - link "Secure portal Dealer portal Account details, catalog pricing, orders, and delivery visibility. Continue →" [ref=f22e558] [cursor=pointer]:
+          - /url: /login/dealer
+          - generic [ref=f22e559]: Secure portal
+          - heading "Dealer portal" [level=2] [ref=f22e560]
+          - paragraph [ref=f22e561]: Account details, catalog pricing, orders, and delivery visibility.
+          - generic [ref=f22e562]: Continue →

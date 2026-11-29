@@ -199,149 +199,198 @@ export default async function FinancePage() {
 
       <div className="mt-6 space-y-6">
         <PanelStack defaultOpenId="register">
-          <CollapsiblePanel
-            description="Create an invoice manually for an existing dealer, with taxable amount, GST and total. Not tied to an order."
-            id="manual-invoice"
-            title="Manual invoice"
-            helpGuide="29-manual-invoices"
+          <FinanceGroup
+            description="Create an invoice, collect against it, and find dispatched orders still waiting."
+            id="invoice"
+            title="Invoice and collect"
           >
-            <ManualInvoiceForm dealers={dealers} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="Create an invoice for an existing dealer, with taxable amount, GST and total. Not tied to an order."
+              id="manual-invoice"
+              title="Create invoice"
+              helpGuide="29-manual-invoices"
+            >
+              <ManualInvoiceForm dealers={dealers} />
+            </CollapsiblePanel>
 
-          <CollapsiblePanel
-            description="Record a payment against an invoice. Partial payments remain supported. Search by invoice number or dealer, then open the invoice you mean."
-            id="register"
-            summary={`${invoices.length} invoices`}
-            title="Invoice register"
-          >
-            <RecordPicker
-              collapseAfter={15}
-              emptyMessage="No invoices have been generated."
-              items={invoiceItems}
-              noMatchMessage="No invoice matches that. Try an invoice number or a dealer name."
-              placeholder="Search by invoice number, dealer or amount"
-              searchLabel="Search the invoice register"
-            />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="Record a payment against an invoice. Partial payments remain supported. Search by invoice number or dealer, then open the invoice you mean."
+              id="register"
+              summary={`${invoices.length} invoices`}
+              title="Invoices — record a payment"
+            >
+              <RecordPicker
+                collapseAfter={15}
+                emptyMessage="No invoices have been generated."
+                items={invoiceItems}
+                noMatchMessage="No invoice matches that. Try an invoice number or a dealer name."
+                placeholder="Search by invoice number, dealer or amount"
+                searchLabel="Search the invoice register"
+              />
+            </CollapsiblePanel>
 
-          <CollapsiblePanel
-            description="Invoice creation is manual and sequential. Dispatched orders waiting to be invoiced."
-            id="queue"
-            summary={`${invoiceQueue.length} waiting`}
-            title="Invoice queue"
-          >
-            <InvoiceQueue orders={invoiceQueue} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="Dispatched orders waiting to be invoiced. Invoice creation is manual and sequential."
+              id="queue"
+              summary={`${invoiceQueue.length} waiting`}
+              title="Orders ready to invoice"
+            >
+              <InvoiceQueue orders={invoiceQueue} />
+            </CollapsiblePanel>
+          </FinanceGroup>
 
-          <CollapsiblePanel
-            description="Record advance receipts for later invoice allocation or account credit."
-            id="account-payments"
-            summary={`${exposure.length} dealers`}
-            title="Dealer account payments"
+          <FinanceGroup
+            description="Record, classify and review money that left the bank."
+            id="payout"
+            title="Pay out"
           >
-            <RecordPicker
-              collapseAfter={15}
-              emptyMessage="No dealer accounts visible."
-              items={accountPaymentItems}
-              noMatchMessage="No dealer matches that. Try a dealer name or an available credit figure."
-              placeholder="Search dealers to record an account payment"
-              searchLabel="Search dealers for an account payment"
-            />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="What money left the bank, and under which head? A recorded expense is final — there is no edit, so a correction means voiding with a reason and filing again, which keeps the original visible instead of leaving a gap."
+              id="expense-entry"
+              summary={`${expenseHeads.filter((row) => row.is_active).length} active heads`}
+              title="Record an expense"
+            >
+              <ExpenseForm heads={expenseHeads} />
+            </CollapsiblePanel>
 
-          <CollapsiblePanel
-            description="Buckets are driven by the grace period and thresholds set in the settings section, so an invoice only ages once the grace period has passed."
-            id="ageing"
-            summary={`${ageing.length} dealers`}
-            title="Invoice ageing"
-          >
-            <InvoiceAgeingTable rows={ageing} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="What can an expense be filed under, and which heads are still active? Finance maintains this too — an officer who cannot name a head files rent under Miscellaneous, and a Miscellaneous bucket is how a register stops being readable by December. Retiring a head takes it out of the picker and leaves everything already filed under it alone."
+              id="expense-heads"
+              summary={`${expenseHeads.length} heads`}
+              title="Expense heads"
+            >
+              <ExpenseHeadManager heads={expenseHeads} />
+            </CollapsiblePanel>
 
-          <CollapsiblePanel
-            description="Recent receipts by dealer and invoice, newest first."
-            id="payments"
-            summary={`${payments.length} receipts`}
-            title="Payment register"
-          >
-            <PaymentRegister payments={payments} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="Which expenses were recorded, and were any voided rather than silently edited? Every expense recorded, newest first. Voided rows stay in place struck through, because the first question after spotting a duplicate is whether it was paid twice, and a register that quietly drops what it retracted cannot answer that."
+              id="expense-register"
+              summary={`${expenseLedger.length} entries`}
+              title="Expense register"
+            >
+              <ExpenseRegister rows={expenseLedger} />
+            </CollapsiblePanel>
 
-          <CollapsiblePanel
-            description={
-              isAdmin
-                ? "You can change commercial columns and reassign the sales rep."
-                : "You can change commercial columns. Reassigning a sales rep is an admin-only decision."
-            }
-            id="dealer-credit"
-            summary={`${dealers.length} dealers`}
-            title="Dealer credit and region"
-          >
-            <RecordPicker
-              collapseAfter={15}
-              emptyMessage="No dealer accounts are visible."
-              items={dealerCreditItems}
-              noMatchMessage="No dealer matches that. Try a dealer name, city, region or phone."
-              placeholder="Search dealers to edit credit or region"
-              searchLabel="Search dealers for credit or region"
-            />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="How much was spent under each head, net of voids? A head with nothing filed under it still appears — it is still a head somebody is about to use."
+              id="expense-totals"
+              summary={`₹${formatNumber(expenseGross)} gross`}
+              title="Expense totals by head"
+            >
+              <ExpenseTotalsTable rows={expenseTotals} />
+            </CollapsiblePanel>
+          </FinanceGroup>
 
-          <CollapsiblePanel
-            description="Open orders plus unpaid invoice balances within role scope."
-            id="exposure"
-            summary={`${exposure.length} dealers`}
-            title="Dealer credit exposure"
+          <FinanceGroup
+            description="See who owes what, how long it has been due, and where credit is close to its limit."
+            id="credit"
+            title="Watch credit"
           >
-            <DealerExposureBars rows={exposure} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="Which dealer needs an advance receipt for later invoice allocation or account credit?"
+              id="account-payments"
+              summary={`${exposure.length} dealers`}
+              title="Dealer account payments"
+            >
+              <RecordPicker
+                collapseAfter={15}
+                emptyMessage="No dealer accounts visible."
+                items={accountPaymentItems}
+                noMatchMessage="No dealer matches that. Try a dealer name or an available credit figure."
+                placeholder="Search dealers to record an account payment"
+                searchLabel="Search dealers for an account payment"
+              />
+            </CollapsiblePanel>
 
-          <CollapsiblePanel
-            description="Record money that left the bank. A recorded expense is final — there is no edit, so a correction means voiding with a reason and filing again, which keeps the original visible instead of leaving a gap."
-            id="expense-entry"
-            summary={`${expenseHeads.filter((row) => row.is_active).length} active heads`}
-            title="Record an expense"
-          >
-            <ExpenseForm heads={expenseHeads} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="Which invoices have passed their grace period and by how long? Buckets are driven by the grace period and thresholds set in the settings section."
+              id="ageing"
+              summary={`${ageing.length} dealers`}
+              title="Invoice ageing"
+            >
+              <InvoiceAgeingTable rows={ageing} />
+            </CollapsiblePanel>
 
-          <CollapsiblePanel
-            description="What money is spent on: Rent, Travel, Utilities, Bank Charges. Finance maintains this too — an officer who cannot name a head files rent under Miscellaneous, and a Miscellaneous bucket is how a register stops being readable by December. Retiring a head takes it out of the picker and leaves everything already filed under it alone."
-            id="expense-heads"
-            summary={`${expenseHeads.length} heads`}
-            title="Expense heads"
-          >
-            <ExpenseHeadManager heads={expenseHeads} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="What receipts have arrived, by dealer and invoice, newest first?"
+              id="payments"
+              summary={`${payments.length} receipts`}
+              title="Payment register"
+            >
+              <PaymentRegister payments={payments} />
+            </CollapsiblePanel>
 
-          <CollapsiblePanel
-            description="Every expense recorded, newest first. Voided rows stay in place struck through, because the first question after spotting a duplicate is whether it was paid twice, and a register that quietly drops what it retracted cannot answer that."
-            id="expense-register"
-            summary={`${expenseLedger.length} entries`}
-            title="Expense register"
-          >
-            <ExpenseRegister rows={expenseLedger} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description={
+                isAdmin
+                  ? "What credit limit, region and commercial terms does each dealer have? You can change commercial columns and reassign the sales rep."
+                  : "What credit limit, region and commercial terms does each dealer have? You can change commercial columns. Reassigning a sales rep is an admin-only decision."
+              }
+              id="dealer-credit"
+              summary={`${dealers.length} dealers`}
+              title="Dealer credit and region"
+            >
+              <RecordPicker
+                collapseAfter={15}
+                emptyMessage="No dealer accounts are visible."
+                items={dealerCreditItems}
+                noMatchMessage="No dealer matches that. Try a dealer name, city, region or phone."
+                placeholder="Search dealers to edit credit or region"
+                searchLabel="Search dealers for credit or region"
+              />
+            </CollapsiblePanel>
 
-          <CollapsiblePanel
-            description="Spend by head, net of voids. A head with nothing filed under it still appears — it is still a head somebody is about to use."
-            id="expense-totals"
-            summary={`₹${formatNumber(expenseGross)} gross`}
-            title="Expense totals by head"
-          >
-            <ExpenseTotalsTable rows={expenseTotals} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="Which dealers are near or over their credit limit? Open orders plus unpaid invoice balances within role scope."
+              id="exposure"
+              summary={`${exposure.length} dealers`}
+              title="Dealer credit exposure"
+            >
+              <DealerExposureBars rows={exposure} />
+            </CollapsiblePanel>
+          </FinanceGroup>
 
-          <CollapsiblePanel
-            description="Ageing thresholds and whether credit exposure counts invoices that are not yet due. Everything else on this screen ages by these numbers."
-            id="settings"
-            title="Ageing and credit settings"
+          <FinanceGroup
+            description="Ageing and credit rules that the figures above use."
+            id="settings-group"
+            title="Settings"
           >
-            <FinanceSettingsForm settings={settings} />
-          </CollapsiblePanel>
+            <CollapsiblePanel
+              description="Ageing thresholds and whether credit exposure counts invoices that are not yet due. Everything else on this screen ages by these numbers."
+              id="settings"
+              title="Ageing and credit settings"
+            >
+              <FinanceSettingsForm settings={settings} />
+            </CollapsiblePanel>
+          </FinanceGroup>
         </PanelStack>
       </div>
     </PortalShell>
+  );
+}
+
+function FinanceGroup({
+  id,
+  title,
+  description,
+  children,
+}: {
+  id: string;
+  title: string;
+  description: string;
+  children: React.ReactNode;
+}) {
+  const headingId = `finance-group-${id}`;
+  return (
+    <section aria-labelledby={headingId} className="space-y-4">
+      <div className="px-1 sm:px-2">
+        <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-[#4f6254]" id={headingId}>
+          {title}
+        </h2>
+        <p className="mt-1 text-sm text-[#718075]">{description}</p>
+      </div>
+      <div className="space-y-4">{children}</div>
+    </section>
   );
 }
 

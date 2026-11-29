@@ -60,9 +60,10 @@ export default async function PurchasingPage() {
       description="Raise purchase orders against raw materials and receive stock against them, so production never has to guess what is on the way."
       eyebrow="Internal operations / purchasing"
       highlights={[
-        "Raise a purchase order against raw materials, with supplier and expected date",
-        "Receive a purchase order, in full or in part, straight into stock",
-        "Purchase order register showing every PO and what has been received against it",
+        "1 Create purchase order — choose raw materials, supplier and expected date",
+        "2 Receive delivery — post a full or partial delivery into stock",
+        "3 Add supplier bill — record the invoice with GST, linked to a PO where relevant",
+        "4 Review orders — see every PO and what has arrived against it",
       ]}
       profile={profile}
       title="Buy what production will ask for."
@@ -73,13 +74,23 @@ export default async function PurchasingPage() {
         <MetricCard detail="Value of open orders" label="Committed" value={`₹${formatNumber(committed)}`} />
       </section>
 
+      {!canWrite ? (
+        <div className="mt-6 rounded-2xl border border-[#d6e1ce] bg-[#f5f7f2] p-4 text-sm leading-6 text-[#5d6b60]">
+          <p className="font-semibold text-[#15221b]">Read-only view</p>
+          <p className="mt-1">
+            Creating purchase orders, receiving delivery and adding supplier bills are limited to admin and inventory
+            manager. Your role can review all four steps and their outputs, but the write forms are not available here.
+          </p>
+        </div>
+      ) : null}
+
       <div className="mt-6 space-y-6">
         <PanelStack defaultOpenId="receive">
           {canWrite ? (
             <CollapsiblePanel
-              description="Raw materials only, since finished goods are made in house rather than bought."
+              description="Raw materials only, with supplier and expected date."
               id="raise"
-              title="Raise purchase order"
+              title="1 Create purchase order"
             >
               {rawMaterials.length ? (
                 <PurchaseOrderForm products={rawMaterials} />
@@ -88,19 +99,22 @@ export default async function PurchasingPage() {
               )}
             </CollapsiblePanel>
           ) : (
-            <CollapsiblePanel description="This page is read-only for your role." id="raise" title="Raise purchase order">
+            <CollapsiblePanel
+              description="Raw materials only, with supplier and expected date."
+              id="raise"
+              title="1 Create purchase order"
+            >
               <p className="text-sm text-[#718075]">
-                Raising and receiving purchase orders is limited to inventory and admin. This page is read-only for your
-                role.
+                Creating purchase orders is limited to admin and inventory manager. This page is read-only for your role.
               </p>
             </CollapsiblePanel>
           )}
 
           <CollapsiblePanel
-            description="Receipts post into the stock ledger and move the order to partially or fully received. Search, then open the one order you are receiving against."
+            description="Post into stock, full or part, for one order at a time. Search, then open the order you are receiving against."
             id="receive"
             summary={`${awaitingReceipt.length} waiting`}
-            title="Receive against purchase order"
+            title="2 Receive delivery"
           >
             <RecordPicker
               collapseAfter={15}
@@ -113,14 +127,14 @@ export default async function PurchasingPage() {
           </CollapsiblePanel>
 
           <CollapsiblePanel
-            description="Record a supplier invoice (raw material bill) with taxable amount, GST and total. Can link to a PO."
+            description="Taxable amount, GST and total, linked to a PO where relevant."
             id="invoice"
-            title="Record purchase invoice"
+            title="3 Add supplier bill"
           >
             {canWrite ? (
               <PurchaseInvoiceForm pos={purchaseOrders.map((p) => ({ id: p.id, po_number: p.po_number }))} products={rawMaterials} />
             ) : (
-              <p className="text-sm text-[#718075]">Recording purchase invoices is limited to inventory and admin.</p>
+              <p className="text-sm text-[#718075]">Adding supplier bills is limited to admin and inventory manager.</p>
             )}
           </CollapsiblePanel>
 
@@ -128,7 +142,7 @@ export default async function PurchasingPage() {
             description="Every raised order and how much of it has arrived."
             id="register"
             summary={`${purchaseOrders.length} orders`}
-            title="Purchase order register"
+            title="4 Review orders"
           >
             <PurchaseOrderRegister rows={purchaseOrders} />
           </CollapsiblePanel>

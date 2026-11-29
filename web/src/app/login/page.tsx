@@ -6,7 +6,7 @@ import { portalConfig, type Portal } from "../../lib/portal-config";
 // to, and the two had already drifted: this page described dealers as part of the
 // sales portal, which they are not, they have their own.
 const accents: Record<Portal, string> = {
-  internal: "bg-[#15221b] text-[#d8f35b]",
+  internal: "bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] ",
   sales: "bg-[#e5efd9] text-[#4f6254]",
   dealer: "bg-[#d8f35b] text-[#15221b]",
 };

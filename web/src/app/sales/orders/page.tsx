@@ -186,30 +186,45 @@ export default async function SalesOrdersPage() {
         <MetricCard detail="Visible escalated orders" label="Director queue" value={String(directorQueue.length).padStart(2, "0")} />
         <MetricCard detail="Ready for dispatch" label="Approved" value={String(approved.length).padStart(2, "0")} />
       </section>
-      {canProxy ? (
-        <div className="mt-6">
-          <DataPanel
-            description={
-              profile.role === "sales_rep"
-                ? "Raise an order for a dealer mapped to your account. The database refuses any dealer that is not mapped to you, whatever this form sends."
-                : "Raise an order on behalf of any active dealer, for data repair taken over the phone."
-            }
-            title="Proxy order"
-          >
-            <ProxyOrderForm dealers={proxyDealers} />
-          </DataPanel>
-        </div>
-      ) : null}
-      {canProxy ? (
-        <div className="mt-6">
-          <DataPanel
-            description="Create a sales order manually for any dealer, with custom product lines and prices."
-            title="Manual sales order"
-          >
-            <ManualOrderForm dealers={proxyDealers} products={products} />
-          </DataPanel>
-        </div>
-      ) : null}
+      <div className="mt-6">
+        <DataPanel
+          description="Normal entry stays with the dealer, who builds their own order in the dealer catalogue. Sales staff use proxy or manual entry here when an order must be raised on a dealer's behalf."
+          title="Create an order"
+        >
+          <div className="space-y-6">
+            <p className="rounded-2xl bg-[#f5f7f2] px-4 py-3 text-sm leading-6 text-[#5d6b60]">
+              Normal entry: the dealer submits their own order. Proxy entry: you place it for a mapped dealer. Manual
+              entry: you set custom lines and prices.
+            </p>
+            {canProxy ? (
+              <>
+                <section className="rounded-2xl border border-[#e8ede6] p-5">
+                  <h3 className="text-lg font-semibold">Proxy order</h3>
+                  <p className="mt-2 text-sm leading-6 text-[#718075]">
+                    {profile.role === "sales_rep"
+                      ? "Raise an order for a dealer mapped to your account. The database refuses any dealer that is not mapped to you, whatever this form sends."
+                      : "Raise an order on behalf of any active dealer, for data repair taken over the phone."}
+                  </p>
+                  <div className="mt-4">
+                    <ProxyOrderForm dealers={proxyDealers} />
+                  </div>
+                </section>
+                <section className="rounded-2xl border border-[#e8ede6] p-5">
+                  <h3 className="text-lg font-semibold">Manual sales order</h3>
+                  <p className="mt-2 text-sm leading-6 text-[#718075]">
+                    Create a sales order manually for any dealer, with custom product lines and prices.
+                  </p>
+                  <div className="mt-4">
+                    <ManualOrderForm dealers={proxyDealers} products={products} />
+                  </div>
+                </section>
+              </>
+            ) : (
+              <EmptyState message="Proxy and manual entry are limited to admin and sales reps. Normal entry stays with the dealer in their catalogue." />
+            )}
+          </div>
+        </DataPanel>
+      </div>
       <div className="mt-6">
         <DataPanel
           description="One line per order. Search first, then open the order you mean — the lines, the credit behind it and the actions you may take appear only for that order."

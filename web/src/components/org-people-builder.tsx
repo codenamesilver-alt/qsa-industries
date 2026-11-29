@@ -322,7 +322,7 @@ function SmallButton({
     <button
       className={`rounded-2xl px-4 py-2 text-xs font-bold disabled:opacity-60 ${
         primary
-          ? "bg-[#15221b] text-[#d8f35b]"
+          ? "bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] "
           : danger
             ? "border border-[#f2b8ad] text-[#a33a2b]"
             : "border border-[#d6e1ce] bg-white text-[#4f6254]"

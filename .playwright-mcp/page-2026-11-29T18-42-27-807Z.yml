@@ -1,0 +1,426 @@
+- generic [active] [ref=f4e1]:
+  - main [ref=f4e2]:
+    - navigation "Main navigation" [ref=f4e3]:
+      - list [ref=f4e4]:
+        - listitem [ref=f4e5]:
+          - link "Q QSA ERP" [ref=f4e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f4e7]: Q
+            - generic [ref=f4e8]: QSA ERP
+        - listitem [aria-hidden] [ref=f4e9]
+        - listitem [ref=f4e10]:
+          - link "DH Dashboard" [ref=f4e11] [cursor=pointer]:
+            - /url: /internal
+            - generic [ref=f4e12]: DH
+            - generic [ref=f4e13]: Dashboard
+        - listitem [ref=f4e14]:
+          - link "AE Assets" [ref=f4e15] [cursor=pointer]:
+            - /url: /internal/assets
+            - generic [ref=f4e16]: AE
+            - generic [ref=f4e17]: Assets
+        - listitem [ref=f4e18]:
+          - link "AT Attendance" [ref=f4e19] [cursor=pointer]:
+            - /url: /internal/attendance
+            - generic [ref=f4e20]: AT
+            - generic [ref=f4e21]: Attendance
+        - listitem [ref=f4e22]:
+          - link "AU Audit log" [ref=f4e23] [cursor=pointer]:
+            - /url: /internal/audit
+            - generic [ref=f4e24]: AU
+            - generic [ref=f4e25]: Audit log
+        - listitem [ref=f4e26]:
+          - link "BA Bank accounts" [ref=f4e27] [cursor=pointer]:
+            - /url: /internal/bank
+            - generic [ref=f4e28]: BA
+            - generic [ref=f4e29]: Bank accounts
+        - listitem [ref=f4e30]:
+          - link "BT Bank statements" [ref=f4e31] [cursor=pointer]:
+            - /url: /internal/bank-statements
+            - generic [ref=f4e32]: BT
+            - generic [ref=f4e33]: Bank statements
+        - listitem [ref=f4e34]:
+          - link "CO Communications" [ref=f4e35] [cursor=pointer]:
+            - /url: /internal/communications
+            - generic [ref=f4e36]: CO
+            - generic [ref=f4e37]: Communications
+        - listitem [ref=f4e38]:
+          - link "CR Credit notes" [ref=f4e39] [cursor=pointer]:
+            - /url: /internal/credit-notes
+            - generic [ref=f4e40]: CR
+            - generic [ref=f4e41]: Credit notes
+        - listitem [ref=f4e42]:
+          - link "DE Dealer onboarding" [ref=f4e43] [cursor=pointer]:
+            - /url: /internal/admin/dealers
+            - generic [ref=f4e44]: DE
+            - generic [ref=f4e45]: Dealer onboarding
+        - listitem [ref=f4e46]:
+          - link "DT Demand forecasts" [ref=f4e47] [cursor=pointer]:
+            - /url: /internal/demand-forecasts
+            - generic [ref=f4e48]: DT
+            - generic [ref=f4e49]: Demand forecasts
+        - listitem [ref=f4e50]:
+          - link "DE Departments" [ref=f4e51] [cursor=pointer]:
+            - /url: /internal/departments
+            - generic [ref=f4e52]: DE
+            - generic [ref=f4e53]: Departments
+        - listitem [ref=f4e54]:
+          - link "DE Delivery board" [ref=f4e55] [cursor=pointer]:
+            - /url: /internal/delivery
+            - generic [ref=f4e56]: DE
+            - generic [ref=f4e57]: Delivery board
+        - listitem [ref=f4e58]:
+          - link "DE Delivery tracking" [ref=f4e59] [cursor=pointer]:
+            - /url: /internal/delivery-tracking
+            - generic [ref=f4e60]: DE
+            - generic [ref=f4e61]: Delivery tracking
+        - listitem [ref=f4e62]:
+          - link "DI Designations" [ref=f4e63] [cursor=pointer]:
+            - /url: /internal/designations
+            - generic [ref=f4e64]: DI
+            - generic [ref=f4e65]: Designations
+        - listitem [ref=f4e66]:
+          - link "DC Discount schemes" [ref=f4e67] [cursor=pointer]:
+            - /url: /internal/discount-schemes
+            - generic [ref=f4e68]: DC
+            - generic [ref=f4e69]: Discount schemes
+        - listitem [ref=f4e70]:
+          - link "DP Dispatch queue" [ref=f4e71] [cursor=pointer]:
+            - /url: /internal/orders
+            - generic [ref=f4e72]: DP
+            - generic [ref=f4e73]: Dispatch queue
+        - listitem [ref=f4e74]:
+          - link "EM Employees" [ref=f4e75] [cursor=pointer]:
+            - /url: /internal/employees
+            - generic [ref=f4e76]: EM
+            - generic [ref=f4e77]: Employees
+        - listitem [ref=f4e78]:
+          - link "FI Finance" [ref=f4e79] [cursor=pointer]:
+            - /url: /internal/finance
+            - generic [ref=f4e80]: FI
+            - generic [ref=f4e81]: Finance
+        - listitem [ref=f4e82]:
+          - link "FI Financial periods" [ref=f4e83] [cursor=pointer]:
+            - /url: /internal/periods
+            - generic [ref=f4e84]: FI
+            - generic [ref=f4e85]: Financial periods
+        - listitem [ref=f4e86]:
+          - link "IN Inventory" [ref=f4e87] [cursor=pointer]:
+            - /url: /internal/inventory
+            - generic [ref=f4e88]: IN
+            - generic [ref=f4e89]: Inventory
+        - listitem [ref=f4e90]:
+          - link "LE Leads" [ref=f4e91] [cursor=pointer]:
+            - /url: /internal/leads
+            - generic [ref=f4e92]: LE
+            - generic [ref=f4e93]: Leads
+        - listitem [ref=f4e94]:
+          - link "LE Leave" [ref=f4e95] [cursor=pointer]:
+            - /url: /internal/leave
+            - generic [ref=f4e96]: LE
+            - generic [ref=f4e97]: Leave
+        - listitem [ref=f4e98]:
+          - link "M Modules hub" [ref=f4e99] [cursor=pointer]:
+            - /url: /internal/modules
+            - generic [ref=f4e100]: M
+            - generic [ref=f4e101]: Modules hub
+        - listitem [ref=f4e102]:
+          - link "NO Notifications" [ref=f4e103] [cursor=pointer]:
+            - /url: /internal/notifications
+            - generic [ref=f4e104]: "NO"
+            - generic [ref=f4e105]: Notifications
+        - listitem [ref=f4e106]:
+          - link "OP Opportunities" [ref=f4e107] [cursor=pointer]:
+            - /url: /internal/opportunities
+            - generic [ref=f4e108]: OP
+            - generic [ref=f4e109]: Opportunities
+        - listitem [ref=f4e110]:
+          - link "OR Organization" [ref=f4e111] [cursor=pointer]:
+            - /url: /internal/org-chart
+            - generic [ref=f4e112]: OR
+            - generic [ref=f4e113]: Organization
+        - listitem [ref=f4e114]:
+          - link "PA Payroll" [ref=f4e115] [cursor=pointer]:
+            - /url: /internal/payroll
+            - generic [ref=f4e116]: PA
+            - generic [ref=f4e117]: Payroll
+        - listitem [ref=f4e118]:
+          - link "PR Production" [ref=f4e119] [cursor=pointer]:
+            - /url: /internal/production
+            - generic [ref=f4e120]: PR
+            - generic [ref=f4e121]: Production
+        - listitem [ref=f4e122]:
+          - link "PI Purchasing" [ref=f4e123] [cursor=pointer]:
+            - /url: /internal/purchasing
+            - generic [ref=f4e124]: PI
+            - generic [ref=f4e125]: Purchasing
+        - listitem [ref=f4e126]:
+          - link "QU Quality" [ref=f4e127] [cursor=pointer]:
+            - /url: /internal/quality
+            - generic [ref=f4e128]: QU
+            - generic [ref=f4e129]: Quality
+        - listitem [ref=f4e130]:
+          - link "QU Quotations" [ref=f4e131] [cursor=pointer]:
+            - /url: /internal/quotations
+            - generic [ref=f4e132]: QU
+            - generic [ref=f4e133]: Quotations
+        - listitem [ref=f4e134]:
+          - link "RE Reorder rules" [ref=f4e135] [cursor=pointer]:
+            - /url: /internal/reorder-rules
+            - generic [ref=f4e136]: RE
+            - generic [ref=f4e137]: Reorder rules
+        - listitem [ref=f4e138]:
+          - link "R Roles & permissions" [ref=f4e139] [cursor=pointer]:
+            - /url: /internal/roles-permissions
+            - generic [ref=f4e140]: R
+            - generic [ref=f4e141]: Roles & permissions
+        - listitem [ref=f4e142]:
+          - link "RE Reporting" [ref=f4e143] [cursor=pointer]:
+            - /url: /sales/reports
+            - generic [ref=f4e144]: RE
+            - generic [ref=f4e145]: Reporting
+        - listitem [ref=f4e146]:
+          - link "SL Salary slips" [ref=f4e147] [cursor=pointer]:
+            - /url: /internal/payslips
+            - generic [ref=f4e148]: SL
+            - generic [ref=f4e149]: Salary slips
+        - listitem [ref=f4e150]:
+          - link "S Sales orders" [ref=f4e151] [cursor=pointer]:
+            - /url: /sales/orders
+            - generic [ref=f4e152]: S
+            - generic [ref=f4e153]: Sales orders
+        - listitem [ref=f4e154]:
+          - link "TI Tickets" [ref=f4e155] [cursor=pointer]:
+            - /url: /internal/tickets
+            - generic [ref=f4e156]: TI
+            - generic [ref=f4e157]: Tickets
+        - listitem [ref=f4e158]:
+          - link "VI Visit reports" [ref=f4e159] [cursor=pointer]:
+            - /url: /internal/visit-reports
+            - generic [ref=f4e160]: VI
+            - generic [ref=f4e161]: Visit reports
+        - listitem [ref=f4e162]:
+          - link "SE Settings" [ref=f4e163] [cursor=pointer]:
+            - /url: /internal/settings
+            - generic [ref=f4e164]: SE
+            - generic [ref=f4e165]: Settings
+        - listitem [aria-hidden] [ref=f4e166]
+        - listitem [ref=f4e167]:
+          - button "SO Sign out" [ref=f4e168] [cursor=pointer]:
+            - generic [ref=f4e169]: SO
+            - generic [ref=f4e170]: Sign out
+    - generic [ref=f4e172]:
+      - generic [ref=f4e173]:
+        - generic [ref=f4e174]: Workspace / Internal operations / modules
+        - generic [ref=f4e176]:
+          - generic [ref=f4e177]:
+            - textbox "Search" [ref=f4e181]:
+              - /placeholder: Search anything?
+            - button "Search submit" [ref=f4e182]: Go
+          - button "Notifications" [ref=f4e183]
+          - generic [ref=f4e186]:
+            - generic [ref=f4e187]: AM
+            - generic [ref=f4e188]:
+              - generic [ref=f4e189]: Arjun Mehta
+              - text: Admin
+          - button "Sign out" [ref=f4e190]
+      - generic [ref=f4e192]:
+        - generic [ref=f4e193]: Internal operations / modules
+        - heading "Modules hub" [level=1] [ref=f4e194]
+        - paragraph [ref=f4e195]: All extended modules grouped by category.
+        - button "Know more" [ref=f4e197]:
+          - text: Know more
+          - generic [aria-hidden] [ref=f4e198]: ▾
+      - generic [ref=f4e200]:
+        - generic [ref=f4e201]:
+          - heading "Master Data" [level=2] [ref=f4e202]
+          - generic [ref=f4e203]:
+            - link "Category hierarchy" [ref=f4e204] [cursor=pointer]:
+              - /url: /internal/modules/category-hierarchy
+            - link "Product barcodes" [ref=f4e205] [cursor=pointer]:
+              - /url: /internal/modules/product-barcodes
+            - link "Product images" [ref=f4e206] [cursor=pointer]:
+              - /url: /internal/modules/product-images
+            - link "Product UOM" [ref=f4e207] [cursor=pointer]:
+              - /url: /internal/modules/product-uom
+            - link "Product variants" [ref=f4e208] [cursor=pointer]:
+              - /url: /internal/modules/product-variants
+            - link "Suppliers" [ref=f4e209] [cursor=pointer]:
+              - /url: /internal/modules/suppliers
+            - link "Tax groups" [ref=f4e210] [cursor=pointer]:
+              - /url: /internal/modules/tax-groups
+        - generic [ref=f4e211]:
+          - heading "Inventory & Warehouse" [level=2] [ref=f4e212]
+          - generic [ref=f4e213]:
+            - link "Cycle counts" [ref=f4e214] [cursor=pointer]:
+              - /url: /internal/modules/cycle-counts
+            - link "Quarantine stock" [ref=f4e215] [cursor=pointer]:
+              - /url: /internal/modules/quarantine-stock
+            - link "Safety stock" [ref=f4e216] [cursor=pointer]:
+              - /url: /internal/modules/safety-stock
+            - link "Serial numbers" [ref=f4e217] [cursor=pointer]:
+              - /url: /internal/modules/serial-numbers
+            - link "Stock reservations" [ref=f4e218] [cursor=pointer]:
+              - /url: /internal/modules/stock-reservations
+            - link "Stock transfers" [ref=f4e219] [cursor=pointer]:
+              - /url: /internal/modules/stock-transfers
+            - link "UOM conversions" [ref=f4e220] [cursor=pointer]:
+              - /url: /internal/modules/uom-conversions
+        - generic [ref=f4e221]:
+          - heading "Production & Quality" [level=2] [ref=f4e222]
+          - generic [ref=f4e223]:
+            - link "BOM versions" [ref=f4e224] [cursor=pointer]:
+              - /url: /internal/modules/bom-versions
+            - link "Calibration records" [ref=f4e225] [cursor=pointer]:
+              - /url: /internal/modules/calibration-records
+            - link "CAPA" [ref=f4e226] [cursor=pointer]:
+              - /url: /internal/modules/capa
+            - link "Certificates of analysis" [ref=f4e227] [cursor=pointer]:
+              - /url: /internal/modules/coa
+            - link "Deviations" [ref=f4e228] [cursor=pointer]:
+              - /url: /internal/modules/deviations
+            - link "MRP runs" [ref=f4e229] [cursor=pointer]:
+              - /url: /internal/modules/mrp-runs
+            - link "Non-conformance reports" [ref=f4e230] [cursor=pointer]:
+              - /url: /internal/modules/ncr
+            - link "Quality inspections" [ref=f4e231] [cursor=pointer]:
+              - /url: /internal/modules/quality-inspections
+            - link "Routings" [ref=f4e232] [cursor=pointer]:
+              - /url: /internal/modules/routings
+            - link "Sampling plans" [ref=f4e233] [cursor=pointer]:
+              - /url: /internal/modules/sampling-plans
+            - link "Scrap records" [ref=f4e234] [cursor=pointer]:
+              - /url: /internal/modules/scrap-records
+            - link "Test methods" [ref=f4e235] [cursor=pointer]:
+              - /url: /internal/modules/test-methods
+            - link "WIP tracking" [ref=f4e236] [cursor=pointer]:
+              - /url: /internal/modules/wip-tracking
+            - link "Work centers" [ref=f4e237] [cursor=pointer]:
+              - /url: /internal/modules/work-centers
+            - link "Work orders" [ref=f4e238] [cursor=pointer]:
+              - /url: /internal/modules/work-orders
+        - generic [ref=f4e239]:
+          - heading "Procurement" [level=2] [ref=f4e240]
+          - generic [ref=f4e241]:
+            - link "AP payments" [ref=f4e242] [cursor=pointer]:
+              - /url: /internal/modules/ap-payments
+            - link "Blanket POs" [ref=f4e243] [cursor=pointer]:
+              - /url: /internal/modules/blanket-pos
+            - link "Goods receipt notes" [ref=f4e244] [cursor=pointer]:
+              - /url: /internal/modules/grn
+            - link "Landed costs" [ref=f4e245] [cursor=pointer]:
+              - /url: /internal/modules/landed-costs
+            - link "Purchase requisitions" [ref=f4e246] [cursor=pointer]:
+              - /url: /internal/modules/purchase-requisitions
+            - link "RFQ" [ref=f4e247] [cursor=pointer]:
+              - /url: /internal/modules/rfq
+            - link "Supplier returns" [ref=f4e248] [cursor=pointer]:
+              - /url: /internal/modules/supplier-returns
+            - link "Three-way match" [ref=f4e249] [cursor=pointer]:
+              - /url: /internal/modules/three-way-match
+        - generic [ref=f4e250]:
+          - heading "Finance & Accounting" [level=2] [ref=f4e251]
+          - generic [ref=f4e252]:
+            - link "Budgets" [ref=f4e253] [cursor=pointer]:
+              - /url: /internal/modules/budgets
+            - link "Cheque management" [ref=f4e254] [cursor=pointer]:
+              - /url: /internal/modules/cheque-management
+            - link "Cost centers" [ref=f4e255] [cursor=pointer]:
+              - /url: /internal/modules/cost-centers
+            - link "Currencies" [ref=f4e256] [cursor=pointer]:
+              - /url: /internal/modules/currencies
+            - link "Depreciation" [ref=f4e257] [cursor=pointer]:
+              - /url: /internal/modules/depreciation
+            - link "Dunning" [ref=f4e258] [cursor=pointer]:
+              - /url: /internal/modules/dunning
+            - link "Exchange rates" [ref=f4e259] [cursor=pointer]:
+              - /url: /internal/modules/exchange-rates
+            - link "Expense approvals" [ref=f4e260] [cursor=pointer]:
+              - /url: /internal/modules/expense-approvals
+            - link "GL accounts" [ref=f4e261] [cursor=pointer]:
+              - /url: /internal/modules/gl-accounts
+            - link "Invoice cancellations" [ref=f4e262] [cursor=pointer]:
+              - /url: /internal/modules/invoice-cancellations
+            - link "Journal entries" [ref=f4e263] [cursor=pointer]:
+              - /url: /internal/modules/journal-entries
+            - link "Payment terms" [ref=f4e264] [cursor=pointer]:
+              - /url: /internal/modules/payment-terms
+            - link "Refunds" [ref=f4e265] [cursor=pointer]:
+              - /url: /internal/modules/refunds
+            - link "Tally config" [ref=f4e266] [cursor=pointer]:
+              - /url: /internal/modules/tally-config
+            - link "Write-offs" [ref=f4e267] [cursor=pointer]:
+              - /url: /internal/modules/write-offs
+        - generic [ref=f4e268]:
+          - heading "HR & Payroll" [level=2] [ref=f4e269]
+          - generic [ref=f4e270]:
+            - link "Exit records" [ref=f4e271] [cursor=pointer]:
+              - /url: /internal/modules/exit-records
+            - link "Holiday calendar" [ref=f4e272] [cursor=pointer]:
+              - /url: /internal/modules/holiday-calendar
+            - link "Leave balances" [ref=f4e273] [cursor=pointer]:
+              - /url: /internal/modules/leave-balances
+            - link "Leave types" [ref=f4e274] [cursor=pointer]:
+              - /url: /internal/modules/leave-types
+            - link "Payroll components" [ref=f4e275] [cursor=pointer]:
+              - /url: /internal/modules/payroll-components
+            - link "Recruitment" [ref=f4e276] [cursor=pointer]:
+              - /url: /internal/modules/recruitment
+            - link "Salary structures" [ref=f4e277] [cursor=pointer]:
+              - /url: /internal/modules/salary-structures
+            - link "Shifts" [ref=f4e278] [cursor=pointer]:
+              - /url: /internal/modules/shifts
+            - link "Tax declarations" [ref=f4e279] [cursor=pointer]:
+              - /url: /internal/modules/tax-declarations
+            - link "Training" [ref=f4e280] [cursor=pointer]:
+              - /url: /internal/modules/training
+        - generic [ref=f4e281]:
+          - heading "Logistics & Delivery" [level=2] [ref=f4e282]
+          - generic [ref=f4e283]:
+            - link "Freight costs" [ref=f4e284] [cursor=pointer]:
+              - /url: /internal/modules/freight-costs
+            - link "Pick & pack" [ref=f4e285] [cursor=pointer]:
+              - /url: /internal/modules/pick-pack
+            - link "Returns (RMA)" [ref=f4e286] [cursor=pointer]:
+              - /url: /internal/modules/returns
+            - link "Route plans" [ref=f4e287] [cursor=pointer]:
+              - /url: /internal/modules/route-plans
+            - link "Shipments" [ref=f4e288] [cursor=pointer]:
+              - /url: /internal/modules/shipments
+            - link "Vehicles" [ref=f4e289] [cursor=pointer]:
+              - /url: /internal/modules/vehicles
+        - generic [ref=f4e290]:
+          - heading "Sales & CRM" [level=2] [ref=f4e291]
+          - generic [ref=f4e292]:
+            - link "Campaigns" [ref=f4e293] [cursor=pointer]:
+              - /url: /internal/modules/campaigns
+            - link "Lead activities" [ref=f4e294] [cursor=pointer]:
+              - /url: /internal/modules/lead-activities
+        - generic [ref=f4e295]:
+          - heading "Platform / Admin" [level=2] [ref=f4e296]
+          - generic [ref=f4e297]:
+            - link "Audit diff" [ref=f4e298] [cursor=pointer]:
+              - /url: /internal/modules/audit-diff
+            - link "Document folders" [ref=f4e299] [cursor=pointer]:
+              - /url: /internal/modules/document-folders
+            - link "Documents" [ref=f4e300] [cursor=pointer]:
+              - /url: /internal/modules/documents
+            - link "Global search index" [ref=f4e301] [cursor=pointer]:
+              - /url: /internal/modules/global-search-index
+            - link "KPI snapshots" [ref=f4e302] [cursor=pointer]:
+              - /url: /internal/modules/kpi-snapshots
+            - link "Notification channels" [ref=f4e303] [cursor=pointer]:
+              - /url: /internal/modules/notification-channels
+            - link "Notification templates" [ref=f4e304] [cursor=pointer]:
+              - /url: /internal/modules/notification-templates
+            - link "Password resets" [ref=f4e305] [cursor=pointer]:
+              - /url: /internal/modules/password-resets
+            - link "Scheduled reports" [ref=f4e306] [cursor=pointer]:
+              - /url: /internal/modules/scheduled-reports
+            - link "Sessions" [ref=f4e307] [cursor=pointer]:
+              - /url: /internal/modules/sessions
+            - link "User preferences" [ref=f4e308] [cursor=pointer]:
+              - /url: /internal/modules/user-preferences
+            - link "Workflows" [ref=f4e309] [cursor=pointer]:
+              - /url: /internal/modules/workflows
+    - button "Open ERP assistant" [ref=f4e310]
+  - button "Open Next.js Dev Tools" [ref=f4e318] [cursor=pointer]

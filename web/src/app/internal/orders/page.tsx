@@ -25,12 +25,29 @@ export default async function DispatchQueuePage() {
       profile={profile}
       title="Move product forward."
     >
-      <section className="grid gap-4 sm:grid-cols-2">
+      <section className="grid gap-3 sm:grid-cols-3" aria-label="Dispatch workflow">
+        <div className="rounded-2xl border border-[#e8ede6] p-4">
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#6f8c3b]">1 Review approved orders</p>
+          <p className="mt-2 text-sm leading-6 text-[#718075]">Check the dealer, amount and PDF before moving the order.</p>
+        </div>
+        <div className="rounded-2xl border border-[#e8ede6] p-4">
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#6f8c3b]">2 Mark dispatched</p>
+          <p className="mt-2 text-sm leading-6 text-[#718075]">Record the dispatch in one primary action on the chosen order.</p>
+        </div>
+        <div className="rounded-2xl border border-[#e8ede6] p-4">
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#6f8c3b]">3 Check history</p>
+          <p className="mt-2 text-sm leading-6 text-[#718075]">Look up dispatched orders by date and tracking note.</p>
+        </div>
+      </section>
+      <section className="mt-6 grid gap-4 sm:grid-cols-2">
         <MetricCard detail="Approved and ready" label="Dispatch queue" value={String(ready.length).padStart(2, "0")} />
         <MetricCard detail="Visible dispatched orders" label="Dispatched" value={String(dispatched.length).padStart(2, "0")} />
       </section>
       <div className="mt-6">
-        <DataPanel description="Only approved orders can be marked dispatched." title="Ready to dispatch">
+        <DataPanel
+          description="Queue: only approved orders appear here. Mark dispatched is the single primary action; PDF links stay secondary."
+          title="Ready to dispatch"
+        >
           {ready.length ? (
             <div className="space-y-4">
               {ready.map((order) => (
@@ -63,12 +80,12 @@ export default async function DispatchQueuePage() {
               ))}
             </div>
           ) : (
-            <EmptyState message="No approved orders are ready for dispatch." />
+            <EmptyState message="Nothing is waiting to be dispatched. Orders appear here after the approval step is complete." />
           )}
         </DataPanel>
       </div>
       <div className="mt-6">
-        <DataPanel description="Recent delivery records and tracking notes." title="Dispatched history">
+        <DataPanel description="History: recent delivery records, dates and tracking notes." title="Dispatched history">
           {dispatched.length ? (
             <div className="divide-y divide-[#e8ede6]">
               {dispatched.map((order) => (

@@ -1,0 +1,58 @@
+﻿routes=57
+dealer/catalog/page.tsx | signed-in (portal guard) | Build your next order.
+dealer/orders/page.tsx | signed-in (portal guard) | See every step.
+dealer/page.tsx | signed-in (portal guard) | Order with clarity.
+internal/admin/dealers/page.tsx | admin | Onboard a dealer.
+internal/admin/page.tsx | admin | Keep the master data honest.
+internal/assets/page.tsx | admin,production_manager,inventory_manager | Assets & maintenance
+internal/attendance/page.tsx | admin,production_manager,inventory_manager,finance | Attendance
+internal/audit/page.tsx | admin | Audit log
+internal/bank-statements/page.tsx | admin,finance | Bank statements
+internal/bank/page.tsx | admin,finance | Bank accounts
+internal/communications/page.tsx | admin,sales_rep,sales_manager,sales_director,finance | Communications
+internal/credit-notes/page.tsx | admin,finance | Credit / debit notes
+internal/delivery-tracking/page.tsx | admin,logistics | Delivery tracking
+internal/delivery/page.tsx | admin,logistics | Know where every consignment is.
+internal/demand-forecasts/page.tsx | admin,production_manager,inventory_manager,sales_manager,sales_director | Demand forecasts
+internal/departments/page.tsx | admin | Departments
+internal/designations/page.tsx | admin | Designations
+internal/discount-schemes/page.tsx | admin,finance,sales_manager,sales_director | Discount schemes
+internal/employees/page.tsx | admin,production_manager,inventory_manager,finance | Employees & HR
+internal/finance/invoices/[id]/page.tsx | admin,finance,dealer | 
+internal/finance/page.tsx | admin,finance | Know where every rupee stands.
+internal/inventory/page.tsx | admin,production_manager,inventory_manager | Know every unit.
+internal/leads/page.tsx | admin,sales_rep,sales_manager,sales_director | Leads & opportunities
+internal/leave/page.tsx | admin,production_manager,inventory_manager,finance | Leave requests
+internal/modules/[slug]/page.tsx | admin | 
+internal/modules/page.tsx | admin | Modules hub
+internal/notifications/page.tsx | admin | Notifications
+internal/opportunities/page.tsx | admin,sales_rep,sales_manager,sales_director | Opportunities
+internal/orders/page.tsx | admin,logistics | Move product forward.
+internal/org-chart/page.tsx | admin,production_manager,inventory_manager,qc_staff,logistics,finance | The organization chart.
+internal/page.tsx | signed-in (portal guard) | Run the business.
+internal/payroll/page.tsx | admin,finance | Payroll
+internal/payslips/page.tsx | admin,finance | Salary slips
+internal/periods/page.tsx | admin,finance | Financial periods
+internal/production/page.tsx | admin,production_manager | Make every batch count.
+internal/purchasing/[id]/page.tsx | admin,inventory_manager,production_manager,finance | 
+internal/purchasing/page.tsx | signed-in (portal guard) | Buy what production will ask for.
+internal/quality/page.tsx | admin,qc_staff,production_manager | Clear the quality queue.
+internal/quotations/page.tsx | admin,sales_rep,sales_manager,sales_director | Quotations
+internal/reorder-rules/page.tsx | admin,inventory_manager,production_manager | Reorder rules
+internal/roles-permissions/page.tsx | admin | Roles & permissions
+internal/settings/page.tsx | admin | Settings and administration.
+internal/tickets/page.tsx | admin,finance,sales_manager,sales_director,logistics,production_manager,inventory_manager,qc_staff | Tickets & complaints
+internal/users/page.tsx | admin | Users and roles.
+internal/visit-reports/page.tsx | admin,sales_rep,sales_manager,sales_director | Visit reports
+login/dealer/page.tsx | signed-in (portal guard) | 
+login/internal/page.tsx | signed-in (portal guard) | 
+login/page.tsx | signed-in (portal guard) | 
+login/sales/page.tsx | signed-in (portal guard) | 
+page.tsx | signed-in (portal guard) | 
+sales/orders/[id]/page.tsx | admin,sales_rep,sales_manager,sales_director,logistics,finance,dealer | 
+sales/orders/page.tsx | signed-in (portal guard) | Keep orders moving.
+sales/page.tsx | signed-in (portal guard) | Move every account.
+sales/reports/page.tsx | signed-in (portal guard) | See the shape of the book.
+sales/team/page.tsx | signed-in (portal guard) | Rep coverage.
+search/page.tsx | signed-in (portal guard) | Search
+unauthorized/page.tsx | signed-in (portal guard) | 

@@ -2,6 +2,7 @@ import { PortalShell } from "../../../components/portal-shell";
 import { requireProfile } from "../../../lib/auth";
 import { MODULES } from "../../../lib/modules-config";
 import Link from "next/link";
+import Form from "next/form";
 
 const roles = ["admin"] as const;
 
@@ -40,10 +41,15 @@ const CATEGORY_ORDER = [
   "Finance & Accounting", "HR & Payroll", "Logistics & Delivery", "Sales & CRM", "Platform / Admin",
 ];
 
-export default async function ModulesHubPage() {
+export default async function ModulesHubPage({ searchParams }: { searchParams: Promise<{ q?: string | string[] }> }) {
   const profile = await requireProfile(roles);
+  const params = await searchParams;
+  const query = (Array.isArray(params.q) ? params.q[0] : params.q ?? "").trim();
+  const needle = query.toLowerCase();
+  const visibleModules = needle ? MODULES.filter((m) => m.title.toLowerCase().includes(needle)) : MODULES;
+
   const grouped: Record<string, typeof MODULES> = {};
-  for (const m of MODULES) {
+  for (const m of visibleModules) {
     const cat = CATEGORY[m.slug] || "Other";
     (grouped[cat] ||= []).push(m);
   }
@@ -51,14 +57,28 @@ export default async function ModulesHubPage() {
   return (
     <PortalShell description="All extended modules grouped by category." eyebrow="Internal operations / modules" highlights={["Modules grouped by category for easy navigation."]} profile={profile} title="Modules hub">
       <div className="space-y-8">
-        {CATEGORY_ORDER.filter((c) => grouped[c]?.length).map((cat) => (
+        <Form action="/internal/modules" className="flex flex-wrap items-end gap-3 rounded-2xl border border-[#dfe6dc] bg-white p-4 shadow-[var(--raised-sm)]">
+          <label className="flex min-w-[18rem] flex-1 flex-col gap-2 text-sm font-semibold text-[#334536]" htmlFor="module-search">
+            Search module titles
+            <input className="rounded-xl border border-[#d6e1ce] px-3 py-2 text-sm font-normal" defaultValue={query} id="module-search" name="q" placeholder="Start typing a module name" type="search" />
+          </label>
+          <button className="rounded-xl bg-[#27312d] px-5 py-2 text-sm font-bold text-white" type="submit">Search</button>
+          {query ? <Link className="px-2 py-2 text-sm font-semibold text-[#4e741d] underline" href="/internal/modules">Clear</Link> : null}
+        </Form>
+        {query ? <p className="text-sm text-[#66766a]">Showing {visibleModules.length} of {MODULES.length} modules for “{query}”.</p> : null}
+        {visibleModules.length === 0 ? (
+          <p className="rounded-2xl border border-[#dfe6dc] bg-white p-5 text-sm text-[#66766a]">No module titles match “{query}”. <Link className="font-semibold text-[#4e741d] underline" href="/internal/modules">Show all modules</Link>.</p>
+        ) : CATEGORY_ORDER.filter((c) => grouped[c]?.length).map((cat) => (
           <section key={cat}>
             <h2 className="mb-3 text-lg font-semibold text-[#27312d]">{cat}</h2>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {grouped[cat].sort((a, b) => a.title.localeCompare(b.title)).map((m) => (
-                <Link className="rounded-2xl border border-[#dfe6dc] bg-white p-4 text-sm font-semibold text-[#27312d] shadow-[var(--raised-sm)] transition hover:border-[#9db56a]" href={`/internal/modules/${m.slug}`} key={m.slug}>
-                  {m.title}
-                </Link>
+              {[...grouped[cat]].sort((a, b) => a.title.localeCompare(b.title)).map((m) => (
+                <article className="rounded-2xl border border-[#dfe6dc] bg-white p-4 shadow-[var(--raised-sm)] transition hover:border-[#9db56a]" key={m.slug}>
+                  <p className="text-sm font-semibold text-[#27312d]">{m.title}</p>
+                  <Link className="mt-3 inline-flex rounded-xl border border-[#d6e1ce] px-3 py-2 text-sm font-bold text-[#334536] hover:bg-[#f6f8f3]" href={`/internal/modules/${m.slug}`}>
+                    Open {m.title}
+                  </Link>
+                </article>
               ))}
             </div>
           </section>

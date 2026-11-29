@@ -1,0 +1,63 @@
+<h2>What shape should the full salary slip take?</h2>
+<p class="subtitle">All three show the same Indian statutory fields — the difference is how the page is organised and what you can do with it. Click an option to select it.</p>
+
+<div class="cards">
+  <div class="card" data-choice="a4" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#fff;color:#15221b;padding:10px 12px;font-family:Georgia,serif;font-size:10px;border:1px solid #d9ded6;min-height:300px">
+        <div style="text-align:center;border-bottom:2px solid #15221b;padding-bottom:6px">
+          <strong style="font-size:13px">QSA INDUSTRIES</strong><br/>
+          <span style="font-size:8px">Payslip · GSTIN 27AAAAA0000A1Z5 · PAN AAAAQ1234F</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;margin:8px 0;font-size:8px">
+          <span>Arjun Mehta · MD · Administration<br/>PAN: ABCDE1234F · UAN: 100123456789</span>
+          <span style="text-align:right">Nov 2026 · Paid days 22/22<br/>Joined 01 Jan 2024 · Bank ****1234</span>
+        </div>
+        <table style="width:100%;border-collapse:collapse;font-size:8px">
+          <tr><th style="text-align:left;border-bottom:1px solid #999">Earnings</th><th style="text-align:right;border-bottom:1px solid #999">₹</th><th style="text-align:left;border-bottom:1px solid #999">Deductions</th><th style="text-align:right;border-bottom:1px solid #999">₹</th></tr>
+          <tr><td>Basic</td><td style="text-align:right">30,000</td><td>EPF (12%)</td><td style="text-align:right">3,600</td></tr>
+          <tr><td>HRA</td><td style="text-align:right">12,000</td><td>ESI</td><td style="text-align:right">700</td></tr>
+          <tr><td>Dearness allowance</td><td style="text-align:right">5,000</td><td>Professional tax</td><td style="text-align:right">200</td></tr>
+          <tr><td>Conveyance</td><td style="text-align:right">3,000</td><td>TDS</td><td style="text-align:right">700</td></tr>
+          <tr><td><strong>Total</strong></td><td style="text-align:right"><strong>50,000</strong></td><td><strong>Total</strong></td><td style="text-align:right"><strong>5,000</strong></td></tr>
+        </table>
+        <div style="margin-top:8px;border-top:1px solid #999;padding-top:5px;font-size:9px"><strong>Net pay ₹45,000</strong> · Forty five thousand only</div>
+        <div style="margin-top:12px;font-size:8px;display:flex;justify-content:space-between"><span>Attendance: 22 paid / 22 working</span><span>Authorised signatory</span></div>
+        <div style="margin-top:6px;font-size:7px;color:#666">Place: Mumbai · Date: 30 Nov 2026 · This is a computer-generated statement.</div>
+      </div>
+    </div>
+    <div class="card-body"><h3>A4 statutory slip</h3><p>One document: employer header, employee/statutory IDs, earnings vs deductions, net in words, attendance, sign-off. Print-ready by design.</p></div>
+  </div>
+
+  <div class="card" data-choice="dashboard" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#f6f7f4;color:#15221b;padding:12px;font-family:system-ui,sans-serif;font-size:10px;border:1px solid #d9ded6;min-height:300px">
+        <div style="display:flex;justify-content:space-between;align-items:center"><strong>Arjun Mehta — Nov 2026</strong><span style="background:#15221b;color:#d8f35b;padding:3px 6px;font-size:8px">Download PDF</span></div>
+        <div style="background:#15221b;color:#d8f35b;padding:10px;margin:8px 0"><div style="font-size:8px">NET PAY</div><div style="font-size:20px;font-weight:700">₹45,000</div><div style="font-size:8px">after ₹5,000 deductions on ₹50,000 gross</div></div>
+        <div style="display:flex;gap:6px">
+          <div style="flex:1;background:#fff;border:1px solid #e3e7df;padding:6px"><div style="font-size:8px;font-weight:700;border-bottom:1px solid #ddd">Earnings</div><div style="font-size:8px;margin-top:4px">Basic 30,000<br/>HRA 12,000<br/>DA 5,000<br/>Conveyance 3,000</div></div>
+          <div style="flex:1;background:#fff;border:1px solid #e3e7df;padding:6px"><div style="font-size:8px;font-weight:700;border-bottom:1px solid #ddd">Deductions</div><div style="font-size:8px;margin-top:4px">EPF 3,600<br/>ESI 700<br/>PT 200<br/>TDS 700</div></div>
+        </div>
+        <div style="background:#fff;border:1px solid #e3e7df;padding:6px;margin-top:6px;font-size:8px"><strong>Statutory &amp; bank</strong><br/>UAN 100123456789 · PAN ABCDE1234F · EPF MH123 · ESI 510012345 · Bank ****1234 / IFSC HDFC0001234</div>
+        <div style="font-size:8px;margin-top:6px">Attendance 22/22 · Paid days 22 · LWP 0 · Amount in words: Forty five thousand only</div>
+      </div>
+    </div>
+    <div class="card-body"><h3>Screen-first dashboard</h3><p>Big net-pay figure, cards for earnings/deductions, statutory strip. Easy to scan on a monitor; printing needs a separate print stylesheet.</p></div>
+  </div>
+
+  <div class="card" data-choice="preview" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#eceeea;padding:10px;border:1px solid #d9ded6;font-family:system-ui,sans-serif;font-size:10px;min-height:300px">
+        <div style="display:flex;justify-content:space-between;margin-bottom:8px"><strong>Salary slip · Arjun Mehta</strong><span><span style="border:1px solid #999;padding:3px 5px;font-size:8px">Print</span> <span style="background:#15221b;color:#d8f35b;padding:3px 6px;font-size:8px">Download PDF</span></span></div>
+        <div style="background:#fff;box-shadow:0 1px 4px #aaa;padding:10px;font-family:Georgia,serif;color:#15221b;font-size:9px">
+          <div style="text-align:center;border-bottom:2px solid #15221b"><strong>QSA INDUSTRIES</strong><br/><span style="font-size:7px">Statutory salary slip · Nov 2026</span></div>
+          <div style="display:flex;justify-content:space-between;font-size:7px;margin:6px 0"><span>Arjun Mehta · Managing Director<br/>PAN ABCDE1234F · UAN 100123456789</span><span style="text-align:right">Paid days 22 / 22<br/>Bank ****1234 · IFSC HDFC0001234</span></div>
+          <table style="width:100%;border-collapse:collapse;font-size:7px"><tr><th style="text-align:left;border-bottom:1px solid #999">Earnings</th><th style="text-align:right;border-bottom:1px solid #999">₹</th><th style="text-align:left;border-bottom:1px solid #999">Deductions</th><th style="text-align:right;border-bottom:1px solid #999">₹</th></tr><tr><td>Basic / HRA / DA / Conveyance</td><td style="text-align:right">50,000</td><td>EPF / ESI / PT / TDS</td><td style="text-align:right">5,000</td></tr><tr><td><strong>Gross</strong></td><td style="text-align:right"><strong>50,000</strong></td><td><strong>Net</strong></td><td style="text-align:right"><strong>45,000</strong></td></tr></table>
+          <div style="font-size:7px;margin-top:6px;border-top:1px solid #999;padding-top:4px">Forty five thousand only · Authorised signatory · Place/date</div>
+        </div>
+        <div style="font-size:8px;color:#666;margin-top:6px">Same document on screen and in the PDF — no fields dropped in export.</div>
+      </div>
+    </div>
+    <div class="card-body"><h3>A4 preview + actions <span style="color:#6f8c3b">(recommended)</span></h3><p>A printable slip shown on screen with Print and Download PDF beside it. One template, so what you review is exactly what you export.</p></div>
+  </div>
+</div>

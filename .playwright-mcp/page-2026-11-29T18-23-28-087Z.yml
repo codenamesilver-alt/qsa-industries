@@ -1,0 +1,546 @@
+- generic [active] [ref=f7e1]:
+  - main [ref=f7e2]:
+    - navigation "Main navigation" [ref=f7e3]:
+      - list [ref=f7e4]:
+        - listitem [ref=f7e5]:
+          - link "Q QSA ERP" [ref=f7e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f7e7]: Q
+            - generic [ref=f7e8]: QSA ERP
+        - listitem [aria-hidden] [ref=f7e9]
+        - listitem [ref=f7e10]:
+          - link "DH Dashboard" [ref=f7e11] [cursor=pointer]:
+            - /url: /internal
+            - generic [ref=f7e12]: DH
+            - generic [ref=f7e13]: Dashboard
+        - listitem [ref=f7e14]:
+          - link "AE Assets" [ref=f7e15] [cursor=pointer]:
+            - /url: /internal/assets
+            - generic [ref=f7e16]: AE
+            - generic [ref=f7e17]: Assets
+        - listitem [ref=f7e18]:
+          - link "AT Attendance" [ref=f7e19] [cursor=pointer]:
+            - /url: /internal/attendance
+            - generic [ref=f7e20]: AT
+            - generic [ref=f7e21]: Attendance
+        - listitem [ref=f7e22]:
+          - link "AU Audit log" [ref=f7e23] [cursor=pointer]:
+            - /url: /internal/audit
+            - generic [ref=f7e24]: AU
+            - generic [ref=f7e25]: Audit log
+        - listitem [ref=f7e26]:
+          - link "BA Bank accounts" [ref=f7e27] [cursor=pointer]:
+            - /url: /internal/bank
+            - generic [ref=f7e28]: BA
+            - generic [ref=f7e29]: Bank accounts
+        - listitem [ref=f7e30]:
+          - link "BT Bank statements" [ref=f7e31] [cursor=pointer]:
+            - /url: /internal/bank-statements
+            - generic [ref=f7e32]: BT
+            - generic [ref=f7e33]: Bank statements
+        - listitem [ref=f7e34]:
+          - link "CO Communications" [ref=f7e35] [cursor=pointer]:
+            - /url: /internal/communications
+            - generic [ref=f7e36]: CO
+            - generic [ref=f7e37]: Communications
+        - listitem [ref=f7e38]:
+          - link "CR Credit notes" [ref=f7e39] [cursor=pointer]:
+            - /url: /internal/credit-notes
+            - generic [ref=f7e40]: CR
+            - generic [ref=f7e41]: Credit notes
+        - listitem [ref=f7e42]:
+          - link "DE Dealer onboarding" [ref=f7e43] [cursor=pointer]:
+            - /url: /internal/admin/dealers
+            - generic [ref=f7e44]: DE
+            - generic [ref=f7e45]: Dealer onboarding
+        - listitem [ref=f7e46]:
+          - link "DT Demand forecasts" [ref=f7e47] [cursor=pointer]:
+            - /url: /internal/demand-forecasts
+            - generic [ref=f7e48]: DT
+            - generic [ref=f7e49]: Demand forecasts
+        - listitem [ref=f7e50]:
+          - link "DE Departments" [ref=f7e51] [cursor=pointer]:
+            - /url: /internal/departments
+            - generic [ref=f7e52]: DE
+            - generic [ref=f7e53]: Departments
+        - listitem [ref=f7e54]:
+          - link "DE Delivery board" [ref=f7e55] [cursor=pointer]:
+            - /url: /internal/delivery
+            - generic [ref=f7e56]: DE
+            - generic [ref=f7e57]: Delivery board
+        - listitem [ref=f7e58]:
+          - link "DE Delivery tracking" [ref=f7e59] [cursor=pointer]:
+            - /url: /internal/delivery-tracking
+            - generic [ref=f7e60]: DE
+            - generic [ref=f7e61]: Delivery tracking
+        - listitem [ref=f7e62]:
+          - link "DI Designations" [ref=f7e63] [cursor=pointer]:
+            - /url: /internal/designations
+            - generic [ref=f7e64]: DI
+            - generic [ref=f7e65]: Designations
+        - listitem [ref=f7e66]:
+          - link "DC Discount schemes" [ref=f7e67] [cursor=pointer]:
+            - /url: /internal/discount-schemes
+            - generic [ref=f7e68]: DC
+            - generic [ref=f7e69]: Discount schemes
+        - listitem [ref=f7e70]:
+          - link "DP Dispatch queue" [ref=f7e71] [cursor=pointer]:
+            - /url: /internal/orders
+            - generic [ref=f7e72]: DP
+            - generic [ref=f7e73]: Dispatch queue
+        - listitem [ref=f7e74]:
+          - link "EM Employees" [ref=f7e75] [cursor=pointer]:
+            - /url: /internal/employees
+            - generic [ref=f7e76]: EM
+            - generic [ref=f7e77]: Employees
+        - listitem [ref=f7e78]:
+          - link "FI Finance" [ref=f7e79] [cursor=pointer]:
+            - /url: /internal/finance
+            - generic [ref=f7e80]: FI
+            - generic [ref=f7e81]: Finance
+        - listitem [ref=f7e82]:
+          - link "FI Financial periods" [ref=f7e83] [cursor=pointer]:
+            - /url: /internal/periods
+            - generic [ref=f7e84]: FI
+            - generic [ref=f7e85]: Financial periods
+        - listitem [ref=f7e86]:
+          - link "IN Inventory" [ref=f7e87] [cursor=pointer]:
+            - /url: /internal/inventory
+            - generic [ref=f7e88]: IN
+            - generic [ref=f7e89]: Inventory
+        - listitem [ref=f7e90]:
+          - link "LE Leads" [ref=f7e91] [cursor=pointer]:
+            - /url: /internal/leads
+            - generic [ref=f7e92]: LE
+            - generic [ref=f7e93]: Leads
+        - listitem [ref=f7e94]:
+          - link "LE Leave" [ref=f7e95] [cursor=pointer]:
+            - /url: /internal/leave
+            - generic [ref=f7e96]: LE
+            - generic [ref=f7e97]: Leave
+        - listitem [ref=f7e98]:
+          - link "M Modules hub" [ref=f7e99] [cursor=pointer]:
+            - /url: /internal/modules
+            - generic [ref=f7e100]: M
+            - generic [ref=f7e101]: Modules hub
+        - listitem [ref=f7e102]:
+          - link "NO Notifications" [ref=f7e103] [cursor=pointer]:
+            - /url: /internal/notifications
+            - generic [ref=f7e104]: "NO"
+            - generic [ref=f7e105]: Notifications
+        - listitem [ref=f7e106]:
+          - link "OP Opportunities" [ref=f7e107] [cursor=pointer]:
+            - /url: /internal/opportunities
+            - generic [ref=f7e108]: OP
+            - generic [ref=f7e109]: Opportunities
+        - listitem [ref=f7e110]:
+          - link "OR Organization" [ref=f7e111] [cursor=pointer]:
+            - /url: /internal/org-chart
+            - generic [ref=f7e112]: OR
+            - generic [ref=f7e113]: Organization
+        - listitem [ref=f7e114]:
+          - link "PA Payroll" [ref=f7e115] [cursor=pointer]:
+            - /url: /internal/payroll
+            - generic [ref=f7e116]: PA
+            - generic [ref=f7e117]: Payroll
+        - listitem [ref=f7e118]:
+          - link "PR Production" [ref=f7e119] [cursor=pointer]:
+            - /url: /internal/production
+            - generic [ref=f7e120]: PR
+            - generic [ref=f7e121]: Production
+        - listitem [ref=f7e122]:
+          - link "PI Purchasing" [ref=f7e123] [cursor=pointer]:
+            - /url: /internal/purchasing
+            - generic [ref=f7e124]: PI
+            - generic [ref=f7e125]: Purchasing
+        - listitem [ref=f7e126]:
+          - link "QU Quality" [ref=f7e127] [cursor=pointer]:
+            - /url: /internal/quality
+            - generic [ref=f7e128]: QU
+            - generic [ref=f7e129]: Quality
+        - listitem [ref=f7e130]:
+          - link "QU Quotations" [ref=f7e131] [cursor=pointer]:
+            - /url: /internal/quotations
+            - generic [ref=f7e132]: QU
+            - generic [ref=f7e133]: Quotations
+        - listitem [ref=f7e134]:
+          - link "RE Reorder rules" [ref=f7e135] [cursor=pointer]:
+            - /url: /internal/reorder-rules
+            - generic [ref=f7e136]: RE
+            - generic [ref=f7e137]: Reorder rules
+        - listitem [ref=f7e138]:
+          - link "R Roles & permissions" [ref=f7e139] [cursor=pointer]:
+            - /url: /internal/roles-permissions
+            - generic [ref=f7e140]: R
+            - generic [ref=f7e141]: Roles & permissions
+        - listitem [ref=f7e142]:
+          - link "RE Reporting" [ref=f7e143] [cursor=pointer]:
+            - /url: /sales/reports
+            - generic [ref=f7e144]: RE
+            - generic [ref=f7e145]: Reporting
+        - listitem [ref=f7e146]:
+          - link "SL Salary slips" [ref=f7e147] [cursor=pointer]:
+            - /url: /internal/payslips
+            - generic [ref=f7e148]: SL
+            - generic [ref=f7e149]: Salary slips
+        - listitem [ref=f7e150]:
+          - link "S Sales orders" [ref=f7e151] [cursor=pointer]:
+            - /url: /sales/orders
+            - generic [ref=f7e152]: S
+            - generic [ref=f7e153]: Sales orders
+        - listitem [ref=f7e154]:
+          - link "TI Tickets" [ref=f7e155] [cursor=pointer]:
+            - /url: /internal/tickets
+            - generic [ref=f7e156]: TI
+            - generic [ref=f7e157]: Tickets
+        - listitem [ref=f7e158]:
+          - link "VI Visit reports" [ref=f7e159] [cursor=pointer]:
+            - /url: /internal/visit-reports
+            - generic [ref=f7e160]: VI
+            - generic [ref=f7e161]: Visit reports
+        - listitem [ref=f7e162]:
+          - link "SE Settings" [ref=f7e163] [cursor=pointer]:
+            - /url: /internal/settings
+            - generic [ref=f7e164]: SE
+            - generic [ref=f7e165]: Settings
+        - listitem [aria-hidden] [ref=f7e166]
+        - listitem [ref=f7e167]:
+          - button "SO Sign out" [ref=f7e168] [cursor=pointer]:
+            - generic [ref=f7e169]: SO
+            - generic [ref=f7e170]: Sign out
+    - generic [ref=f7e172]:
+      - generic [ref=f7e173]:
+        - generic [ref=f7e174]: Workspace / Sales management / order lifecycle
+        - generic [ref=f7e176]:
+          - generic [ref=f7e177]:
+            - textbox "Search" [ref=f7e181]:
+              - /placeholder: Search anything?
+            - button "Search submit" [ref=f7e182]: Go
+          - button "Notifications" [ref=f7e183]
+          - generic [ref=f7e186]:
+            - generic [ref=f7e187]: AM
+            - generic [ref=f7e188]:
+              - generic [ref=f7e189]: Arjun Mehta
+              - text: Admin
+          - button "Sign out" [ref=f7e190]
+      - generic [ref=f7e192]:
+        - generic [ref=f7e193]: Sales management / order lifecycle
+        - heading "Keep orders moving." [level=1] [ref=f7e194]
+        - paragraph [ref=f7e195]: Review order lines, credit exposure, approvals, overrides, escalation, and dispatch readiness.
+        - button "Know more" [ref=f7e197]:
+          - text: Know more
+          - generic [aria-hidden] [ref=f7e198]: ▾
+      - generic [ref=f7e199]:
+        - generic [ref=f7e200]:
+          - generic [ref=f7e201]:
+            - paragraph [ref=f7e202]: Manager queue
+            - paragraph [ref=f7e203]: "02"
+            - paragraph [ref=f7e204]: Visible pending orders
+          - generic [ref=f7e205]:
+            - paragraph [ref=f7e206]: Director queue
+            - paragraph [ref=f7e207]: "00"
+            - paragraph [ref=f7e208]: Visible escalated orders
+          - generic [ref=f7e209]:
+            - paragraph [ref=f7e210]: Approved
+            - paragraph [ref=f7e211]: "06"
+            - paragraph [ref=f7e212]: Ready for dispatch
+        - generic [ref=f7e214]:
+          - generic [ref=f7e215]:
+            - generic [ref=f7e216]:
+              - paragraph [ref=f7e217]: QSA control panel
+              - heading "Create an order" [level=2] [ref=f7e218]
+            - paragraph [ref=f7e219]: Normal entry stays with the dealer, who builds their own order in the dealer catalogue. Sales staff use proxy or manual entry here when an order must be raised on a dealer's behalf.
+          - generic [ref=f7e221]:
+            - paragraph [ref=f7e222]: "Normal entry: the dealer submits their own order. Proxy entry: you place it for a mapped dealer. Manual entry: you set custom lines and prices."
+            - generic [ref=f7e223]:
+              - heading "Proxy order" [level=3] [ref=f7e224]
+              - paragraph [ref=f7e225]: Raise an order on behalf of any active dealer, for data repair taken over the phone.
+              - generic [ref=f7e227]:
+                - link "PDF Help" [ref=f7e229] [cursor=pointer]:
+                  - /url: /guides/07-proxy-orders.pdf
+                - generic [ref=f7e233]:
+                  - generic [ref=f7e234]:
+                    - text: Dealer
+                    - combobox "Dealer" [ref=f7e235]:
+                      - option "Coastal Agri Enterprises · South" [selected]
+                      - option "GreenFields Agro · North"
+                      - option "Highland Feeds · East"
+                      - option "Riverbend Traders · North"
+                      - option "Sunrise Poultry · West"
+                  - generic [ref=f7e236]:
+                    - text: Requested delivery date
+                    - textbox "Requested delivery date" [ref=f7e237]
+                - paragraph [ref=f7e238]: Loading this dealer's prices…
+                - generic [ref=f7e239]:
+                  - generic [ref=f7e240]:
+                    - paragraph [ref=f7e241]: Order total
+                    - paragraph [ref=f7e242]: ₹0
+                    - paragraph [ref=f7e243]: Priced from the dealer's own price list, falling back to the standard dealer price and then the catalogue. This is the total the order will be charged at.
+                  - button "Submit proxy order" [disabled] [ref=f7e244]
+            - generic [ref=f7e245]:
+              - heading "Manual sales order" [level=3] [ref=f7e246]
+              - paragraph [ref=f7e247]: Create a sales order manually for any dealer, with custom product lines and prices.
+              - generic [ref=f7e249]:
+                - link "PDF Help" [ref=f7e251] [cursor=pointer]:
+                  - /url: /guides/28-manual-sales-orders.pdf
+                - generic [ref=f7e255]:
+                  - generic [ref=f7e256]:
+                    - text: Dealer
+                    - combobox "Dealer" [ref=f7e257]:
+                      - option "Select dealer" [selected]
+                      - option "Coastal Agri Enterprises"
+                      - option "GreenFields Agro"
+                      - option "Highland Feeds"
+                      - option "Riverbend Traders"
+                      - option "Sunrise Poultry"
+                  - generic [ref=f7e258]:
+                    - text: Status
+                    - combobox "Status" [ref=f7e259]:
+                      - option "Pending"
+                      - option "Approved" [selected]
+                      - option "Dispatched"
+                  - generic [ref=f7e260]:
+                    - text: Requested delivery date
+                    - textbox "Requested delivery date" [ref=f7e261]
+                - generic [ref=f7e262]:
+                  - generic [ref=f7e263]:
+                    - combobox [ref=f7e264]:
+                      - option "Product" [selected]
+                      - option "Broiler Feed 50kg (FG-002)"
+                      - option "Cattle Feed 50kg (FG-003)"
+                      - option "Fish Feed 25kg (FG-004)"
+                      - option "Layer Feed 50kg (FG-001)"
+                      - option "Maize (RM-002)"
+                      - option "Soybean Meal (RM-001)"
+                      - option "Wheat Bran (RM-003)"
+                    - spinbutton "Qty" [ref=f7e265]: "1"
+                    - spinbutton "Unit price" [ref=f7e266]
+                    - button "Remove" [ref=f7e267]
+                  - button "Add line" [ref=f7e268]
+                - button "Create manual sales order" [ref=f7e269]
+        - generic [ref=f7e271]:
+          - generic [ref=f7e272]:
+            - generic [ref=f7e273]:
+              - paragraph [ref=f7e274]: QSA control panel
+              - heading "Order queue" [level=2] [ref=f7e275]
+            - paragraph [ref=f7e276]: One line per order. Search first, then open the order you mean — the lines, the credit behind it and the actions you may take appear only for that order.
+          - generic [ref=f7e278]:
+            - generic [ref=f7e279]:
+              - generic [ref=f7e280]:
+                - generic [ref=f7e281]:
+                  - generic [ref=f7e282]: Search the order queue
+                  - searchbox "Search the order queue" [ref=f7e283]
+                - paragraph [ref=f7e284]: 27 records
+              - button "Expand all" [ref=f7e285]
+            - list [ref=f7e286]:
+              - listitem [ref=f7e287]:
+                - button "Coastal Agri Enterprises 7 Nov 2026 · 4 lines · ₹35,000 Approved" [ref=f7e288]:
+                  - generic [ref=f7e289]:
+                    - generic [ref=f7e290]: Coastal Agri Enterprises
+                    - generic [ref=f7e291]: 7 Nov 2026 · 4 lines · ₹35,000
+                  - generic [ref=f7e292]:
+                    - generic [ref=f7e293]: Approved
+                    - generic [aria-hidden] [ref=f7e295]: ▾
+              - listitem [ref=f7e296]:
+                - button "GreenFields Agro 6 Nov 2026 · 1 line · ₹5,000 Approved" [ref=f7e297]:
+                  - generic [ref=f7e298]:
+                    - generic [ref=f7e299]: GreenFields Agro
+                    - generic [ref=f7e300]: 6 Nov 2026 · 1 line · ₹5,000
+                  - generic [ref=f7e301]:
+                    - generic [ref=f7e302]: Approved
+                    - generic [aria-hidden] [ref=f7e304]: ▾
+              - listitem [ref=f7e305]:
+                - button "GreenFields Agro 6 Nov 2026 · 0 lines · ₹5,000 Approved" [ref=f7e306]:
+                  - generic [ref=f7e307]:
+                    - generic [ref=f7e308]: GreenFields Agro
+                    - generic [ref=f7e309]: 6 Nov 2026 · 0 lines · ₹5,000
+                  - generic [ref=f7e310]:
+                    - generic [ref=f7e311]: Approved
+                    - generic [aria-hidden] [ref=f7e313]: ▾
+              - listitem [ref=f7e314]:
+                - button "GreenFields Agro 6 Nov 2026 · 1 line · ₹24,000 Approved" [ref=f7e315]:
+                  - generic [ref=f7e316]:
+                    - generic [ref=f7e317]: GreenFields Agro
+                    - generic [ref=f7e318]: 6 Nov 2026 · 1 line · ₹24,000
+                  - generic [ref=f7e319]:
+                    - generic [ref=f7e320]: Approved
+                    - generic [aria-hidden] [ref=f7e322]: ▾
+              - listitem [ref=f7e323]:
+                - button "Coastal Agri Enterprises 6 Nov 2026 · 1 line · ₹11,000 Pending" [ref=f7e324]:
+                  - generic [ref=f7e325]:
+                    - generic [ref=f7e326]: Coastal Agri Enterprises
+                    - generic [ref=f7e327]: 6 Nov 2026 · 1 line · ₹11,000
+                  - generic [ref=f7e328]:
+                    - generic [ref=f7e329]: Pending
+                    - generic [aria-hidden] [ref=f7e331]: ▾
+              - listitem [ref=f7e332]:
+                - button "Highland Feeds 5 Nov 2026 · 3 lines · ₹37,541.7 Escalated" [ref=f7e333]:
+                  - generic [ref=f7e334]:
+                    - generic [ref=f7e335]: Highland Feeds
+                    - generic [ref=f7e336]: 5 Nov 2026 · 3 lines · ₹37,541.7
+                  - generic [ref=f7e337]:
+                    - generic [ref=f7e338]: Escalated
+                    - generic [aria-hidden] [ref=f7e340]: ▾
+              - listitem [ref=f7e341]:
+                - button "Coastal Agri Enterprises 3 Nov 2026 · 3 lines · ₹43,799.12 Director Approved" [ref=f7e342]:
+                  - generic [ref=f7e343]:
+                    - generic [ref=f7e344]: Coastal Agri Enterprises
+                    - generic [ref=f7e345]: 3 Nov 2026 · 3 lines · ₹43,799.12
+                  - generic [ref=f7e346]:
+                    - generic [ref=f7e347]: Director Approved
+                    - generic [aria-hidden] [ref=f7e349]: ▾
+              - listitem [ref=f7e350]:
+                - button "Coastal Agri Enterprises 27 Oct 2026 · 1 line · ₹6,900.14 Director Approved" [ref=f7e351]:
+                  - generic [ref=f7e352]:
+                    - generic [ref=f7e353]: Coastal Agri Enterprises
+                    - generic [ref=f7e354]: 27 Oct 2026 · 1 line · ₹6,900.14
+                  - generic [ref=f7e355]:
+                    - generic [ref=f7e356]: Director Approved
+                    - generic [aria-hidden] [ref=f7e358]: ▾
+              - listitem [ref=f7e359]:
+                - button "Highland Feeds 27 Oct 2026 · 2 lines · ₹23,583.08 Invoiced" [ref=f7e360]:
+                  - generic [ref=f7e361]:
+                    - generic [ref=f7e362]: Highland Feeds
+                    - generic [ref=f7e363]: 27 Oct 2026 · 2 lines · ₹23,583.08
+                  - generic [ref=f7e364]:
+                    - generic [ref=f7e365]: Invoiced
+                    - generic [aria-hidden] [ref=f7e367]: ▾
+              - listitem [ref=f7e368]:
+                - button "Coastal Agri Enterprises 24 Oct 2026 · 1 line · ₹8,935.5 Delivered" [ref=f7e369]:
+                  - generic [ref=f7e370]:
+                    - generic [ref=f7e371]: Coastal Agri Enterprises
+                    - generic [ref=f7e372]: 24 Oct 2026 · 1 line · ₹8,935.5
+                  - generic [ref=f7e373]:
+                    - generic [ref=f7e374]: Delivered
+                    - generic [aria-hidden] [ref=f7e376]: ▾
+              - listitem [ref=f7e377]:
+                - button "Sunrise Poultry 17 Oct 2026 · 2 lines · ₹29,690.69 Delivered" [ref=f7e378]:
+                  - generic [ref=f7e379]:
+                    - generic [ref=f7e380]: Sunrise Poultry
+                    - generic [ref=f7e381]: 17 Oct 2026 · 2 lines · ₹29,690.69
+                  - generic [ref=f7e382]:
+                    - generic [ref=f7e383]: Delivered
+                    - generic [aria-hidden] [ref=f7e385]: ▾
+              - listitem [ref=f7e386]:
+                - button "Coastal Agri Enterprises 16 Oct 2026 · 1 line · ₹16,323.86 Invoiced" [ref=f7e387]:
+                  - generic [ref=f7e388]:
+                    - generic [ref=f7e389]: Coastal Agri Enterprises
+                    - generic [ref=f7e390]: 16 Oct 2026 · 1 line · ₹16,323.86
+                  - generic [ref=f7e391]:
+                    - generic [ref=f7e392]: Invoiced
+                    - generic [aria-hidden] [ref=f7e394]: ▾
+              - listitem [ref=f7e395]:
+                - button "Highland Feeds 15 Oct 2026 · 1 line · ₹15,935.31 Cancelled" [ref=f7e396]:
+                  - generic [ref=f7e397]:
+                    - generic [ref=f7e398]: Highland Feeds
+                    - generic [ref=f7e399]: 15 Oct 2026 · 1 line · ₹15,935.31
+                  - generic [ref=f7e400]:
+                    - generic [ref=f7e401]: Cancelled
+                    - generic [aria-hidden] [ref=f7e403]: ▾
+              - listitem [ref=f7e404]:
+                - button "Sunrise Poultry 14 Oct 2026 · 3 lines · ₹37,041.57 Delivered Credit override" [ref=f7e405]:
+                  - generic [ref=f7e406]:
+                    - generic [ref=f7e407]: Sunrise Poultry
+                    - generic [ref=f7e408]: 14 Oct 2026 · 3 lines · ₹37,041.57
+                  - generic [ref=f7e409]:
+                    - generic [ref=f7e410]:
+                      - generic [ref=f7e411]: Delivered
+                      - generic [ref=f7e412]: Credit override
+                    - generic [aria-hidden] [ref=f7e413]: ▾
+              - listitem [ref=f7e414]:
+                - button "Coastal Agri Enterprises 13 Oct 2026 · 1 line · ₹8,737.26 Director Approved" [ref=f7e415]:
+                  - generic [ref=f7e416]:
+                    - generic [ref=f7e417]: Coastal Agri Enterprises
+                    - generic [ref=f7e418]: 13 Oct 2026 · 1 line · ₹8,737.26
+                  - generic [ref=f7e419]:
+                    - generic [ref=f7e420]: Director Approved
+                    - generic [aria-hidden] [ref=f7e422]: ▾
+              - listitem [ref=f7e423]:
+                - button "Coastal Agri Enterprises 1 Oct 2026 · 3 lines · ₹65,960.67 Pending" [ref=f7e424]:
+                  - generic [ref=f7e425]:
+                    - generic [ref=f7e426]: Coastal Agri Enterprises
+                    - generic [ref=f7e427]: 1 Oct 2026 · 3 lines · ₹65,960.67
+                  - generic [ref=f7e428]:
+                    - generic [ref=f7e429]: Pending
+                    - generic [aria-hidden] [ref=f7e431]: ▾
+              - listitem [ref=f7e432]:
+                - button "Highland Feeds 30 Sept 2026 · 2 lines · ₹26,023.05 Approved Credit override" [ref=f7e433]:
+                  - generic [ref=f7e434]:
+                    - generic [ref=f7e435]: Highland Feeds
+                    - generic [ref=f7e436]: 30 Sept 2026 · 2 lines · ₹26,023.05
+                  - generic [ref=f7e437]:
+                    - generic [ref=f7e438]:
+                      - generic [ref=f7e439]: Approved
+                      - generic [ref=f7e440]: Credit override
+                    - generic [aria-hidden] [ref=f7e441]: ▾
+              - listitem [ref=f7e442]:
+                - button "Highland Feeds 28 Sept 2026 · 1 line · ₹22,151.44 Escalated" [ref=f7e443]:
+                  - generic [ref=f7e444]:
+                    - generic [ref=f7e445]: Highland Feeds
+                    - generic [ref=f7e446]: 28 Sept 2026 · 1 line · ₹22,151.44
+                  - generic [ref=f7e447]:
+                    - generic [ref=f7e448]: Escalated
+                    - generic [aria-hidden] [ref=f7e450]: ▾
+              - listitem [ref=f7e451]:
+                - button "Riverbend Traders 28 Sept 2026 · 1 line · ₹21,333.16 Delivered" [ref=f7e452]:
+                  - generic [ref=f7e453]:
+                    - generic [ref=f7e454]: Riverbend Traders
+                    - generic [ref=f7e455]: 28 Sept 2026 · 1 line · ₹21,333.16
+                  - generic [ref=f7e456]:
+                    - generic [ref=f7e457]: Delivered
+                    - generic [aria-hidden] [ref=f7e459]: ▾
+              - listitem [ref=f7e460]:
+                - button "Riverbend Traders 22 Sept 2026 · 1 line · ₹11,720.44 Delivered Credit override" [ref=f7e461]:
+                  - generic [ref=f7e462]:
+                    - generic [ref=f7e463]: Riverbend Traders
+                    - generic [ref=f7e464]: 22 Sept 2026 · 1 line · ₹11,720.44
+                  - generic [ref=f7e465]:
+                    - generic [ref=f7e466]:
+                      - generic [ref=f7e467]: Delivered
+                      - generic [ref=f7e468]: Credit override
+                    - generic [aria-hidden] [ref=f7e469]: ▾
+              - listitem [ref=f7e470]:
+                - button "Highland Feeds 22 Sept 2026 · 2 lines · ₹21,671.66 Delivered Credit override" [ref=f7e471]:
+                  - generic [ref=f7e472]:
+                    - generic [ref=f7e473]: Highland Feeds
+                    - generic [ref=f7e474]: 22 Sept 2026 · 2 lines · ₹21,671.66
+                  - generic [ref=f7e475]:
+                    - generic [ref=f7e476]:
+                      - generic [ref=f7e477]: Delivered
+                      - generic [ref=f7e478]: Credit override
+                    - generic [aria-hidden] [ref=f7e479]: ▾
+              - listitem [ref=f7e480]:
+                - button "Coastal Agri Enterprises 19 Sept 2026 · 1 line · ₹7,449.72 Director Approved" [ref=f7e481]:
+                  - generic [ref=f7e482]:
+                    - generic [ref=f7e483]: Coastal Agri Enterprises
+                    - generic [ref=f7e484]: 19 Sept 2026 · 1 line · ₹7,449.72
+                  - generic [ref=f7e485]:
+                    - generic [ref=f7e486]: Director Approved
+                    - generic [aria-hidden] [ref=f7e488]: ▾
+              - listitem [ref=f7e489]:
+                - button "Highland Feeds 18 Sept 2026 · 1 line · ₹12,712.02 Delivered" [ref=f7e490]:
+                  - generic [ref=f7e491]:
+                    - generic [ref=f7e492]: Highland Feeds
+                    - generic [ref=f7e493]: 18 Sept 2026 · 1 line · ₹12,712.02
+                  - generic [ref=f7e494]:
+                    - generic [ref=f7e495]: Delivered
+                    - generic [aria-hidden] [ref=f7e497]: ▾
+              - listitem [ref=f7e498]:
+                - button "Highland Feeds 14 Sept 2026 · 1 line · ₹23,386.89 Approved" [ref=f7e499]:
+                  - generic [ref=f7e500]:
+                    - generic [ref=f7e501]: Highland Feeds
+                    - generic [ref=f7e502]: 14 Sept 2026 · 1 line · ₹23,386.89
+                  - generic [ref=f7e503]:
+                    - generic [ref=f7e504]: Approved
+                    - generic [aria-hidden] [ref=f7e506]: ▾
+              - listitem [ref=f7e507]:
+                - button "GreenFields Agro 8 Sept 2026 · 2 lines · ₹20,412.27 Escalated" [ref=f7e508]:
+                  - generic [ref=f7e509]:
+                    - generic [ref=f7e510]: GreenFields Agro
+                    - generic [ref=f7e511]: 8 Sept 2026 · 2 lines · ₹20,412.27
+                  - generic [ref=f7e512]:
+                    - generic [ref=f7e513]: Escalated
+                    - generic [aria-hidden] [ref=f7e515]: ▾
+            - button "Show all 27 — or search to find one" [ref=f7e516]
+    - button "Open ERP assistant" [ref=f7e517]
+  - button "Open Next.js Dev Tools" [ref=f7e525] [cursor=pointer]

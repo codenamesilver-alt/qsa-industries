@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
   // This app is self-contained, so pin tracing to the app directory.
   outputFileTracingRoot: import.meta.dirname,
   output: "standalone",
+  experimental: {
+    agentUpgrade: "security",
+  },
 };
 
 export default nextConfig;

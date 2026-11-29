@@ -66,7 +66,7 @@ export function ChatbotWidget() {
                   <p>{m.text}</p>
                   {m.entry?.route ? (
                     <button
-                      className="mt-2 rounded-full bg-[#15221b] px-3 py-1 text-xs font-bold text-[#d8f35b]"
+                      className="mt-2 rounded-full bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-3 py-1 text-xs font-bold "
                       onClick={() => go(m.entry!)}
                       type="button"
                     >
@@ -84,7 +84,7 @@ export function ChatbotWidget() {
               placeholder="Ask how to do something…"
               value={input}
             />
-            <button className="rounded-xl bg-[#15221b] px-3 py-2 text-xs font-bold text-[#d8f35b]" type="submit">Send</button>
+            <button className="rounded-xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] px-3 py-2 text-xs font-bold " type="submit">Send</button>
           </form>
         </div>
       ) : null}

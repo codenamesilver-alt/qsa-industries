@@ -1,0 +1,879 @@
+===== PAGE 1 =====
+Q
+QSA Industries ERP Master Guide
+An operator playbook for every workflow, screen, role and handoff.
+Scope: all 57 reachable page routes across Internal Operations, Sales Management and the Dealer Portal, with
+live screenshots and honest current-state notes. Generated 27 November 2026 from the local demo environment.
+Demo environment: http://localhost:3000 · GSTIN 27AAAAA0000A1Z5 · +91 00000 00000 · info@qsa-industries.in
+Amounts in generated document examples use Rs. because the bundled Helvetica font does not include the rupee glyph; this
+guide itself does not create transactional documents.
+Read the quick start, find your role chapter, then use the cross-role handoff map to see what happens next. Screens that are
+stubbed or empty are labelled Current limitation rather than described as working.
+===== PAGE 2 =====
+HD-tocContents
+Contents PG-toc2
+Quick start PG-quick-start3
+Cross-role handoff map PG-handoff-map11
+Administrator and platform PG-admin12
+Procurement and inventory PG-procurement16
+Production and quality PG-production19
+Sales management PG-sales21
+Dealer portal PG-dealer28
+Logistics and delivery PG-logistics31
+Finance and accounting PG-finance33
+People operations PG-people40
+Document and PDF workflow PG-documents43
+Appendix A — screen atlas PG-appendix-a45
+Appendix B — index PG-appendix-b48
+Appendix C — glossary PG-appendix-c50
+===== PAGE 3 =====
+HD-quick-startQuick start
+Use this chapter once, then enter at your own role chapter. Every screen in this guide was reached through
+the live demo environment with the password Qsa@Demo2026.
+HD-qs-portals1.1 Choose the right portal
+1. Open http://localhost:3000/  and read the three portal cards on the landing page.
+2. Choose Internal operations for admin, purchasing, inventory, production, quality, finance, logistics and people
+work.
+3. Choose Sales management for sales representatives, managers and directors.
+4. Choose Dealer portal for dealer users.
+QSA Industries landing page and portal entry point.
+===== PAGE 4 =====
+Portal chooser: internal operations, sales management, and dealer portal.
+HD-qs-signin1.2 Sign in and read your navigation
+1. On the portal chooser, select a portal card and continue to its sign-in screen.
+2. Enter the work email and password. The demo password for every account below is Qsa@Demo2026.
+3. Press Sign in to Internal operations, Sign in to Sales management or Sign in to Dealer portal.
+4. Read the left navigation. It is role-scoped, so a screen can exist in the app yet be absent from your menu.
+5. If you open a guarded URL without the right role, you land on the access-denied page. Use Back to portal or
+Choose another portal.
+===== PAGE 5 =====
+Internal operations sign-in screen before credentials are entered.
+Sales management sign-in screen before credentials are entered.
+===== PAGE 6 =====
+Dealer portal sign-in screen before credentials are entered.
+HD-qs-roles1.3 Demo accounts and navigation
+Administrator — admin@qsa-demo.in; admin@qsa-demo.in
+sees Dashboard, Purchasing, Quality, Finance, Settings.
+Finance — finance@qsa-demo.in; sees Dashboard, Finance,
+Reporting, Purchasing.
+Logistics — logistics@qsa-demo.in; sees Dashboard,
+Delivery board, Dispatch queue.
+Quality control / QC staff — ananya.das@qsa-demo.in;
+sees Dashboard, Quality, Organization.
+Sales manager — meera.nair@qsa-demo.in; sees
+Dashboard, Approvals, Team reporting, Team.
+Sales director — nadia.kapoor@qsa-demo.in; sees
+Dashboard, Director queue, Oversight.
+Sales representative — ravi.menon@qsa-demo.in; uses the
+sales portal and CRM registers.
+Dealer — dealer@qsa-demo.in; sees Dashboard, Catalog,
+My orders.
+Production manager — operations.production@qsa-
+demo.in.
+Inventory manager — operations.inventory@qsa-demo.in.
+===== PAGE 7 =====
+Signed-in navigation available to the Administrator role.
+Signed-in navigation available to the Finance role.
+===== PAGE 8 =====
+Signed-in navigation available to the Logistics role.
+Signed-in navigation available to the Quality control role.
+===== PAGE 9 =====
+Signed-in navigation available to the Sales manager role.
+Signed-in navigation available to the Sales director role.
+===== PAGE 10 =====
+Signed-in navigation available to the Dealer role.
+HD-qs-limitations1.4 Conventions and honest state notes
+Verified live means the screen was opened in the running app and its control or empty state was checked.
+Available — not captured means the route exists and is guarded correctly but has no figure here. Current
+limitation means the build returns empty or zero data, or the expected action is absent; do not plan work around
+it.
+Current limitation examples in this build: the dealer catalog, the delivery board, dealer onboarding, credit
+exposure and team coverage are stubbed or empty. Each is marked at the point where you would otherwise
+expect data.
+===== PAGE 11 =====
+HD-handoff-mapCross-role handoff map
+Use this map when an order or record leaves your desk. The next role and the exact screen are named so
+work does not stall between portals.
+HD-hm-lead-to-cash2.1 Lead to order to cash
+1. Sales representative records a lead at /internal/leads , an opportunity at /internal/opportunities  and a
+quotation at /internal/quotations .
+2. Sales representative or manager creates a proxy or manual order in /sales/orders .
+3. Sales manager opens a pending order and uses Approve, Override with remark or Escalate.
+4. Sales director reviews escalated work in the Director queue and uses Approve or Reject.
+5. Logistics opens /internal/orders  and presses Mark dispatched.
+6. Finance generates the invoice in /internal/finance , records partial payment, and exports Download Tally
+CSV.
+7. Dealer follows the same order in /dealer/orders  and opens its document links.
+HD-hm-procure-to-stock2.2 Procure to stock
+1. Purchasing or inventory user raises a purchase order at /internal/purchasing  with supplier and line items.
+2. The same role opens the PO detail and can print or download the purchase-order document.
+3. Receiving uses the receive panel to apply incoming quantities against outstanding lines.
+4. Inventory checks /internal/inventory  for stock movement and records an adjustment when needed.
+5. Inventory or production reviews reorder rules and demand forecasts before the next purchase cycle.
+HD-hm-produce-to-quality2.3 Produce to quality
+1. Production manager records a run at /internal/production , consuming raw materials and reading the yield.
+2. QC staff opens /internal/quality , selects the pending run and records the verdict.
+3. Production reads the accepted batch and hands finished stock to inventory.
+4. Assets and maintenance are tracked at /internal/assets  by admin, production and inventory.
+HD-hm-payroll-to-payslip2.4 Payroll to payslip
+1. People operation: onboard the employee at /internal/employees  and record attendance or leave.
+2. Finance opens /internal/payroll  and creates a payroll run.
+3. Finance opens the run through View / generate at /internal/payslips?run_id=... .
+4. Finance issues salary slips from the run-scoped page; dealer or employee-facing delivery is outside this build.
+Generating slips deletes existing slips for that run before recreating them. The guide captures the button but
+never presses it.
+===== PAGE 12 =====
+HD-adminAdministrator and platform
+The administrator owns identity, access, master data, extended modules and the audit trail. The admin role
+passes every internal guard, so use the narrowest role for daily work.
+HD-admin-people3.1 Users, departments and designations
+1. Open /internal/users  and use the create form to add a staff login, assign a role, and edit existing accounts.
+2. Maintain departments at /internal/departments  and designations at /internal/designations .
+3. Check /internal/org-chart  for the reporting structure used by approvals and tickets.
+4. Onboard external dealers from /internal/admin/dealers ; this screen is admin-only.
+Users and roles: create a staff login, assign a role, and edit existing accounts.
+Current limitation: dealer onboarding has no seeded rows in this build, so the onboarding list cannot be
+demonstrated from live data.
+HD-admin-access3.2 Roles and permissions
+1. Open /internal/roles-permissions .
+2. Read the matrix by designation and column: write, read, edit and NA.
+3. Change a cell only after confirming the designation and the role that will receive the permission.
+4. Use the narrow role to verify that the menu changes as expected after a permission change.
+===== PAGE 13 =====
+Roles and permissions: permission matrix by designation with write/read/edit/delete/NA choices.
+HD-admin-modules3.3 Modules and settings
+1. Open /internal/modules  to see extended modules grouped into nine categories.
+2. Open a module card at /internal/modules/[slug]  to reach its configuration.
+3. Open /internal/settings  and use Save finance settings for ageing, credit thresholds and the Tally export.
+4. Use Save module selection to change which modules are enabled.
+Modules hub: extended modules grouped into nine categories.
+===== PAGE 14 =====
+HD-admin-ops3.4 Audit, tickets, notifications and search
+1. Open /internal/audit  to review user, action, time and IP for recent activity.
+2. Open /internal/tickets  to read the register and create a ticket routed to an approver.
+3. Open /internal/notifications  for notices, and /internal/communications  for communication records.
+4. Use /search  and press Search to find products, users, orders, invoices, purchase orders and tickets.
+Audit log: recent activity with user, action, time and IP.
+Tickets and complaints: register and the form that routes a new ticket to an approver.
+===== PAGE 15 =====
+HD-admin-limits3.5 Assets and current limitations
+1. Open /internal/assets  to see the register and add an asset.
+2. Record maintenance against the asset when the workflow is available in your build.
+Assets and maintenance: asset register and add-asset form.
+Current limitation: admin-only dealer onboarding and some master-data lists have no seeded rows. The
+screen and its guard are verified; the empty list is not a failed save.
+===== PAGE 16 =====
+HD-procurementProcurement and inventory
+Purchasing creates supplier orders and receives stock; inventory keeps the ledger honest and sets
+replenishment rules.
+HD-proc-po4.1 Raise a purchase order
+1. Open /internal/purchasing  and select the panel that raises a purchase order.
+2. Choose the supplier and add one line per raw material with quantity and rate.
+3. Read the computed order total before saving.
+4. Open /internal/purchasing/[id]  from the saved row for the document view.
+Raise purchase order: two raw-material lines and the computed order total.
+HD-proc-receive4.2 Receive against a purchase order
+1. In /internal/purchasing , open the receive panel.
+2. Select the purchase order from the register.
+3. Read the outstanding lines and enter only the quantity that physically arrived.
+4. Save the receipt and confirm the stock movement in /internal/inventory .
+===== PAGE 17 =====
+Receive against purchase order: one selected order with outstanding lines.
+HD-proc-stock4.3 Stock ledger and adjustments
+1. Open /internal/inventory  and read the stock ledger.
+2. Open the record-adjustment panel when a physical count differs from the system.
+3. Enter the product, quantity and reason, then save the adjustment.
+4. Open the purchase order detail to use View PDF or Download PDF when a supplier copy is needed.
+Inventory: stock ledger and the record adjustment panel.
+===== PAGE 18 =====
+HD-proc-planning4.4 Reorder rules and demand forecasts
+1. Open /internal/reorder-rules  and create a rule with the product, threshold and replenishment quantity.
+2. Open /internal/demand-forecasts  and add a product and period forecast.
+3. Use the forecast with reorder rules when planning the next purchase cycle.
+Reorder rules: configure automatic low-stock replenishment.
+Demand forecasts: product and period forecast register.
+===== PAGE 19 =====
+HD-productionProduction and quality
+Production records batches and material consumption; quality clears the batch before it moves on.
+HD-prod-run5.1 Record a production run
+1. Open /internal/production  as a production manager or administrator.
+2. Fill the run form with the output product and batch details.
+3. Add raw-material consumption lines against the available stock.
+4. Save the run and read the yield report before handing the batch to QC.
+Production: record a run, consume raw materials, and read the yield report.
+HD-prod-qc5.2 Record a QC verdict
+1. Open /internal/quality  as QC staff, a production manager or administrator.
+2. Select the pending production run from the queue.
+3. Open the Record QC verdict form and enter the verdict for that run.
+4. Save the verdict; accepted batches move forward, rejected batches stay in the quality queue.
+===== PAGE 20 =====
+Quality: a pending production run selected in the Record QC verdict form.
+HD-prod-assets5.3 Assets and maintenance
+1. Open /internal/assets  from the administrator or production navigation.
+2. Review the asset register and add an asset when a new machine enters service.
+3. Record maintenance work against the asset record.
+Assets are shared with the administrator chapter; the same live figure is used there.
+===== PAGE 21 =====
+HD-salesSales management
+The sales portal covers orders from creation through director decision, plus team reporting and CRM
+registers.
+HD-sales-dashboard6.1 Dashboard
+1. Sign in to Sales management and land on /sales .
+2. Read the role-scoped pipeline, credit exposure and recent order activity.
+3. Use Approvals, Team reporting or Team from the navigation to continue.
+Sales dashboard: role-scoped pipeline, exposure and recent order activity.
+HD-sales-orders6.2 Order queue and document links
+1. Open /sales/orders  and find the order by number, dealer or status.
+2. Expand a row to see View document, View PDF and Download PDF.
+3. Open /sales/orders/[id]  for the full document and its print/download actions.
+===== PAGE 22 =====
+Sales order document with View PDF and Download PDF actions.
+HD-sales-approvals6.3 Manager actions
+1. As a sales manager, open a pending order in /sales/orders .
+2. Choose Approve when credit is acceptable.
+3. Choose Override with remark and record the reason when you accept a credit exception.
+4. Choose Escalate when a director decision is required.
+Order queue: a pending order opened to show approve, credit override and escalation actions.
+===== PAGE 23 =====
+HD-sales-reports6.4 Reporting and Excel export
+1. Open /sales/reports  and set Report from and Report to using the date fields.
+2. Press Apply range to scope the report.
+3. Press Download Excel for the export.
+Sales reports with an explicit 2026 date range applied and the Excel export control visible.
+Current limitation: the sales daily split loader returns empty data in this build. The range controls and Excel
+export are verified; the daily split chart is not.
+HD-sales-team6.5 Team and reassignment
+1. Open /sales/team  as a sales manager.
+2. When active reps are attached, use Reassign a dealer to move a dealer between reps.
+3. Read the empty-team message when no rep is available; do not invent a reassignment.
+===== PAGE 24 =====
+Current limitation: no active sales reps are attached to the manager's team in the seeded data, so the dealer reassignment form is
+replaced by an empty-team message.
+Current limitation: team coverage and the team dealer list return empty data in the seeded build, so the move-
+to selector is absent.
+HD-sales-crm6.6 Leads, opportunities and quotations
+1. Open /internal/leads  and use the add-lead form to record a new lead.
+2. Open /internal/opportunities  and add an opportunity with stage and value.
+3. Open /internal/quotations  and create a quotation for the opportunity.
+4. Record visits at /internal/visit-reports  and communications at /internal/communications  when those roles
+are available.
+===== PAGE 25 =====
+Lead register and add-lead form. There is no lead-to-opportunity conversion action in this screen.
+Opportunity pipeline and add-opportunity form.
+===== PAGE 26 =====
+Quotation register and create-quotation form. There is no quote-to-order action in this screen.
+There is no lead-to-opportunity conversion action in the lead screen and no quote-to-order action in the
+quotation screen in this build.
+HD-sales-limits6.7 Director decision and current limitations
+1. Open /sales/orders  with the sales director account to see the Director queue.
+2. When an escalated order exists, use Approve or Reject from the order actions.
+3. If the queue is empty, record the state instead of assuming an approval happened.
+===== PAGE 27 =====
+Current limitation: no seeded order is in Pending director approval, so the director decision state cannot be shown from live data; this is
+the empty director queue.
+Current limitation: no seeded order is in Pending director approval, so the director decision state cannot be
+shown from live data. The role guard and empty queue are verified.
+===== PAGE 28 =====
+HD-dealerDealer portal
+The dealer portal is for checking standing, tracking orders and opening document links. Catalog checkout is
+not available in this build.
+HD-dealer-dashboard7.1 Dealer dashboard
+1. Sign in to the Dealer portal with dealer@qsa-demo.in.
+2. Read the order status, open orders and catalog entry point on /dealer .
+3. Use Catalog or My orders from the navigation.
+Dealer dashboard: order status, open orders and catalog entry point.
+HD-dealer-catalog7.2 Catalog and checkout
+1. Open /dealer/catalog .
+2. If products are available, enter quantities and continue to checkout.
+3. If the empty state appears, stop and contact internal operations; there is no checkout form to complete.
+===== PAGE 29 =====
+Current limitation: the dealer catalog loader returns an empty list, so the live product catalog and checkout form are not available in this
+build.
+Current limitation: the dealer catalog loader returns an empty list, so live product selection and checkout are
+not available in this build.
+HD-dealer-orders7.3 Order history and documents
+1. Open /dealer/orders  and expand an order row.
+2. Read the status badges, lines and totals.
+3. Use View document, View PDF or Download PDF where links are shown.
+===== PAGE 30 =====
+Dealer order history: one expanded order with status badges, lines and document links.
+Current limitation: dealer credit and ledger helpers return zero values and an empty list respectively; do not
+treat them as a statement of account in this build.
+===== PAGE 31 =====
+HD-logisticsLogistics and delivery
+Logistics moves an approved sales order to dispatched, then confirms delivery and reviews tracking events.
+HD-log-dispatch8.1 Dispatch queue
+1. Open /internal/orders  from the Dispatch queue navigation.
+2. Find an approved order in the queue.
+3. Press Mark dispatched and confirm the order moves out of the approved state.
+Dispatch queue: an approved order with the Mark dispatched action.
+HD-log-delivery8.2 Delivery board and tracking
+1. Open /internal/delivery  from the Delivery board navigation.
+2. When a consignment is waiting, record its delivery confirmation.
+3. Open /internal/delivery-tracking  to review the event trail.
+===== PAGE 32 =====
+Current limitation: the delivery-board loader returns an empty list, so in-transit and delivered consignments cannot be confirmed from this
+build.
+Current limitation: the delivery board loader returns an empty list, so in-transit and delivered consignments
+cannot be confirmed from this build.
+===== PAGE 33 =====
+HD-financeFinance and accounting
+Finance owns invoices, payments, credit and debit notes, bank data, payroll runs and the Tally export.
+HD-fin-hub9.1 Finance hub
+1. Open /internal/finance  as finance or administrator.
+2. Read the dispatch-to-invoice queue, ageing buckets, expense totals and credit position.
+3. Use Invoice register to find a document and Download Tally CSV for the accounting export.
+Finance hub: dispatch-to-invoice queue, invoice register, ageing, credit exposure, expense totals, and the Tally CSV export.
+Current limitation: the credit exposure summary returns zeros in this build. The register, ageing and expense
+panels are verified.
+HD-fin-invoices9.2 Invoice register and payments
+1. In the invoice register, search by invoice number, dealer or amount using the RecordPicker field.
+2. Expand an invoice row to reveal its document links and payment form.
+3. To record a partial payment, fill Amount and Reference, then press Record.
+4. Open View document to inspect GST line items and totals at /internal/finance/invoices/[id] .
+===== PAGE 34 =====
+Invoice register: an expanded invoice with document links and the partial-payment form; no payment is submitted.
+Invoice document detail: GST line items, totals, and View PDF / Download PDF actions.
+The guide captures the expanded payment form but does not submit a payment, so no invoice state changes.
+HD-fin-notes9.3 Credit and debit notes
+1. Open /internal/credit-notes .
+===== PAGE 35 =====
+2. Read the note register and its document links.
+3. Use Create note for a credit or debit adjustment and choose the correct display type.
+Credit / debit notes: note register with document links and the create-note form for credit or debit adjustments.
+HD-fin-payroll9.4 Payroll and salary slips
+1. Open /internal/payroll  and use Create payroll run when a new run is needed.
+2. Open an existing run with View / generate to reach /internal/payslips?run_id=... .
+3. Review the slips attached to that run.
+4. Use Generate salary slips for this run only when you intend to replace the existing slips.
+===== PAGE 36 =====
+Payroll: the run register with a View / generate link per run and the create-run form.
+Salary slips: a seeded payroll run with its slips and the run-scoped generate button. The button is shown but not pressed, so no slips are
+deleted or regenerated.
+Generating a run deletes its existing payslips before recreating them. The screenshot shows the button but it
+was not pressed.
+===== PAGE 37 =====
+HD-fin-bank9.5 Bank accounts and statements
+1. Open /internal/bank  and use Add bank account to register a new account.
+2. Open /internal/bank-statements  and use Add entry to record a reconciliation line.
+3. Match statement entries to invoice payments before closing a period.
+Bank accounts: account register and the add-bank-account form.
+Bank statements: reconciliation entries and the add-entry form.
+===== PAGE 38 =====
+HD-fin-periods9.6 Financial periods
+1. Open /internal/periods .
+2. Read the period register and its close flag.
+3. Use Create period to open a new accounting window.
+Financial periods: period register with the close flag and the create-period form.
+HD-fin-settings9.7 Settings and finance controls
+1. Switch to the administrator account and open /internal/settings .
+2. Adjust ageing and credit thresholds, Tally export settings and portal links.
+3. Press Save finance settings.
+4. Press Save module selection if the available modules change.
+===== PAGE 39 =====
+Settings (administrator): ageing and credit thresholds, Tally export, portal links, and the module selector.
+Settings is admin-only even though it carries finance controls. Finance users cannot reach this URL directly.
+HD-fin-limits9.8 Current limitations
+1. Treat the credit exposure panel as a placeholder until its loader is implemented.
+2. Do not infer a dealer statement from dealer credit or ledger helpers in this build.
+3. Confirm bank and period work with your finance lead before closing a period.
+===== PAGE 40 =====
+HD-peoplePeople operations
+People records feed attendance, leave, payroll and salary slips. The screens are shared by administrator,
+finance, production and inventory roles.
+HD-people-employees10.1 Onboard an employee
+1. Open /internal/employees .
+2. Read the employee register and open the onboarding form.
+3. Fill the employee identity, designation, department and joining details, then press Onboard employee when
+the record is complete.
+Employees: employee register and the full onboarding form.
+HD-people-attendance10.2 Mark attendance
+1. Open /internal/attendance .
+2. Read the daily attendance register.
+3. Use Mark attendance with the employee, date and status, then save.
+===== PAGE 41 =====
+Attendance: daily attendance register and the mark-attendance form.
+HD-people-leave10.3 Leave requests
+1. Open /internal/leave .
+2. Read the leave register and its current requests.
+3. Use Apply for leave with the employee, dates and leave type.
+4. Hand approved leave data to finance before the payroll run.
+Leave requests: leave register and the apply-for-leave form.
+===== PAGE 42 =====
+HD-people-limits10.4 Current limitations
+1. The guide captures the forms before submission; no employee, attendance or leave record was created during
+capture.
+2. Payroll and payslip generation are described in the finance chapter because finance owns those screens.
+===== PAGE 43 =====
+HD-documentsDocument and PDF workflow
+Purchase orders, sales orders, invoices and notes share one printable document pipeline. Use the same
+links from every portal.
+HD-doc-links11.1 View and download links
+View PDF uses inline response.
+Download PDF uses ?download=1 and attachment response.
+1. Open a record with a document link: a purchase order, a sales order, an invoice or a note.
+2. Press View PDF to inspect the document in the browser response.
+3. Press Download PDF to save the generated file.
+4. Use View document first when you need to check the stored fields before printing.
+Purchase order detail with View PDF and Download PDF actions.
+The sales order document figure appears in section 6.2; the invoice detail figure appears in section 9.2.
+HD-doc-auth11.2 Authentication and errors
+1. Sign in before requesting a document; an unauthenticated request returns 401 JSON.
+2. A missing, invalid or forbidden document returns 404 rather than a readable PDF.
+3. Successful responses use application/pdf , Cache-Control: no-store , and inline or attachment disposition as
+described above.
+HD-doc-types11.3 Allowed document types
+Allowed types: purchase-order, sales-order, invoice, credit-note.
+1. Use purchase-order  from /internal/purchasing/[id] .
+2. Use sales-order  from /sales/orders/[id]  or the dealer order list.
+3. Use invoice  from the finance hub, invoice register or invoice detail.
+===== PAGE 44 =====
+4. Use credit-note  for both credit notes and the debit-note display case.
+HD-doc-debit11.4 Debit-note exception
+Debit notes use the credit-note URL type but display Debit Note and filename debit-note-<note_number>.pdf.
+1. Create the adjustment in /internal/credit-notes  and choose the debit display.
+2. Expect the URL to remain credit-note  while the heading reads Debit Note.
+3. Expect the downloaded filename to begin debit-note-  and end .pdf .
+HD-doc-workflow11.5 Document header contract
+1. The green Q tile and QSA Industries name identify the document.
+2. GSTIN is shown as 27AAAAA0000A1Z5.
+3. Contact details are +91 00000 00000 and info@qsa-industries.in.
+4. Amounts in the generated document use Rs. because bundled Helvetica does not contain the rupee glyph.
+===== PAGE 45 =====
+HD-appendix-aAppendix A — screen atlas
+One row for every reachable page.tsx  route. Dynamic segments are shown literally as [id]  or [slug] .
+URL Purpose Roles Primary action Current state
+/ QSA Industries
+landing and portal
+entry.
+Any visitor Portal sign in Verified live;
+screenshot core-
+landing.
+/login Portal chooser. Any visitor Continue to a portal Verified live;
+screenshot core-
+portal-chooser.
+/login/internal Internal operations
+sign-in.
+Internal staff Sign in to Internal
+operations
+Verified live.
+/login/sales Sales management
+sign-in.
+Sales staff Sign in to Sales
+management
+Verified live.
+/login/dealer Dealer portal sign-
+in.
+Dealer user Sign in to Dealer
+portal
+Verified live.
+/unauthorized Access denied and
+portal recovery.
+Signed-in user Back to portal /
+Choose another
+portal
+Verified by role
+guards.
+/search Global search
+across records.
+Signed-in user Search Available — not
+captured.
+/dealer Dealer dashboard. Dealer Open Catalog or My
+orders
+Verified live.
+/dealer/catalog Catalog checkout. Dealer Enter quantities Current limitation:
+dealer catalog loader
+returns an empty list;
+empty state captured.
+/dealer/orders Dealer order
+history and
+documents.
+Dealer View document /
+View PDF /
+Download PDF
+Verified live.
+/internal Internal operations
+dashboard.
+Signed-in internal user Open role
+dashboard
+Verified live through
+role navigation.
+/internal/admin Administrator
+master-data
+landing.
+Administrator Open master-data
+controls
+Available — not
+captured.
+/internal/admin/dealers Dealer onboarding. Administrator Onboard a dealer Current limitation:
+dealer onboarding has
+no seeded rows in this
+build.
+/internal/assets Assets and
+maintenance.
+Administrator, Production
+manager, Inventory manager
+Add asset Verified live.
+/internal/attendance Attendance
+register.
+Administrator, Production
+manager, Inventory manager,
+Finance
+Mark attendance Verified live.
+/internal/audit Audit log. Administrator Review activity Verified live.
+/internal/bank Bank accounts. Administrator, Finance Add bank account Verified live.
+/internal/bank-statements Bank statements. Administrator, Finance Add entry Verified live.
+/internal/communications Communication
+log.
+Administrator, Sales rep,
+Sales manager, Sales
+director, Finance
+Record
+communication
+Available — not
+captured.
+/internal/credit-notes Credit / debit notes. Administrator, Finance Create note Verified live.
+/internal/delivery Delivery board. Administrator, Logistics Confirm delivery Current limitation:
+delivery board loader
+===== PAGE 46 =====
+URL Purpose Roles Primary action Current state
+returns an empty list;
+empty state captured.
+/internal/delivery-tracking Delivery tracking
+events.
+Administrator, Logistics View tracking events Available — not
+captured.
+/internal/demand-forecasts Demand forecasts. Administrator, Production
+manager, Inventory manager,
+Sales manager, Sales director
+Create forecast Verified live.
+/internal/departments Departments. Administrator Create department Available — not
+captured.
+/internal/designations Designations. Administrator Create designation Available — not
+captured.
+/internal/discount-schemes Discount schemes. Administrator, Finance, Sales
+manager, Sales director
+Create scheme Available — not
+captured.
+/internal/employees Employees and
+HR.
+Administrator, Production
+manager, Inventory manager,
+Finance
+Onboard employee Verified live.
+/internal/finance/invoices/[id] Invoice document
+detail.
+Administrator, Finance,
+Dealer
+View PDF /
+Download PDF
+Verified live.
+/internal/finance Finance hub. Administrator, Finance Download Tally CSV Verified live; Current
+limitation: credit
+exposure summary
+returns zeros.
+/internal/inventory Inventory and stock
+ledger.
+Administrator, Production
+manager, Inventory manager
+Record adjustment Verified live.
+/internal/leads Lead register. Administrator, Sales rep,
+Sales manager, Sales director
+Add lead Verified live.
+/internal/leave Leave requests. Administrator, Production
+manager, Inventory manager,
+Finance
+Apply for leave Verified live.
+/internal/modules/[slug] Module detail. Administrator Configure module Available — not
+captured.
+/internal/modules Modules hub. Administrator Open module Verified live.
+/internal/notifications Notifications. Administrator Mark notification Available — not
+captured.
+/internal/opportunities Opportunity
+pipeline.
+Administrator, Sales rep,
+Sales manager, Sales director
+Add opportunity Verified live.
+/internal/orders Dispatch queue. Administrator, Logistics Mark dispatched Verified live.
+/internal/org-chart Organization chart. Administrator, Production
+manager, Inventory manager,
+QC staff, Logistics, Finance
+View reporting lines Available — not
+captured.
+/internal/payroll Payroll runs. Administrator, Finance Create payroll run Verified live.
+/internal/payslips Salary slips. Administrator, Finance Generate salary
+slips for this run
+Verified live; button
+shown but not pressed
+during capture.
+/internal/periods Financial periods. Administrator, Finance Create period Verified live.
+/internal/production Production runs. Administrator, Production
+manager
+Record production
+run
+Verified live.
+/internal/purchasing/[id] Purchase order
+detail.
+Administrator, Inventory
+manager, Production
+manager, Finance
+View PDF /
+Download PDF
+Verified live.
+/internal/purchasing Purchasing. Signed-in internal user Raise purchase
+order / Receive
+stock
+Verified live.
+===== PAGE 47 =====
+URL Purpose Roles Primary action Current state
+/internal/quality Quality queue. Administrator, QC staff,
+Production manager
+Record QC verdict Verified live.
+/internal/quotations Quotation register. Administrator, Sales rep,
+Sales manager, Sales director
+Create quotation Verified live.
+/internal/reorder-rules Reorder rules. Administrator, Inventory
+manager, Production
+manager
+Create rule Verified live.
+/internal/roles-permissions Roles and
+permissions.
+Administrator Edit permission
+matrix
+Verified live.
+/internal/settings Settings and
+administration.
+Administrator Save finance
+settings / Save
+module selection
+Verified live.
+/internal/tickets Tickets and
+complaints.
+Administrator, Finance, Sales
+manager, Sales director,
+Logistics, Production
+manager, Inventory manager,
+QC staff
+Create ticket Verified live.
+/internal/users Users and roles. Administrator Add user Verified live.
+/internal/visit-reports Visit reports. Administrator, Sales rep,
+Sales manager, Sales director
+Record visit Available — not
+captured.
+/sales Sales dashboard. Sales rep, Sales manager,
+Sales director
+Open approvals /
+reports
+Verified live.
+/sales/orders/[id] Sales order
+document.
+Administrator, Sales rep,
+Sales manager, Sales
+director, Logistics, Finance,
+Dealer
+View PDF /
+Download PDF
+Verified live.
+/sales/orders Sales order queue. Signed-in sales user Approve / Override
+with remark /
+Escalate / Reject
+Verified live; Current
+limitation: no pending
+director approval is
+seeded.
+/sales/reports Team reporting. Signed-in sales user Apply range /
+Download Excel
+Verified live; Current
+limitation: daily split
+loader returns empty
+data.
+/sales/team Team and rep
+coverage.
+Signed-in sales manager Reassign a dealer Current limitation:
+team coverage and
+team dealer data are
+empty in this build.
+===== PAGE 48 =====
+HD-appendix-bAppendix B — index
+Terms are alphabetical. The placeholder page number is replaced with the verified PDF page in the second
+render pass.
+Access denied PG-quick-start3
+Account register PG-fin-bank37
+Add asset PG-prod-assets20
+Add bank account PG-fin-bank37
+Add entry PG-fin-bank37
+Add lead PG-sales-crm24
+Add opportunity PG-sales-crm24
+Adjustment PG-proc-stock17
+Administrator PG-admin12
+Ageing PG-fin-hub33
+Apply for leave PG-people-leave41
+Apply range PG-sales-reports23
+Approve PG-sales-approvals22
+Approved PG-sales-orders21
+Asset PG-prod-assets20
+Attendance PG-people-attendance40
+Audit log PG-admin-ops14
+Bank account PG-fin-bank37
+Bank statement PG-fin-bank37
+Batch PG-prod-qc19
+Catalog PG-dealer-catalog28
+Change password PG-admin-people12
+Choose another portal PG-quick-start3
+Circular note PG-fin-notes34
+Communications PG-admin-ops14
+Create note PG-fin-notes34
+Create payroll run PG-fin-payroll35
+Create period PG-fin-periods38
+Create quotation PG-sales-crm24
+Create ticket PG-admin-ops14
+Credit exposure PG-fin-limits39
+Credit note PG-fin-notes34
+Current limitation PG-quick-start3
+Dashboard PG-quick-start3
+Dealer dashboard PG-dealer-dashboard28
+Dealer onboarding PG-admin-limits15
+Dealer portal PG-quick-start3
+Debit Note PG-doc-debit44
+Delivery board PG-log-delivery31
+Delivery tracking PG-log-delivery31
+Demand forecast PG-proc-planning18
+Department PG-admin-people12
+Designation PG-admin-people12
+Dispatch queue PG-log-dispatch31
+Download Excel PG-sales-reports23
+Download PDF PG-doc-links43
+Download Tally CSV PG-fin-hub33
+Employee PG-people-employees40
+Escalate PG-sales-approvals22
+Expense PG-fin-hub33
+Finance hub PG-fin-hub33
+Financial period PG-fin-periods38
+Generate salary slips for this run PG-fin-payroll35
+Global search PG-admin-ops14
+GSTIN PG-quick-start3
+Internal operations PG-quick-start3
+Inventory PG-proc-stock17
+Invoice PG-fin-invoices33
+Invoice register PG-fin-invoices33
+Lead PG-sales-crm24
+Leave request PG-people-leave41
+Mark attendance PG-people-attendance40
+Mark dispatched PG-log-dispatch31
+Module PG-admin-modules13
+My orders PG-dealer-orders29
+Notification PG-admin-ops14
+Onboard employee PG-people-employees40
+Opportunity PG-sales-crm24
+Order queue PG-sales-orders21
+Override with remark PG-sales-approvals22
+Partial payment PG-fin-invoices33
+Password PG-qs-signin4
+Payroll PG-fin-payroll35
+Payslip PG-fin-payroll35
+Pending PG-sales-orders21
+Pending director approval PG-sales-limits26
+Permission matrix PG-admin-access12
+Purchase order PG-proc-po16
+Quality PG-prod-qc19
+Quotation PG-sales-crm24
+Raise purchase order PG-proc-po16
+Reassign a dealer PG-sales-team23
+Receive stock PG-proc-receive16
+Record production run PG-prod-run19
+Record QC verdict PG-prod-qc19
+Reject PG-sales-approvals22
+Reorder rule PG-proc-planning18
+Reporting PG-sales-reports23
+Roles and permissions PG-admin-access12
+Salary slip PG-fin-payroll35
+Save finance settings PG-fin-settings38
+Save module selection PG-fin-settings38
+Search by invoice number, dealer or amount PG-fin-invoices33
+Settings PG-fin-settings38
+Sign in to Dealer portal PG-qs-signin4
+Sign in to Internal operations PG-qs-signin4
+Sign in to Sales management PG-qs-signin4
+Stock ledger PG-proc-stock17
+Tally CSV PG-fin-hub33
+Team coverage PG-sales-limits26
+===== PAGE 49 =====
+Team reporting PG-sales-reports23
+Ticket PG-admin-ops14
+Unauthorized PG-quick-start3
+Users and roles PG-admin-people12
+View PDF PG-doc-links43
+Visit report PG-sales-crm24
+Work email PG-qs-signin4
+===== PAGE 50 =====
+HD-appendix-cAppendix C — glossary
+Terms and status values exactly as they appear in the application or this playbook.
+Administrator
+Platform owner who can reach every internal guard and admin-only screen.
+Approved
+Sales order state after a manager or director decision; logistics can then dispatch it.
+Batch
+Production lot tied to raw-material consumption and a QC verdict.
+Credit note
+Document reducing customer liability; uses URL type credit-note.
+Debit Note
+Display name for a debit adjustment that still uses URL type credit-note.
+Delivery board
+Logistics screen for confirming delivered consignments; stubbed in this build.
+Dealer
+External portal user who tracks orders and documents.
+Discount scheme
+Rules for concessions available to finance and sales roles.
+Dispatch queue
+Internal order list where logistics marks an approved order dispatched.
+Financial period
+Accounting window that can be closed from /internal/periods.
+GSTIN
+Tax identifier displayed in document headers as 27AAAAA0000A1Z5.
+Invoice
+Customer demand document generated from dispatched orders or created manually.
+Mark dispatched
+Logistics action that moves an approved order into transit.
+Module
+Optional extended capability toggled in Settings and listed in the Modules hub.
+Override with remark
+Manager action that approves an order despite a credit warning, recording a remark.
+Partial payment
+Invoice payment recorded through Amount, Reference and Record.
+Payroll run
+Grouped salary calculation that produces salary slips.
+Pending
+Order state waiting for approval.
+Pending director approval
+Escalated order state for a director decision.
+Permission matrix
+Roles and permissions grid of write/read/edit/NA choices by designation.
+Production run
+Recorded batch with material consumption and yield.
+Purchase order
+===== PAGE 51 =====
+Supplier order raised in /internal/purchasing and printable as a document.
+QC verdict
+Quality decision recorded against a pending production run.
+Reorder rule
+Low-stock replenishment configuration in /internal/reorder-rules.
+Rejected
+Director decision that stops an escalated order.
+Salary slip
+Payslip generated for a payroll run at /internal/payslips.
+Sales director
+Role with the Director queue and Oversight navigation.
+Sales manager
+Role with Approvals, Team reporting and Team navigation.
+Sales rep
+Role that creates proxy/manual orders and works leads, opportunities and quotations.
+Stock ledger
+Inventory movement history shown in /internal/inventory.
+Team coverage
+Sales team reporting view; stubbed in this build.
+Tally CSV
+Export produced from the finance hub and Settings.
+View PDF
+Document link that returns an inline PDF response.
+Download PDF
+Document link using ?download=1 that returns an attachment response.

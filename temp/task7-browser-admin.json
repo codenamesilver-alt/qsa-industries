@@ -1,0 +1,2887 @@
+{
+  "role": "admin",
+  "login": {
+    "status": 200,
+    "role": "admin",
+    "email": "admin@qsa-demo.in"
+  },
+  "routes": [
+    {
+      "path": "/internal/production",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Arjun MehtaAdmin",
+      "heads": [
+        "Make every batch count.",
+        "1 Record the run",
+        "Record production run",
+        "2 Check the yield",
+        "Yield report",
+        "3 Record the QC verdict",
+        "Update QC status",
+        "RECORD QC VERDICT"
+      ],
+      "focus": {
+        "steps": [],
+        "moreOptions": [
+          "More options\n▾",
+          "More options\n▾"
+        ],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "recordRun": true,
+          "pass": true,
+          "fail": true,
+          "approve": false,
+          "dispatch": false,
+          "createPo": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "moduleSearch": false,
+        "groups": []
+      },
+      "details": [
+        {
+          "summary": "More options\n▾",
+          "text": "More options\n▾\nQC status\nPending\nPassed\nFailed\nPDF Help"
+        },
+        {
+          "summary": "More options\n▾",
+          "text": "More options\n▾\nPDF Help"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "SO\nSign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more\n▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "Add material",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] px-3 py-1.5 text-xs font-bold text-[#4f6254]",
+          "disabled": false
+        },
+        {
+          "text": "Remove",
+          "aria": "",
+          "cls": "rounded-2xl border border-[#f2b8ad] px-4 py-3 text-sm font-bold text-[#a33a2b]",
+          "disabled": false
+        },
+        {
+          "text": "Record production run",
+          "aria": "",
+          "cls": "rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8",
+          "disabled": true
+        },
+        {
+          "text": "",
+          "aria": "Open ERP assistant",
+          "cls": "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#b",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q\nQSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH\nDashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "AE\nAssets",
+          "href": "/internal/assets"
+        },
+        {
+          "text": "AT\nAttendance",
+          "href": "/internal/attendance"
+        },
+        {
+          "text": "AU\nAudit log",
+          "href": "/internal/audit"
+        },
+        {
+          "text": "BA\nBank accounts",
+          "href": "/internal/bank"
+        },
+        {
+          "text": "BT\nBank statements",
+          "href": "/internal/bank-statements"
+        },
+        {
+          "text": "CO\nCommunications",
+          "href": "/internal/communications"
+        },
+        {
+          "text": "CR\nCredit notes",
+          "href": "/internal/credit-notes"
+        },
+        {
+          "text": "DE\nDealer onboarding",
+          "href": "/internal/admin/dealers"
+        },
+        {
+          "text": "DT\nDemand forecasts",
+          "href": "/internal/demand-forecasts"
+        },
+        {
+          "text": "DE\nDepartments",
+          "href": "/internal/departments"
+        },
+        {
+          "text": "DE\nDelivery board",
+          "href": "/internal/delivery"
+        },
+        {
+          "text": "DE\nDelivery tracking",
+          "href": "/internal/delivery-tracking"
+        },
+        {
+          "text": "DI\nDesignations",
+          "href": "/internal/designations"
+        },
+        {
+          "text": "DC\nDiscount schemes",
+          "href": "/internal/discount-schemes"
+        },
+        {
+          "text": "DP\nDispatch queue",
+          "href": "/internal/orders"
+        },
+        {
+          "text": "EM\nEmployees",
+          "href": "/internal/employees"
+        },
+        {
+          "text": "FI\nFinance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "FI\nFinancial periods",
+          "href": "/internal/periods"
+        },
+        {
+          "text": "IN\nInventory",
+          "href": "/internal/inventory"
+        },
+        {
+          "text": "LE\nLeads",
+          "href": "/internal/leads"
+        },
+        {
+          "text": "LE\nLeave",
+          "href": "/internal/leave"
+        },
+        {
+          "text": "M\nModules hub",
+          "href": "/internal/modules"
+        },
+        {
+          "text": "NO\nNotifications",
+          "href": "/internal/notifications"
+        },
+        {
+          "text": "OP\nOpportunities",
+          "href": "/internal/opportunities"
+        },
+        {
+          "text": "OR\nOrganization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PA\nPayroll",
+          "href": "/internal/payroll"
+        },
+        {
+          "text": "PR\nProduction",
+          "href": "/internal/production"
+        },
+        {
+          "text": "PI\nPurchasing",
+          "href": "/internal/purchasing"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "",
+          "type": "",
+          "placeholder": "",
+          "aria": "",
+          "options": [
+            {
+              "t": "FG-002 · Broiler Feed 50kg",
+              "v": "30000000-0000-4000-8000-000000000002"
+            },
+            {
+              "t": "FG-003 · Cattle Feed 50kg",
+              "v": "b79b17f4-59c7-4af7-8a15-7fc6444d0822"
+            },
+            {
+              "t": "FG-004 · Fish Feed 25kg",
+              "v": "6ce60042-d286-4349-a1e9-7904987ca938"
+            },
+            {
+              "t": "FG-001 · Layer Feed 50kg",
+              "v": "30000000-0000-4000-8000-000000000001"
+            }
+          ]
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "number",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "date",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "SELECT",
+          "name": "",
+          "type": "",
+          "placeholder": "",
+          "aria": "",
+          "options": [
+            {
+              "t": "Morning",
+              "v": "morning"
+            },
+            {
+              "t": "Evening",
+              "v": "evening"
+            },
+            {
+              "t": "Night",
+              "v": "night"
+            }
+          ]
+        },
+        {
+          "tag": "SELECT",
+          "name": "",
+          "type": "",
+          "placeholder": "",
+          "aria": "",
+          "options": [
+            {
+              "t": "Maize · kg",
+              "v": "30000000-0000-4000-8000-000000000004"
+            },
+            {
+              "t": "Soybean Meal · kg",
+              "v": "30000000-0000-4000-8000-000000000003"
+            },
+            {
+              "t": "Wheat Bran · kg",
+              "v": "40f1161f-f6b8-440d-a4bb-af07f34f9a1a"
+            }
+          ]
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "number",
+          "placeholder": "Quantity",
+          "aria": ""
+        },
+        {
+          "tag": "SELECT",
+          "name": "",
+          "type": "",
+          "placeholder": "",
+          "aria": "",
+          "options": [
+            {
+              "t": "Pending",
+              "v": "pending"
+            },
+            {
+              "t": "Passed",
+              "v": "passed"
+            },
+            {
+              "t": "Failed",
+              "v": "failed"
+            }
+          ]
+        }
+      ],
+      "rows": 11,
+      "textStart": "Q\nQSA ERP\nDH\nDashboard\nAE\nAssets\nAT\nAttendance\nAU\nAudit log\nBA\nBank accounts\nBT\nBank statements\nCO\nCommunications\nCR\nCredit notes\nDE\nDealer onboarding\nDT\nDemand forecasts\nDE\nDepartments\nDE\nDelivery board\nDE\nDelivery tracking\nDI\nDesignations\nDC\nDiscount schemes\nDP\nDispatch queue\nEM\nEmployees\nFI\nFinance\nFI\nFinancial periods\nIN\nInventory\nLE\nLeads\nLE\nLeave\nM\nModules hub\nNO\nNotifications\nOP\nOpportunities\nOR\nOrganization\nPA\nPayroll\nPR\nProduction\nPI\nPurchasing\nQU\nQuality\nQU\nQuotations\nRE\nReorder rules\nR\nRoles & permissions\nRE\nReporting\nSL\nSalary slips\nS\nSales orders\nTI\nTickets\nVI\nVisit reports\nSE\nSettings\nSO\nSign out\nWorkspace / Internal operations / production\nGo\nAM\nSign out\nINTERNAL OPERATIONS / PRODUCTION\nMake every batch count.\n\nLog continuous feed production, quality status, and raw-material consumption against live stock.\n\nKnow more\n▾\n\nOutput groups\n\n11\n\nVisible passed output groups\n\nTota",
+      "textEnd": "RODUCT\tOUTPUT\tRAW INPUT\tYIELD\n\n\nBroiler Feed 50kg\n\n29 Nov 2026\n\n\t205.5\t300\t0.6850\n\n\nLayer Feed 50kg\n\n6 Nov 2026\n\n\t500\t0\t—\n\n\nFish Feed 25kg\n\n26 Oct 2026\n\n\t74.76\t0\t—\n\n\nCattle Feed 50kg\n\n20 Oct 2026\n\n\t216.07\t275.32\t0.7848\n\n\nBroiler Feed 50kg\n\n18 Oct 2026\n\n\t71.89\t0\t—\n\n\nFish Feed 25kg\n\n13 Oct 2026\n\n\t83.89\t0\t—\n\n\nCattle Feed 50kg\n\n12 Oct 2026\n\n\t170.78\t854.22\t0.1999\n\n\nCattle Feed 50kg\n\n10 Oct 2026\n\n\t153.29\t0\t—\n\n\nFish Feed 25kg\n\n3 Oct 2026\n\n\t61.69\t0\t—\n\n\nCattle Feed 50kg\n\n13 Sept 2026\n\n\t186.2\t0\t—\n\n\nBroiler Feed 50kg\n\n28 Aug 2026\n\n\t162.64\t0\t—\n3 Record the QC verdict\n\nDecide pass or fail for a pending run here or on the Quality page.\n\nQSA CONTROL PANEL\n\nUpdate QC status\n\nOnly admin or original run creator can update QC fields.\n\nRECORD QC VERDICT\n\nNothing is waiting for a verdict. Production managers record runs on the Production page; verdicts are recorded here once a run is pending.\n\nMore options\n▾"
+    },
+    {
+      "path": "/internal/quality",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Arjun MehtaAdmin",
+      "heads": [
+        "Clear the quality queue.",
+        "1 Pick a pending run",
+        "2 Decide pass or fail",
+        "Record QC verdict",
+        "RECORD QC VERDICT",
+        "3 Review the queue",
+        "Quality queue",
+        "Materials in scope"
+      ],
+      "focus": {
+        "steps": [],
+        "moreOptions": [
+          "More options\n▾"
+        ],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "recordRun": false,
+          "pass": true,
+          "fail": true,
+          "approve": false,
+          "dispatch": false,
+          "createPo": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "moduleSearch": false,
+        "groups": []
+      },
+      "details": [
+        {
+          "summary": "More options\n▾",
+          "text": "More options\n▾\nPDF Help"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "SO\nSign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more\n▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Open ERP assistant",
+          "cls": "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#b",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q\nQSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH\nDashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "AE\nAssets",
+          "href": "/internal/assets"
+        },
+        {
+          "text": "AT\nAttendance",
+          "href": "/internal/attendance"
+        },
+        {
+          "text": "AU\nAudit log",
+          "href": "/internal/audit"
+        },
+        {
+          "text": "BA\nBank accounts",
+          "href": "/internal/bank"
+        },
+        {
+          "text": "BT\nBank statements",
+          "href": "/internal/bank-statements"
+        },
+        {
+          "text": "CO\nCommunications",
+          "href": "/internal/communications"
+        },
+        {
+          "text": "CR\nCredit notes",
+          "href": "/internal/credit-notes"
+        },
+        {
+          "text": "DE\nDealer onboarding",
+          "href": "/internal/admin/dealers"
+        },
+        {
+          "text": "DT\nDemand forecasts",
+          "href": "/internal/demand-forecasts"
+        },
+        {
+          "text": "DE\nDepartments",
+          "href": "/internal/departments"
+        },
+        {
+          "text": "DE\nDelivery board",
+          "href": "/internal/delivery"
+        },
+        {
+          "text": "DE\nDelivery tracking",
+          "href": "/internal/delivery-tracking"
+        },
+        {
+          "text": "DI\nDesignations",
+          "href": "/internal/designations"
+        },
+        {
+          "text": "DC\nDiscount schemes",
+          "href": "/internal/discount-schemes"
+        },
+        {
+          "text": "DP\nDispatch queue",
+          "href": "/internal/orders"
+        },
+        {
+          "text": "EM\nEmployees",
+          "href": "/internal/employees"
+        },
+        {
+          "text": "FI\nFinance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "FI\nFinancial periods",
+          "href": "/internal/periods"
+        },
+        {
+          "text": "IN\nInventory",
+          "href": "/internal/inventory"
+        },
+        {
+          "text": "LE\nLeads",
+          "href": "/internal/leads"
+        },
+        {
+          "text": "LE\nLeave",
+          "href": "/internal/leave"
+        },
+        {
+          "text": "M\nModules hub",
+          "href": "/internal/modules"
+        },
+        {
+          "text": "NO\nNotifications",
+          "href": "/internal/notifications"
+        },
+        {
+          "text": "OP\nOpportunities",
+          "href": "/internal/opportunities"
+        },
+        {
+          "text": "OR\nOrganization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PA\nPayroll",
+          "href": "/internal/payroll"
+        },
+        {
+          "text": "PR\nProduction",
+          "href": "/internal/production"
+        },
+        {
+          "text": "PI\nPurchasing",
+          "href": "/internal/purchasing"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        }
+      ],
+      "rows": 19,
+      "textStart": "Q\nQSA ERP\nDH\nDashboard\nAE\nAssets\nAT\nAttendance\nAU\nAudit log\nBA\nBank accounts\nBT\nBank statements\nCO\nCommunications\nCR\nCredit notes\nDE\nDealer onboarding\nDT\nDemand forecasts\nDE\nDepartments\nDE\nDelivery board\nDE\nDelivery tracking\nDI\nDesignations\nDC\nDiscount schemes\nDP\nDispatch queue\nEM\nEmployees\nFI\nFinance\nFI\nFinancial periods\nIN\nInventory\nLE\nLeads\nLE\nLeave\nM\nModules hub\nNO\nNotifications\nOP\nOpportunities\nOR\nOrganization\nPA\nPayroll\nPR\nProduction\nPI\nPurchasing\nQU\nQuality\nQU\nQuotations\nRE\nReorder rules\nR\nRoles & permissions\nRE\nReporting\nSL\nSalary slips\nS\nSales orders\nTI\nTickets\nVI\nVisit reports\nSE\nSettings\nSO\nSign out\nWorkspace / Internal operations / quality\nGo\nAM\nSign out\nINTERNAL OPERATIONS / QUALITY\nClear the quality queue.\n\nClear the quality queue. A passed verdict is what releases finished goods into sellable stock, and it is final once recorded.\n\nKnow more\n▾\n\nPending\n\n00\n\nRuns with no ver",
+      "textEnd": "re high\n\n\nBroiler Feed 50kg\n\nFG-002 · 28 Aug 2026 · morning\n\n\t162.64\tpassed\t—\n\n\nFish Feed 25kg\n\nFG-004 · 14 Oct 2026 · night\n\n\t88.22\tfailed\tQC failed: moisture high\n\n\nFish Feed 25kg\n\nFG-004 · 13 Oct 2026 · night\n\n\t83.89\tpassed\t—\n\n\nFish Feed 25kg\n\nFG-004 · 3 Oct 2026 · morning\n\n\t61.69\tpassed\t—\n\n\nCattle Feed 50kg\n\nFG-003 · 13 Sept 2026 · night\n\n\t186.2\tpassed\t—\n\n\nFish Feed 25kg\n\nFG-004 · 26 Oct 2026 · afternoon\n\n\t74.76\tpassed\t—\n\n\nBroiler Feed 50kg\n\nFG-002 · 18 Oct 2026 · night\n\n\t71.89\tpassed\t—\n\n\nCattle Feed 50kg\n\nFG-003 · 20 Oct 2026 · night\n\n\t216.07\tpassed\t—\n\n\nCattle Feed 50kg\n\nFG-003 · 10 Oct 2026 · afternoon\n\n\t153.29\tpassed\t—\n\n\nLayer Feed 50kg\n\nFG-001 · 6 Nov 2026 · A\n\n\t500\tpassed\t—\n\nQSA CONTROL PANEL\n\nMaterials in scope\n\nRaw materials are readable by quality so a verdict can be taken against what was actually consumed.\n\nMaize\n\n— · per kg\n\nSoybean Meal\n\n— · per kg\n\nWheat Bran\n\n— · per kg"
+    },
+    {
+      "path": "/sales/reports",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Arjun MehtaAdmin",
+      "heads": [
+        "See the shape of the book.",
+        "Sales trend",
+        "Revenue by region",
+        "Revenue by rep",
+        "Committed vs. uncommitted",
+        "Dealer book"
+      ],
+      "focus": {
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "recordRun": false,
+          "pass": false,
+          "fail": false,
+          "approve": true,
+          "dispatch": false,
+          "createPo": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": true,
+          "download": true
+        },
+        "moduleSearch": false,
+        "groups": []
+      },
+      "details": [],
+      "buttons": [
+        {
+          "text": "SO\nSign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more\n▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "Apply range",
+          "aria": "",
+          "cls": "rounded-full bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_",
+          "disabled": false
+        },
+        {
+          "text": "Print / PDF",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Open ERP assistant",
+          "cls": "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#b",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q\nQSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH\nDashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "AE\nAssets",
+          "href": "/internal/assets"
+        },
+        {
+          "text": "AT\nAttendance",
+          "href": "/internal/attendance"
+        },
+        {
+          "text": "AU\nAudit log",
+          "href": "/internal/audit"
+        },
+        {
+          "text": "BA\nBank accounts",
+          "href": "/internal/bank"
+        },
+        {
+          "text": "BT\nBank statements",
+          "href": "/internal/bank-statements"
+        },
+        {
+          "text": "CO\nCommunications",
+          "href": "/internal/communications"
+        },
+        {
+          "text": "CR\nCredit notes",
+          "href": "/internal/credit-notes"
+        },
+        {
+          "text": "DE\nDealer onboarding",
+          "href": "/internal/admin/dealers"
+        },
+        {
+          "text": "DT\nDemand forecasts",
+          "href": "/internal/demand-forecasts"
+        },
+        {
+          "text": "DE\nDepartments",
+          "href": "/internal/departments"
+        },
+        {
+          "text": "DE\nDelivery board",
+          "href": "/internal/delivery"
+        },
+        {
+          "text": "DE\nDelivery tracking",
+          "href": "/internal/delivery-tracking"
+        },
+        {
+          "text": "DI\nDesignations",
+          "href": "/internal/designations"
+        },
+        {
+          "text": "DC\nDiscount schemes",
+          "href": "/internal/discount-schemes"
+        },
+        {
+          "text": "DP\nDispatch queue",
+          "href": "/internal/orders"
+        },
+        {
+          "text": "EM\nEmployees",
+          "href": "/internal/employees"
+        },
+        {
+          "text": "FI\nFinance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "FI\nFinancial periods",
+          "href": "/internal/periods"
+        },
+        {
+          "text": "IN\nInventory",
+          "href": "/internal/inventory"
+        },
+        {
+          "text": "LE\nLeads",
+          "href": "/internal/leads"
+        },
+        {
+          "text": "LE\nLeave",
+          "href": "/internal/leave"
+        },
+        {
+          "text": "M\nModules hub",
+          "href": "/internal/modules"
+        },
+        {
+          "text": "NO\nNotifications",
+          "href": "/internal/notifications"
+        },
+        {
+          "text": "OP\nOpportunities",
+          "href": "/internal/opportunities"
+        },
+        {
+          "text": "OR\nOrganization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PA\nPayroll",
+          "href": "/internal/payroll"
+        },
+        {
+          "text": "PR\nProduction",
+          "href": "/internal/production"
+        },
+        {
+          "text": "PI\nPurchasing",
+          "href": "/internal/purchasing"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "INPUT",
+          "name": "from",
+          "type": "date",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "to",
+          "type": "date",
+          "placeholder": "",
+          "aria": ""
+        }
+      ],
+      "rows": 5,
+      "textStart": "Q\nQSA ERP\nDH\nDashboard\nAE\nAssets\nAT\nAttendance\nAU\nAudit log\nBA\nBank accounts\nBT\nBank statements\nCO\nCommunications\nCR\nCredit notes\nDE\nDealer onboarding\nDT\nDemand forecasts\nDE\nDepartments\nDE\nDelivery board\nDE\nDelivery tracking\nDI\nDesignations\nDC\nDiscount schemes\nDP\nDispatch queue\nEM\nEmployees\nFI\nFinance\nFI\nFinancial periods\nIN\nInventory\nLE\nLeads\nLE\nLeave\nM\nModules hub\nNO\nNotifications\nOP\nOpportunities\nOR\nOrganization\nPA\nPayroll\nPR\nProduction\nPI\nPurchasing\nQU\nQuality\nQU\nQuotations\nRE\nReorder rules\nR\nRoles & permissions\nRE\nReporting\nSL\nSalary slips\nS\nSales orders\nTI\nTickets\nVI\nVisit reports\nSE\nSettings\nSO\nSign out\nWorkspace / Sales management portal / reporting\nGo\nAM\nSign out\nSALES MANAGEMENT PORTAL / REPORTING\nSee the shape of the book.\n\nRealized revenue, uncommitted pipeline, and outstanding dues, split by region and by reporting line. Scope follows your role.\n\nKnow more\n▾\nFROM\nTO\nApply ra",
+      "textEnd": "ealers\n\nRavi Menon · West\n₹0\n\nReports to Imran Sheikh · 1 dealers\n\nQSA CONTROL PANEL\n\nCommitted vs. uncommitted\n\nHow much of each region's demand has converted to realized revenue.\n\nSouth\n₹5,06,043.53\n\n85% realized · ₹76,960.67 uncommitted\n\nEast\n₹72,993.02\n\n100% realized · ₹0 uncommitted\n\nNorth\n₹34,000\n\n100% realized · ₹0 uncommitted\n\nWest\n₹0\n\nNothing committed yet\n\nQSA CONTROL PANEL\n\nDealer book\n\nRealized, pipeline and invoiced follow the range; Outstanding is today's unpaid balance, not a period total.\n\nDEALER\tREGION\tREALIZED\tPIPELINE\tINVOICED\tOPEN INVOICES\tOUTSTANDING\nCoastal Agri Enterprises\tSouth\t₹4,29,082.86\t₹76,960.67\t₹0\t0\t₹0\nHighland Feeds\tEast\t₹72,993.02\t₹0\t₹0\t0\t₹0\nGreenFields Agro\tNorth\t₹34,000\t₹0\t₹0\t0\t₹0\nRiverbend Traders\tNorth\t₹0\t₹0\t₹0\t0\t₹0\nSunrise Poultry\tWest\t₹0\t₹0\t₹0\t0\t₹0\n5 dealers in scope\t₹5,36,075.88\t₹76,960.67\t\t\t₹0\nRealized revenue is 87% of committed-plus-open demand."
+    },
+    {
+      "path": "/sales/orders",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Arjun MehtaAdmin",
+      "heads": [
+        "Keep orders moving.",
+        "Create an order",
+        "Proxy order",
+        "Manual sales order",
+        "Order queue"
+      ],
+      "focus": {
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": false,
+        "primary": {
+          "recordRun": false,
+          "pass": false,
+          "fail": false,
+          "approve": true,
+          "dispatch": false,
+          "createPo": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": true,
+          "download": false
+        },
+        "moduleSearch": false,
+        "groups": []
+      },
+      "details": [],
+      "buttons": [
+        {
+          "text": "SO\nSign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more\n▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "Submit proxy order",
+          "aria": "",
+          "cls": "rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8",
+          "disabled": true
+        },
+        {
+          "text": "Remove",
+          "aria": "",
+          "cls": "rounded-xl border border-[#d6e1ce] px-3 py-2 text-xs font-bold text-[#a33a2b]",
+          "disabled": false
+        },
+        {
+          "text": "Add line",
+          "aria": "",
+          "cls": "rounded-xl border border-[#d6e1ce] bg-white px-3 py-2 text-xs font-bold text-[#4f6254]",
+          "disabled": false
+        },
+        {
+          "text": "Create manual sales order",
+          "aria": "",
+          "cls": "rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8",
+          "disabled": false
+        },
+        {
+          "text": "Expand all",
+          "aria": "",
+          "cls": "rounded-full border border-[#dfe6dc] px-3 py-1.5 text-xs font-bold text-[#4f6254] hover:bg",
+          "disabled": false
+        },
+        {
+          "text": "Coastal Agri Enterprises\n30 Nov 2026 · 1 line · ₹3,77,759\nApproved\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Coastal Agri Enterprises\n7 Nov 2026 · 4 lines · ₹35,000\nApproved\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "GreenFields Agro\n6 Nov 2026 · 1 line · ₹5,000\nApproved\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "GreenFields Agro\n6 Nov 2026 · 0 lines · ₹5,000\nApproved\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "GreenFields Agro\n6 Nov 2026 · 1 line · ₹24,000\nApproved\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Coastal Agri Enterprises\n6 Nov 2026 · 1 line · ₹11,000\nPending\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Highland Feeds\n5 Nov 2026 · 3 lines · ₹37,541.7\nEscalated\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Coastal Agri Enterprises\n3 Nov 2026 · 3 lines · ₹43,799.12\nDirector Approved\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Coastal Agri Enterprises\n27 Oct 2026 · 1 line · ₹6,900.14\nDirector Approved\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Highland Feeds\n27 Oct 2026 · 2 lines · ₹23,583.08\nInvoiced\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Coastal Agri Enterprises\n24 Oct 2026 · 1 line · ₹8,935.5\nDelivered\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Sunrise Poultry\n17 Oct 2026 · 2 lines · ₹29,690.69\nDelivered\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Coastal Agri Enterprises\n16 Oct 2026 · 1 line · ₹16,323.86\nInvoiced\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Highland Feeds\n15 Oct 2026 · 1 line · ₹15,935.31\nCancelled\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Sunrise Poultry\n14 Oct 2026 · 3 lines · ₹37,041.57\nDelivered\nCredit override\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Coastal Agri Enterprises\n13 Oct 2026 · 1 line · ₹8,737.26\nDirector Approved\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Coastal Agri Enterprises\n1 Oct 2026 · 3 lines · ₹65,960.67\nPending\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Highland Feeds\n30 Sept 2026 · 2 lines · ₹26,023.05\nApproved\nCredit override\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Highland Feeds\n28 Sept 2026 · 1 line · ₹22,151.44\nEscalated\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Riverbend Traders\n28 Sept 2026 · 1 line · ₹21,333.16\nDelivered\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q\nQSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH\nDashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "AE\nAssets",
+          "href": "/internal/assets"
+        },
+        {
+          "text": "AT\nAttendance",
+          "href": "/internal/attendance"
+        },
+        {
+          "text": "AU\nAudit log",
+          "href": "/internal/audit"
+        },
+        {
+          "text": "BA\nBank accounts",
+          "href": "/internal/bank"
+        },
+        {
+          "text": "BT\nBank statements",
+          "href": "/internal/bank-statements"
+        },
+        {
+          "text": "CO\nCommunications",
+          "href": "/internal/communications"
+        },
+        {
+          "text": "CR\nCredit notes",
+          "href": "/internal/credit-notes"
+        },
+        {
+          "text": "DE\nDealer onboarding",
+          "href": "/internal/admin/dealers"
+        },
+        {
+          "text": "DT\nDemand forecasts",
+          "href": "/internal/demand-forecasts"
+        },
+        {
+          "text": "DE\nDepartments",
+          "href": "/internal/departments"
+        },
+        {
+          "text": "DE\nDelivery board",
+          "href": "/internal/delivery"
+        },
+        {
+          "text": "DE\nDelivery tracking",
+          "href": "/internal/delivery-tracking"
+        },
+        {
+          "text": "DI\nDesignations",
+          "href": "/internal/designations"
+        },
+        {
+          "text": "DC\nDiscount schemes",
+          "href": "/internal/discount-schemes"
+        },
+        {
+          "text": "DP\nDispatch queue",
+          "href": "/internal/orders"
+        },
+        {
+          "text": "EM\nEmployees",
+          "href": "/internal/employees"
+        },
+        {
+          "text": "FI\nFinance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "FI\nFinancial periods",
+          "href": "/internal/periods"
+        },
+        {
+          "text": "IN\nInventory",
+          "href": "/internal/inventory"
+        },
+        {
+          "text": "LE\nLeads",
+          "href": "/internal/leads"
+        },
+        {
+          "text": "LE\nLeave",
+          "href": "/internal/leave"
+        },
+        {
+          "text": "M\nModules hub",
+          "href": "/internal/modules"
+        },
+        {
+          "text": "NO\nNotifications",
+          "href": "/internal/notifications"
+        },
+        {
+          "text": "OP\nOpportunities",
+          "href": "/internal/opportunities"
+        },
+        {
+          "text": "OR\nOrganization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PA\nPayroll",
+          "href": "/internal/payroll"
+        },
+        {
+          "text": "PR\nProduction",
+          "href": "/internal/production"
+        },
+        {
+          "text": "PI\nPurchasing",
+          "href": "/internal/purchasing"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "SELECT",
+          "name": "",
+          "type": "",
+          "placeholder": "",
+          "aria": "",
+          "options": [
+            {
+              "t": "Coastal Agri Enterprises · South",
+              "v": "20000000-0000-4000-8000-000000000003"
+            },
+            {
+              "t": "GreenFields Agro · North",
+              "v": "20000000-0000-4000-8000-000000000001"
+            },
+            {
+              "t": "Highland Feeds · East",
+              "v": "d5367fd6-5d25-4307-a092-bf05d233264d"
+            },
+            {
+              "t": "Riverbend Traders · North",
+              "v": "c32992a5-763d-48b7-a83c-c57f2ca062cd"
+            },
+            {
+              "t": "Sunrise Poultry · West",
+              "v": "20000000-0000-4000-8000-000000000002"
+            }
+          ]
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "date",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "number",
+          "placeholder": "",
+          "aria": "Quantity for Layer Feed 50kg"
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "number",
+          "placeholder": "",
+          "aria": "Quantity for Broiler Feed 50kg"
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "number",
+          "placeholder": "",
+          "aria": "Quantity for Fish Feed 25kg"
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "number",
+          "placeholder": "",
+          "aria": "Quantity for Cattle Feed 50kg"
+        },
+        {
+          "tag": "SELECT",
+          "name": "",
+          "type": "",
+          "placeholder": "",
+          "aria": "",
+          "options": [
+            {
+              "t": "Select dealer",
+              "v": ""
+            },
+            {
+              "t": "Coastal Agri Enterprises",
+              "v": "20000000-0000-4000-8000-000000000003"
+            },
+            {
+              "t": "GreenFields Agro",
+              "v": "20000000-0000-4000-8000-000000000001"
+            },
+            {
+              "t": "Highland Feeds",
+              "v": "d5367fd6-5d25-4307-a092-bf05d233264d"
+            },
+            {
+              "t": "Riverbend Traders",
+              "v": "c32992a5-763d-48b7-a83c-c57f2ca062cd"
+            },
+            {
+              "t": "Sunrise Poultry",
+              "v": "20000000-0000-4000-8000-000000000002"
+            }
+          ]
+        },
+        {
+          "tag": "SELECT",
+          "name": "",
+          "type": "",
+          "placeholder": "",
+          "aria": "",
+          "options": [
+            {
+              "t": "Pending",
+              "v": "pending"
+            },
+            {
+              "t": "Approved",
+              "v": "approved"
+            },
+            {
+              "t": "Dispatched",
+              "v": "dispatched"
+            }
+          ]
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "date",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "SELECT",
+          "name": "",
+          "type": "",
+          "placeholder": "",
+          "aria": "",
+          "options": [
+            {
+              "t": "Product",
+              "v": ""
+            },
+            {
+              "t": "Broiler Feed 50kg (FG-002)",
+              "v": "30000000-0000-4000-8000-000000000002"
+            },
+            {
+              "t": "Cattle Feed 50kg (FG-003)",
+              "v": "b79b17f4-59c7-4af7-8a15-7fc6444d0822"
+            },
+            {
+              "t": "Fish Feed 25kg (FG-004)",
+              "v": "6ce60042-d286-4349-a1e9-7904987ca938"
+            },
+            {
+              "t": "Layer Feed 50kg (FG-001)",
+              "v": "30000000-0000-4000-8000-000000000001"
+            },
+            {
+              "t": "Maize (RM-002)",
+              "v": "30000000-0000-4000-8000-000000000004"
+            },
+            {
+              "t": "Soybean Meal (RM-001)",
+              "v": "30000000-0000-4000-8000-000000000003"
+            },
+            {
+              "t": "Wheat Bran (RM-003)",
+              "v": "40f1161f-f6b8-440d-a4bb-af07f34f9a1a"
+            }
+          ]
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "number",
+          "placeholder": "Qty",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "number",
+          "placeholder": "Unit price",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "search",
+          "placeholder": "Search orders by dealer, status or product",
+          "aria": ""
+        }
+      ],
+      "rows": 4,
+      "textStart": "Q\nQSA ERP\nDH\nDashboard\nAE\nAssets\nAT\nAttendance\nAU\nAudit log\nBA\nBank accounts\nBT\nBank statements\nCO\nCommunications\nCR\nCredit notes\nDE\nDealer onboarding\nDT\nDemand forecasts\nDE\nDepartments\nDE\nDelivery board\nDE\nDelivery tracking\nDI\nDesignations\nDC\nDiscount schemes\nDP\nDispatch queue\nEM\nEmployees\nFI\nFinance\nFI\nFinancial periods\nIN\nInventory\nLE\nLeads\nLE\nLeave\nM\nModules hub\nNO\nNotifications\nOP\nOpportunities\nOR\nOrganization\nPA\nPayroll\nPR\nProduction\nPI\nPurchasing\nQU\nQuality\nQU\nQuotations\nRE\nReorder rules\nR\nRoles & permissions\nRE\nReporting\nSL\nSalary slips\nS\nSales orders\nTI\nTickets\nVI\nVisit reports\nSE\nSettings\nSO\nSign out\nWorkspace / Sales management / order lifecycle\nGo\nAM\nSign out\nSALES MANAGEMENT / ORDER LIFECYCLE\nKeep orders moving.\n\nReview order lines, credit exposure, approvals, overrides, escalation, and dispatch readiness.\n\nKnow more\n▾\n\nManager queue\n\n02\n\nVisible pending orders\n\nDirector que",
+      "textEnd": "Invoiced\n▾\nHighland Feeds\n15 Oct 2026 · 1 line · ₹15,935.31\nCancelled\n▾\nSunrise Poultry\n14 Oct 2026 · 3 lines · ₹37,041.57\nDelivered\nCredit override\n▾\nCoastal Agri Enterprises\n13 Oct 2026 · 1 line · ₹8,737.26\nDirector Approved\n▾\nCoastal Agri Enterprises\n1 Oct 2026 · 3 lines · ₹65,960.67\nPending\n▾\nHighland Feeds\n30 Sept 2026 · 2 lines · ₹26,023.05\nApproved\nCredit override\n▾\nHighland Feeds\n28 Sept 2026 · 1 line · ₹22,151.44\nEscalated\n▾\nRiverbend Traders\n28 Sept 2026 · 1 line · ₹21,333.16\nDelivered\n▾\nRiverbend Traders\n22 Sept 2026 · 1 line · ₹11,720.44\nDelivered\nCredit override\n▾\nHighland Feeds\n22 Sept 2026 · 2 lines · ₹21,671.66\nDelivered\nCredit override\n▾\nCoastal Agri Enterprises\n19 Sept 2026 · 1 line · ₹7,449.72\nDirector Approved\n▾\nHighland Feeds\n18 Sept 2026 · 1 line · ₹12,712.02\nDelivered\n▾\nHighland Feeds\n14 Sept 2026 · 1 line · ₹23,386.89\nApproved\n▾\nShow all 28 — or search to find one"
+    },
+    {
+      "path": "/internal/orders",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Arjun MehtaAdmin",
+      "heads": [
+        "Move product forward.",
+        "Ready to dispatch",
+        "Dispatched history"
+      ],
+      "focus": {
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "recordRun": false,
+          "pass": false,
+          "fail": false,
+          "approve": true,
+          "dispatch": true,
+          "createPo": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": true,
+          "download": true
+        },
+        "moduleSearch": false,
+        "groups": []
+      },
+      "details": [
+        {
+          "summary": "Dispatch note\n▾",
+          "text": "Dispatch note\n▾"
+        },
+        {
+          "summary": "Dispatch note\n▾",
+          "text": "Dispatch note\n▾"
+        },
+        {
+          "summary": "Dispatch note\n▾",
+          "text": "Dispatch note\n▾"
+        },
+        {
+          "summary": "Dispatch note\n▾",
+          "text": "Dispatch note\n▾"
+        },
+        {
+          "summary": "Dispatch note\n▾",
+          "text": "Dispatch note\n▾"
+        },
+        {
+          "summary": "Dispatch note\n▾",
+          "text": "Dispatch note\n▾"
+        },
+        {
+          "summary": "Dispatch note\n▾",
+          "text": "Dispatch note\n▾"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "SO\nSign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more\n▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "Mark dispatched",
+          "aria": "",
+          "cls": "rounded-xl px-4 py-2 text-xs font-bold bg-white/55 backdrop-blur-md border border-white/70",
+          "disabled": false
+        },
+        {
+          "text": "Mark dispatched",
+          "aria": "",
+          "cls": "rounded-xl px-4 py-2 text-xs font-bold bg-white/55 backdrop-blur-md border border-white/70",
+          "disabled": false
+        },
+        {
+          "text": "Mark dispatched",
+          "aria": "",
+          "cls": "rounded-xl px-4 py-2 text-xs font-bold bg-white/55 backdrop-blur-md border border-white/70",
+          "disabled": false
+        },
+        {
+          "text": "Mark dispatched",
+          "aria": "",
+          "cls": "rounded-xl px-4 py-2 text-xs font-bold bg-white/55 backdrop-blur-md border border-white/70",
+          "disabled": false
+        },
+        {
+          "text": "Mark dispatched",
+          "aria": "",
+          "cls": "rounded-xl px-4 py-2 text-xs font-bold bg-white/55 backdrop-blur-md border border-white/70",
+          "disabled": false
+        },
+        {
+          "text": "Mark dispatched",
+          "aria": "",
+          "cls": "rounded-xl px-4 py-2 text-xs font-bold bg-white/55 backdrop-blur-md border border-white/70",
+          "disabled": false
+        },
+        {
+          "text": "Mark dispatched",
+          "aria": "",
+          "cls": "rounded-xl px-4 py-2 text-xs font-bold bg-white/55 backdrop-blur-md border border-white/70",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Open ERP assistant",
+          "cls": "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#b",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q\nQSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH\nDashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "AE\nAssets",
+          "href": "/internal/assets"
+        },
+        {
+          "text": "AT\nAttendance",
+          "href": "/internal/attendance"
+        },
+        {
+          "text": "AU\nAudit log",
+          "href": "/internal/audit"
+        },
+        {
+          "text": "BA\nBank accounts",
+          "href": "/internal/bank"
+        },
+        {
+          "text": "BT\nBank statements",
+          "href": "/internal/bank-statements"
+        },
+        {
+          "text": "CO\nCommunications",
+          "href": "/internal/communications"
+        },
+        {
+          "text": "CR\nCredit notes",
+          "href": "/internal/credit-notes"
+        },
+        {
+          "text": "DE\nDealer onboarding",
+          "href": "/internal/admin/dealers"
+        },
+        {
+          "text": "DT\nDemand forecasts",
+          "href": "/internal/demand-forecasts"
+        },
+        {
+          "text": "DE\nDepartments",
+          "href": "/internal/departments"
+        },
+        {
+          "text": "DE\nDelivery board",
+          "href": "/internal/delivery"
+        },
+        {
+          "text": "DE\nDelivery tracking",
+          "href": "/internal/delivery-tracking"
+        },
+        {
+          "text": "DI\nDesignations",
+          "href": "/internal/designations"
+        },
+        {
+          "text": "DC\nDiscount schemes",
+          "href": "/internal/discount-schemes"
+        },
+        {
+          "text": "DP\nDispatch queue",
+          "href": "/internal/orders"
+        },
+        {
+          "text": "EM\nEmployees",
+          "href": "/internal/employees"
+        },
+        {
+          "text": "FI\nFinance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "FI\nFinancial periods",
+          "href": "/internal/periods"
+        },
+        {
+          "text": "IN\nInventory",
+          "href": "/internal/inventory"
+        },
+        {
+          "text": "LE\nLeads",
+          "href": "/internal/leads"
+        },
+        {
+          "text": "LE\nLeave",
+          "href": "/internal/leave"
+        },
+        {
+          "text": "M\nModules hub",
+          "href": "/internal/modules"
+        },
+        {
+          "text": "NO\nNotifications",
+          "href": "/internal/notifications"
+        },
+        {
+          "text": "OP\nOpportunities",
+          "href": "/internal/opportunities"
+        },
+        {
+          "text": "OR\nOrganization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PA\nPayroll",
+          "href": "/internal/payroll"
+        },
+        {
+          "text": "PR\nProduction",
+          "href": "/internal/production"
+        },
+        {
+          "text": "PI\nPurchasing",
+          "href": "/internal/purchasing"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "",
+          "placeholder": "Remark for dispatch note",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "",
+          "placeholder": "Remark for dispatch note",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "",
+          "placeholder": "Remark for dispatch note",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "",
+          "placeholder": "Remark for dispatch note",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "",
+          "placeholder": "Remark for dispatch note",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "",
+          "placeholder": "Remark for dispatch note",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "",
+          "placeholder": "Remark for dispatch note",
+          "aria": ""
+        }
+      ],
+      "rows": 0,
+      "textStart": "Q\nQSA ERP\nDH\nDashboard\nAE\nAssets\nAT\nAttendance\nAU\nAudit log\nBA\nBank accounts\nBT\nBank statements\nCO\nCommunications\nCR\nCredit notes\nDE\nDealer onboarding\nDT\nDemand forecasts\nDE\nDepartments\nDE\nDelivery board\nDE\nDelivery tracking\nDI\nDesignations\nDC\nDiscount schemes\nDP\nDispatch queue\nEM\nEmployees\nFI\nFinance\nFI\nFinancial periods\nIN\nInventory\nLE\nLeads\nLE\nLeave\nM\nModules hub\nNO\nNotifications\nOP\nOpportunities\nOR\nOrganization\nPA\nPayroll\nPR\nProduction\nPI\nPurchasing\nQU\nQuality\nQU\nQuotations\nRE\nReorder rules\nR\nRoles & permissions\nRE\nReporting\nSL\nSalary slips\nS\nSales orders\nTI\nTickets\nVI\nVisit reports\nSE\nSettings\nSO\nSign out\nWorkspace / Internal operations / dispatch\nGo\nAM\nSign out\nINTERNAL OPERATIONS / DISPATCH\nMove product forward.\n\nReview approved orders, record dispatch dates, and keep dealer status progression current.\n\nKnow more\n▾\n\n1 REVIEW APPROVED ORDERS\n\nCheck the dealer, amount and PDF before",
+      "textEnd": "d 30 Nov 2026 · ₹3,77,759\n\nApproved\nView PDF\nDownload PDF\nMark dispatched\nDispatch note\n▾\n\nCoastal Agri Enterprises\n\nCreated 7 Nov 2026 · ₹35,000\n\nApproved\nView PDF\nDownload PDF\nMark dispatched\nDispatch note\n▾\n\nGreenFields Agro\n\nCreated 6 Nov 2026 · ₹5,000\n\nApproved\nView PDF\nDownload PDF\nMark dispatched\nDispatch note\n▾\n\nGreenFields Agro\n\nCreated 6 Nov 2026 · ₹5,000\n\nApproved\nView PDF\nDownload PDF\nMark dispatched\nDispatch note\n▾\n\nGreenFields Agro\n\nCreated 6 Nov 2026 · ₹24,000\n\nApproved\nView PDF\nDownload PDF\nMark dispatched\nDispatch note\n▾\n\nHighland Feeds\n\nCreated 30 Sept 2026 · ₹26,023.05\n\nApproved\nView PDF\nDownload PDF\nMark dispatched\nDispatch note\n▾\n\nHighland Feeds\n\nCreated 14 Sept 2026 · ₹23,386.89\n\nApproved\nView PDF\nDownload PDF\nMark dispatched\nDispatch note\n▾\n\nQSA CONTROL PANEL\n\nDispatched history\n\nHistory: recent delivery records, dates and tracking notes.\n\nNo dispatched orders yet."
+    },
+    {
+      "path": "/internal/purchasing",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Arjun MehtaAdmin",
+      "heads": [
+        "Buy what production will ask for.",
+        "QSA CONTROL PANEL\n1 Create purchase order\nRaw materials only, with supplier and expected date.\n▾",
+        "QSA CONTROL PANEL\n2 Receive delivery\nPost into stock, full or part, for one order at a time. Search, then open the order you are receiving against.\n4 waiting\n▾",
+        "QSA CONTROL PANEL\n3 Add supplier bill\nTaxable amount, GST and total, linked to a PO where relevant.\n▾",
+        "QSA CONTROL PANEL\n4 Review orders\nEvery raised order and how much of it has arrived.\n7 orders\n▾"
+      ],
+      "focus": {
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": false,
+        "primary": {
+          "recordRun": false,
+          "pass": false,
+          "fail": false,
+          "approve": false,
+          "dispatch": false,
+          "createPo": true,
+          "createInvoice": false,
+          "addRecord": true
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "moduleSearch": false,
+        "groups": []
+      },
+      "details": [],
+      "buttons": [
+        {
+          "text": "SO\nSign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more\n▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\n1 Create purchase order\nRaw materials only, with supplier and expected date.\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\n2 Receive delivery\nPost into stock, full or part, for one order at a time. Search,",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "PO-2026-001\nAgri Supplies Ltd · ordered 6 Nov 2026\nOrdered\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "PO-2026-1004\nMalabar Spice Exports · ordered 4 Nov 2026 · expected 8 Nov 2026\nOrdered\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "PO-2026-1001\nDeccan Grain Traders · ordered 4 Nov 2026 · expected 8 Nov 2026\nOrdered\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "PO-2026-1003\nDeccan Grain Traders · ordered 9 Oct 2026 · expected 17 Nov 2026\nOrdered\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\n3 Add supplier bill\nTaxable amount, GST and total, linked to a PO where relevant.\n",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\n4 Review orders\nEvery raised order and how much of it has arrived.\n7 orders\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Open ERP assistant",
+          "cls": "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#b",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q\nQSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH\nDashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "AE\nAssets",
+          "href": "/internal/assets"
+        },
+        {
+          "text": "AT\nAttendance",
+          "href": "/internal/attendance"
+        },
+        {
+          "text": "AU\nAudit log",
+          "href": "/internal/audit"
+        },
+        {
+          "text": "BA\nBank accounts",
+          "href": "/internal/bank"
+        },
+        {
+          "text": "BT\nBank statements",
+          "href": "/internal/bank-statements"
+        },
+        {
+          "text": "CO\nCommunications",
+          "href": "/internal/communications"
+        },
+        {
+          "text": "CR\nCredit notes",
+          "href": "/internal/credit-notes"
+        },
+        {
+          "text": "DE\nDealer onboarding",
+          "href": "/internal/admin/dealers"
+        },
+        {
+          "text": "DT\nDemand forecasts",
+          "href": "/internal/demand-forecasts"
+        },
+        {
+          "text": "DE\nDepartments",
+          "href": "/internal/departments"
+        },
+        {
+          "text": "DE\nDelivery board",
+          "href": "/internal/delivery"
+        },
+        {
+          "text": "DE\nDelivery tracking",
+          "href": "/internal/delivery-tracking"
+        },
+        {
+          "text": "DI\nDesignations",
+          "href": "/internal/designations"
+        },
+        {
+          "text": "DC\nDiscount schemes",
+          "href": "/internal/discount-schemes"
+        },
+        {
+          "text": "DP\nDispatch queue",
+          "href": "/internal/orders"
+        },
+        {
+          "text": "EM\nEmployees",
+          "href": "/internal/employees"
+        },
+        {
+          "text": "FI\nFinance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "FI\nFinancial periods",
+          "href": "/internal/periods"
+        },
+        {
+          "text": "IN\nInventory",
+          "href": "/internal/inventory"
+        },
+        {
+          "text": "LE\nLeads",
+          "href": "/internal/leads"
+        },
+        {
+          "text": "LE\nLeave",
+          "href": "/internal/leave"
+        },
+        {
+          "text": "M\nModules hub",
+          "href": "/internal/modules"
+        },
+        {
+          "text": "NO\nNotifications",
+          "href": "/internal/notifications"
+        },
+        {
+          "text": "OP\nOpportunities",
+          "href": "/internal/opportunities"
+        },
+        {
+          "text": "OR\nOrganization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PA\nPayroll",
+          "href": "/internal/payroll"
+        },
+        {
+          "text": "PR\nProduction",
+          "href": "/internal/production"
+        },
+        {
+          "text": "PI\nPurchasing",
+          "href": "/internal/purchasing"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "search",
+          "placeholder": "Search by PO number or supplier",
+          "aria": ""
+        }
+      ],
+      "rows": 0,
+      "textStart": "Q\nQSA ERP\nDH\nDashboard\nAE\nAssets\nAT\nAttendance\nAU\nAudit log\nBA\nBank accounts\nBT\nBank statements\nCO\nCommunications\nCR\nCredit notes\nDE\nDealer onboarding\nDT\nDemand forecasts\nDE\nDepartments\nDE\nDelivery board\nDE\nDelivery tracking\nDI\nDesignations\nDC\nDiscount schemes\nDP\nDispatch queue\nEM\nEmployees\nFI\nFinance\nFI\nFinancial periods\nIN\nInventory\nLE\nLeads\nLE\nLeave\nM\nModules hub\nNO\nNotifications\nOP\nOpportunities\nOR\nOrganization\nPA\nPayroll\nPR\nProduction\nPI\nPurchasing\nQU\nQuality\nQU\nQuotations\nRE\nReorder rules\nR\nRoles & permissions\nRE\nReporting\nSL\nSalary slips\nS\nSales orders\nTI\nTickets\nVI\nVisit reports\nSE\nSettings\nSO\nSign out\nWorkspace / Internal operations / purchasing\nGo\nAM\nSign out\nINTERNAL OPERATIONS / PURCHASING\nBuy what production will ask for.\n\nRaise purchase orders against raw materials and receive stock against them, so production never has to guess what is on the way.\n\nKnow more\n▾\n\nOpen orders",
+      "textEnd": "ed or partly received\n\nCommitted\n\n₹2,66,413.87\n\nValue of open orders\n\nQSA CONTROL PANEL\n1 Create purchase order\nRaw materials only, with supplier and expected date.\n▾\nQSA CONTROL PANEL\n2 Receive delivery\nPost into stock, full or part, for one order at a time. Search, then open the order you are receiving against.\n4 waiting\n▾\nSearch purchase orders awaiting receipt\n\n4 records\n\nPO-2026-001\nAgri Supplies Ltd · ordered 6 Nov 2026\nOrdered\n▾\nPO-2026-1004\nMalabar Spice Exports · ordered 4 Nov 2026 · expected 8 Nov 2026\nOrdered\n▾\nPO-2026-1001\nDeccan Grain Traders · ordered 4 Nov 2026 · expected 8 Nov 2026\nOrdered\n▾\nPO-2026-1003\nDeccan Grain Traders · ordered 9 Oct 2026 · expected 17 Nov 2026\nOrdered\n▾\nQSA CONTROL PANEL\n3 Add supplier bill\nTaxable amount, GST and total, linked to a PO where relevant.\n▾\nQSA CONTROL PANEL\n4 Review orders\nEvery raised order and how much of it has arrived.\n7 orders\n▾"
+    },
+    {
+      "path": "/internal/finance",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Arjun MehtaAdmin",
+      "heads": [
+        "Know where every rupee stands.",
+        "INVOICE AND COLLECT",
+        "QSA CONTROL PANEL\nCreate invoice\nCreate an invoice for an existing dealer, with taxable amount, GST and total. Not tied to an order.\nPDF Help\n▾",
+        "QSA CONTROL PANEL\nInvoices — record a payment\nRecord a payment against an invoice. Partial payments remain supported. Search by invoice number or dealer, then open the invoice you mean.\n18 invoices\n▾",
+        "QSA CONTROL PANEL\nOrders ready to invoice\nDispatched orders waiting to be invoiced. Invoice creation is manual and sequential.\n0 waiting\n▾",
+        "PAY OUT",
+        "QSA CONTROL PANEL\nRecord an expense\nWhat money left the bank, and under which head? A recorded expense is final — there is no edit, so a correction means voiding with a reason and filing again, which keeps the original visible instead of leaving a gap.\n7 active heads\n▾",
+        "QSA CONTROL PANEL\nExpense heads\nWhat can an expense be filed under, and which heads are still active? Finance maintains this too — an officer who cannot name a head files rent under Miscellaneous, and a Miscellaneous bucket is how a register stops being readable by December. Retiring a head takes it out of the picker and leaves everything already filed under it alone.\n7 heads\n▾",
+        "QSA CONTROL PANEL\nExpense register\nWhich expenses were recorded, and were any voided rather than silently edited? Every expense recorded, newest first. Voided rows stay in place struck through, because the first question after spotting a duplicate is whether it was paid twice, and a register that quietly drops what it retracted cannot answer that.\n26 entries\n▾",
+        "QSA CONTROL PANEL\nExpense totals by head\nHow much was spent under each head, net of voids? A head with nothing filed under it still appears — it is still a head somebody is about to use.\n₹3,53,286.17 gross\n▾",
+        "WATCH CREDIT",
+        "QSA CONTROL PANEL\nDealer account payments\nWhich dealer needs an advance receipt for later invoice allocation or account credit?\n5 dealers\n▾",
+        "QSA CONTROL PANEL\nInvoice ageing\nWhich invoices have passed their grace period and by how long? Buckets are driven by the grace period and thresholds set in the settings section.\n5 dealers\n▾",
+        "QSA CONTROL PANEL\nPayment register\nWhat receipts have arrived, by dealer and invoice, newest first?\n13 receipts\n▾",
+        "QSA CONTROL PANEL\nDealer credit and region\nWhat credit limit, region and commercial terms does each dealer have? You can change commercial columns and reassign the sales rep.\n5 dealers\n▾",
+        "QSA CONTROL PANEL\nDealer credit exposure\nWhich dealers are near or over their credit limit? Open orders plus unpaid invoice balances within role scope.\n5 dealers\n▾",
+        "SETTINGS",
+        "QSA CONTROL PANEL\nAgeing and credit settings\nAgeing thresholds and whether credit exposure counts invoices that are not yet due. Everything else on this screen ages by these numbers.\n▾"
+      ],
+      "focus": {
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "recordRun": false,
+          "pass": true,
+          "fail": false,
+          "approve": false,
+          "dispatch": false,
+          "createPo": false,
+          "createInvoice": true,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": true,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": true,
+          "pdf": true,
+          "download": true
+        },
+        "moduleSearch": false,
+        "groups": [
+          "INVOICE AND COLLECT",
+          "PAY OUT",
+          "WATCH CREDIT",
+          "SETTINGS"
+        ]
+      },
+      "details": [],
+      "buttons": [
+        {
+          "text": "SO\nSign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more\n▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\nCreate invoice\nCreate an invoice for an existing dealer, with taxable amount, GST ",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\nInvoices — record a payment\nRecord a payment against an invoice. Partial payments ",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "Expand all",
+          "aria": "",
+          "cls": "rounded-full border border-[#dfe6dc] px-3 py-1.5 text-xs font-bold text-[#4f6254] hover:bg",
+          "disabled": false
+        },
+        {
+          "text": "INV-1794071343850\nHighland Feeds · 7 Nov 2026 · ₹24,762.23\n₹24,762.23 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-1794071347163\nCoastal Agri Enterprises · 7 Nov 2026 · ₹17,140.05\n₹17,140.05 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-001\nGreenFields Agro · 6 Nov 2026 · ₹25,200\n₹25,200 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-MANUAL-1793985603029\nGreenFields Agro · 6 Nov 2026 · ₹10,500\n₹10,500 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-101\nCoastal Agri Enterprises · 3 Nov 2026 · ₹43,799.12\n₹43,799.12 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-106\nCoastal Agri Enterprises · 27 Oct 2026 · ₹6,900.14\n₹6,900.14 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-102\nHighland Feeds · 27 Oct 2026 · ₹23,583.08\n₹23,583.08 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-113\nCoastal Agri Enterprises · 24 Oct 2026 · ₹8,935.5\n₹8,935.5 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-116\nSunrise Poultry · 17 Oct 2026 · ₹29,690.69\n₹29,690.69 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-103\nCoastal Agri Enterprises · 16 Oct 2026 · ₹16,323.86\n₹16,323.86 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-100\nSunrise Poultry · 14 Oct 2026 · ₹37,041.57\n₹37,041.57 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-105\nCoastal Agri Enterprises · 13 Oct 2026 · ₹8,737.26\n₹8,737.26 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-107\nRiverbend Traders · 28 Sept 2026 · ₹21,333.16\n₹21,333.16 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-110\nHighland Feeds · 22 Sept 2026 · ₹21,671.66\n₹21,671.66 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-118\nRiverbend Traders · 22 Sept 2026 · ₹11,720.44\n₹11,720.44 due\n▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Show all 18 — or search to find one",
+          "aria": "",
+          "cls": "mt-4 w-full rounded-2xl border border-[#dfe6dc] bg-[#fafbf9] px-4 py-3 text-sm font-bold t",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\nOrders ready to invoice\nDispatched orders waiting to be invoiced. Invoice creation",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\nRecord an expense\nWhat money left the bank, and under which head? A recorded expen",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\nExpense heads\nWhat can an expense be filed under, and which heads are still active",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\nExpense register\nWhich expenses were recorded, and were any voided rather than sil",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\nExpense totals by head\nHow much was spent under each head, net of voids? A head wi",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL\nDealer account payments\nWhich dealer needs an advance receipt for later invoice al",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q\nQSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH\nDashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "AE\nAssets",
+          "href": "/internal/assets"
+        },
+        {
+          "text": "AT\nAttendance",
+          "href": "/internal/attendance"
+        },
+        {
+          "text": "AU\nAudit log",
+          "href": "/internal/audit"
+        },
+        {
+          "text": "BA\nBank accounts",
+          "href": "/internal/bank"
+        },
+        {
+          "text": "BT\nBank statements",
+          "href": "/internal/bank-statements"
+        },
+        {
+          "text": "CO\nCommunications",
+          "href": "/internal/communications"
+        },
+        {
+          "text": "CR\nCredit notes",
+          "href": "/internal/credit-notes"
+        },
+        {
+          "text": "DE\nDealer onboarding",
+          "href": "/internal/admin/dealers"
+        },
+        {
+          "text": "DT\nDemand forecasts",
+          "href": "/internal/demand-forecasts"
+        },
+        {
+          "text": "DE\nDepartments",
+          "href": "/internal/departments"
+        },
+        {
+          "text": "DE\nDelivery board",
+          "href": "/internal/delivery"
+        },
+        {
+          "text": "DE\nDelivery tracking",
+          "href": "/internal/delivery-tracking"
+        },
+        {
+          "text": "DI\nDesignations",
+          "href": "/internal/designations"
+        },
+        {
+          "text": "DC\nDiscount schemes",
+          "href": "/internal/discount-schemes"
+        },
+        {
+          "text": "DP\nDispatch queue",
+          "href": "/internal/orders"
+        },
+        {
+          "text": "EM\nEmployees",
+          "href": "/internal/employees"
+        },
+        {
+          "text": "FI\nFinance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "FI\nFinancial periods",
+          "href": "/internal/periods"
+        },
+        {
+          "text": "IN\nInventory",
+          "href": "/internal/inventory"
+        },
+        {
+          "text": "LE\nLeads",
+          "href": "/internal/leads"
+        },
+        {
+          "text": "LE\nLeave",
+          "href": "/internal/leave"
+        },
+        {
+          "text": "M\nModules hub",
+          "href": "/internal/modules"
+        },
+        {
+          "text": "NO\nNotifications",
+          "href": "/internal/notifications"
+        },
+        {
+          "text": "OP\nOpportunities",
+          "href": "/internal/opportunities"
+        },
+        {
+          "text": "OR\nOrganization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PA\nPayroll",
+          "href": "/internal/payroll"
+        },
+        {
+          "text": "PR\nProduction",
+          "href": "/internal/production"
+        },
+        {
+          "text": "PI\nPurchasing",
+          "href": "/internal/purchasing"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "search",
+          "placeholder": "Search by invoice number, dealer or amount",
+          "aria": ""
+        }
+      ],
+      "rows": 0,
+      "textStart": "Q\nQSA ERP\nDH\nDashboard\nAE\nAssets\nAT\nAttendance\nAU\nAudit log\nBA\nBank accounts\nBT\nBank statements\nCO\nCommunications\nCR\nCredit notes\nDE\nDealer onboarding\nDT\nDemand forecasts\nDE\nDepartments\nDE\nDelivery board\nDE\nDelivery tracking\nDI\nDesignations\nDC\nDiscount schemes\nDP\nDispatch queue\nEM\nEmployees\nFI\nFinance\nFI\nFinancial periods\nIN\nInventory\nLE\nLeads\nLE\nLeave\nM\nModules hub\nNO\nNotifications\nOP\nOpportunities\nOR\nOrganization\nPA\nPayroll\nPR\nProduction\nPI\nPurchasing\nQU\nQuality\nQU\nQuotations\nRE\nReorder rules\nR\nRoles & permissions\nRE\nReporting\nSL\nSalary slips\nS\nSales orders\nTI\nTickets\nVI\nVisit reports\nSE\nSettings\nSO\nSign out\nWorkspace / Internal operations / finance\nGo\nAM\nSign out\nINTERNAL OPERATIONS / FINANCE\nKnow where every rupee stands.\n\nGenerate GST invoices, record partial payments, and monitor dealer credit exposure against open orders and invoice balances.\n\nKnow more\n▾\n\nDispatch queue\n\n00\n\nRead",
+      "textEnd": " CONTROL PANEL\nInvoice ageing\nWhich invoices have passed their grace period and by how long? Buckets are driven by the grace period and thresholds set in the settings section.\n5 dealers\n▾\nQSA CONTROL PANEL\nPayment register\nWhat receipts have arrived, by dealer and invoice, newest first?\n13 receipts\n▾\nQSA CONTROL PANEL\nDealer credit and region\nWhat credit limit, region and commercial terms does each dealer have? You can change commercial columns and reassign the sales rep.\n5 dealers\n▾\nQSA CONTROL PANEL\nDealer credit exposure\nWhich dealers are near or over their credit limit? Open orders plus unpaid invoice balances within role scope.\n5 dealers\n▾\nSETTINGS\n\nAgeing and credit rules that the figures above use.\n\nQSA CONTROL PANEL\nAgeing and credit settings\nAgeing thresholds and whether credit exposure counts invoices that are not yet due. Everything else on this screen ages by these numbers.\n▾"
+    },
+    {
+      "path": "/internal/modules",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Arjun MehtaAdmin",
+      "heads": [
+        "Modules hub",
+        "Master Data",
+        "Inventory & Warehouse",
+        "Production & Quality",
+        "Procurement",
+        "Finance & Accounting",
+        "HR & Payroll",
+        "Logistics & Delivery",
+        "Sales & CRM",
+        "Platform / Admin"
+      ],
+      "focus": {
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": false,
+        "primary": {
+          "recordRun": false,
+          "pass": true,
+          "fail": false,
+          "approve": false,
+          "dispatch": false,
+          "createPo": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": true,
+          "pdf": false,
+          "download": false
+        },
+        "moduleSearch": false,
+        "groups": []
+      },
+      "details": [],
+      "buttons": [
+        {
+          "text": "SO\nSign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more\n▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "Search",
+          "aria": "",
+          "cls": "rounded-xl bg-[#27312d] px-5 py-2 text-sm font-bold text-white",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Open ERP assistant",
+          "cls": "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#b",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q\nQSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH\nDashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "AE\nAssets",
+          "href": "/internal/assets"
+        },
+        {
+          "text": "AT\nAttendance",
+          "href": "/internal/attendance"
+        },
+        {
+          "text": "AU\nAudit log",
+          "href": "/internal/audit"
+        },
+        {
+          "text": "BA\nBank accounts",
+          "href": "/internal/bank"
+        },
+        {
+          "text": "BT\nBank statements",
+          "href": "/internal/bank-statements"
+        },
+        {
+          "text": "CO\nCommunications",
+          "href": "/internal/communications"
+        },
+        {
+          "text": "CR\nCredit notes",
+          "href": "/internal/credit-notes"
+        },
+        {
+          "text": "DE\nDealer onboarding",
+          "href": "/internal/admin/dealers"
+        },
+        {
+          "text": "DT\nDemand forecasts",
+          "href": "/internal/demand-forecasts"
+        },
+        {
+          "text": "DE\nDepartments",
+          "href": "/internal/departments"
+        },
+        {
+          "text": "DE\nDelivery board",
+          "href": "/internal/delivery"
+        },
+        {
+          "text": "DE\nDelivery tracking",
+          "href": "/internal/delivery-tracking"
+        },
+        {
+          "text": "DI\nDesignations",
+          "href": "/internal/designations"
+        },
+        {
+          "text": "DC\nDiscount schemes",
+          "href": "/internal/discount-schemes"
+        },
+        {
+          "text": "DP\nDispatch queue",
+          "href": "/internal/orders"
+        },
+        {
+          "text": "EM\nEmployees",
+          "href": "/internal/employees"
+        },
+        {
+          "text": "FI\nFinance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "FI\nFinancial periods",
+          "href": "/internal/periods"
+        },
+        {
+          "text": "IN\nInventory",
+          "href": "/internal/inventory"
+        },
+        {
+          "text": "LE\nLeads",
+          "href": "/internal/leads"
+        },
+        {
+          "text": "LE\nLeave",
+          "href": "/internal/leave"
+        },
+        {
+          "text": "M\nModules hub",
+          "href": "/internal/modules"
+        },
+        {
+          "text": "NO\nNotifications",
+          "href": "/internal/notifications"
+        },
+        {
+          "text": "OP\nOpportunities",
+          "href": "/internal/opportunities"
+        },
+        {
+          "text": "OR\nOrganization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PA\nPayroll",
+          "href": "/internal/payroll"
+        },
+        {
+          "text": "PR\nProduction",
+          "href": "/internal/production"
+        },
+        {
+          "text": "PI\nPurchasing",
+          "href": "/internal/purchasing"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "search",
+          "placeholder": "Start typing a module name",
+          "aria": ""
+        }
+      ],
+      "rows": 0,
+      "textStart": "Q\nQSA ERP\nDH\nDashboard\nAE\nAssets\nAT\nAttendance\nAU\nAudit log\nBA\nBank accounts\nBT\nBank statements\nCO\nCommunications\nCR\nCredit notes\nDE\nDealer onboarding\nDT\nDemand forecasts\nDE\nDepartments\nDE\nDelivery board\nDE\nDelivery tracking\nDI\nDesignations\nDC\nDiscount schemes\nDP\nDispatch queue\nEM\nEmployees\nFI\nFinance\nFI\nFinancial periods\nIN\nInventory\nLE\nLeads\nLE\nLeave\nM\nModules hub\nNO\nNotifications\nOP\nOpportunities\nOR\nOrganization\nPA\nPayroll\nPR\nProduction\nPI\nPurchasing\nQU\nQuality\nQU\nQuotations\nRE\nReorder rules\nR\nRoles & permissions\nRE\nReporting\nSL\nSalary slips\nS\nSales orders\nTI\nTickets\nVI\nVisit reports\nSE\nSettings\nSO\nSign out\nWorkspace / Internal operations / modules\nGo\nAM\nSign out\nINTERNAL OPERATIONS / MODULES\nModules hub\n\nAll extended modules grouped by category.\n\nKnow more\n▾\nSearch module titles\nSearch\nMaster Data\n\nCategory hierarchy\n\nOpen Category hierarchy\n\nProduct barcodes\n\nOpen Product barcodes\n\n",
+      "textEnd": " Recruitment\n\nSalary structures\n\nOpen Salary structures\n\nShifts\n\nOpen Shifts\n\nTax declarations\n\nOpen Tax declarations\n\nTraining\n\nOpen Training\nLogistics & Delivery\n\nFreight costs\n\nOpen Freight costs\n\nPick & pack\n\nOpen Pick & pack\n\nReturns (RMA)\n\nOpen Returns (RMA)\n\nRoute plans\n\nOpen Route plans\n\nShipments\n\nOpen Shipments\n\nVehicles\n\nOpen Vehicles\nSales & CRM\n\nCampaigns\n\nOpen Campaigns\n\nLead activities\n\nOpen Lead activities\nPlatform / Admin\n\nAudit diff\n\nOpen Audit diff\n\nDocument folders\n\nOpen Document folders\n\nDocuments\n\nOpen Documents\n\nGlobal search index\n\nOpen Global search index\n\nKPI snapshots\n\nOpen KPI snapshots\n\nNotification channels\n\nOpen Notification channels\n\nNotification templates\n\nOpen Notification templates\n\nPassword resets\n\nOpen Password resets\n\nScheduled reports\n\nOpen Scheduled reports\n\nSessions\n\nOpen Sessions\n\nUser preferences\n\nOpen User preferences\n\nWorkflows\n\nOpen Workflows"
+    },
+    {
+      "path": "/internal/modules/suppliers",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Arjun MehtaAdmin",
+      "heads": [
+        "Suppliers",
+        "Add Supplier",
+        "Suppliers register (5)"
+      ],
+      "focus": {
+        "steps": [],
+        "moreOptions": [
+          "More options\n▾"
+        ],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "recordRun": false,
+          "pass": false,
+          "fail": false,
+          "approve": false,
+          "dispatch": false,
+          "createPo": false,
+          "createInvoice": false,
+          "addRecord": true
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "moduleSearch": false,
+        "groups": []
+      },
+      "details": [
+        {
+          "summary": "More options\n▾",
+          "text": "More options\n▾\nContact\nPhone\nEmail\nGSTIN\nAddress\nPayment terms"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "SO\nSign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more\n▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "Add record",
+          "aria": "",
+          "cls": "rounded-2xl bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Open ERP assistant",
+          "cls": "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#b",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q\nQSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH\nDashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "AE\nAssets",
+          "href": "/internal/assets"
+        },
+        {
+          "text": "AT\nAttendance",
+          "href": "/internal/attendance"
+        },
+        {
+          "text": "AU\nAudit log",
+          "href": "/internal/audit"
+        },
+        {
+          "text": "BA\nBank accounts",
+          "href": "/internal/bank"
+        },
+        {
+          "text": "BT\nBank statements",
+          "href": "/internal/bank-statements"
+        },
+        {
+          "text": "CO\nCommunications",
+          "href": "/internal/communications"
+        },
+        {
+          "text": "CR\nCredit notes",
+          "href": "/internal/credit-notes"
+        },
+        {
+          "text": "DE\nDealer onboarding",
+          "href": "/internal/admin/dealers"
+        },
+        {
+          "text": "DT\nDemand forecasts",
+          "href": "/internal/demand-forecasts"
+        },
+        {
+          "text": "DE\nDepartments",
+          "href": "/internal/departments"
+        },
+        {
+          "text": "DE\nDelivery board",
+          "href": "/internal/delivery"
+        },
+        {
+          "text": "DE\nDelivery tracking",
+          "href": "/internal/delivery-tracking"
+        },
+        {
+          "text": "DI\nDesignations",
+          "href": "/internal/designations"
+        },
+        {
+          "text": "DC\nDiscount schemes",
+          "href": "/internal/discount-schemes"
+        },
+        {
+          "text": "DP\nDispatch queue",
+          "href": "/internal/orders"
+        },
+        {
+          "text": "EM\nEmployees",
+          "href": "/internal/employees"
+        },
+        {
+          "text": "FI\nFinance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "FI\nFinancial periods",
+          "href": "/internal/periods"
+        },
+        {
+          "text": "IN\nInventory",
+          "href": "/internal/inventory"
+        },
+        {
+          "text": "LE\nLeads",
+          "href": "/internal/leads"
+        },
+        {
+          "text": "LE\nLeave",
+          "href": "/internal/leave"
+        },
+        {
+          "text": "M\nModules hub",
+          "href": "/internal/modules"
+        },
+        {
+          "text": "NO\nNotifications",
+          "href": "/internal/notifications"
+        },
+        {
+          "text": "OP\nOpportunities",
+          "href": "/internal/opportunities"
+        },
+        {
+          "text": "OR\nOrganization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PA\nPayroll",
+          "href": "/internal/payroll"
+        },
+        {
+          "text": "PR\nProduction",
+          "href": "/internal/production"
+        },
+        {
+          "text": "PI\nPurchasing",
+          "href": "/internal/purchasing"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "INPUT",
+          "name": "name",
+          "type": "text",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "SELECT",
+          "name": "is_active",
+          "type": "",
+          "placeholder": "",
+          "aria": "",
+          "options": [
+            {
+              "t": "Select",
+              "v": ""
+            },
+            {
+              "t": "Active",
+              "v": "1"
+            },
+            {
+              "t": "Inactive",
+              "v": "0"
+            }
+          ]
+        },
+        {
+          "tag": "INPUT",
+          "name": "contact_person",
+          "type": "text",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "phone",
+          "type": "text",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "email",
+          "type": "text",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "gstin",
+          "type": "text",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "address",
+          "type": "text",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "payment_terms",
+          "type": "text",
+          "placeholder": "",
+          "aria": ""
+        }
+      ],
+      "rows": 5,
+      "textStart": "Q\nQSA ERP\nDH\nDashboard\nAE\nAssets\nAT\nAttendance\nAU\nAudit log\nBA\nBank accounts\nBT\nBank statements\nCO\nCommunications\nCR\nCredit notes\nDE\nDealer onboarding\nDT\nDemand forecasts\nDE\nDepartments\nDE\nDelivery board\nDE\nDelivery tracking\nDI\nDesignations\nDC\nDiscount schemes\nDP\nDispatch queue\nEM\nEmployees\nFI\nFinance\nFI\nFinancial periods\nIN\nInventory\nLE\nLeads\nLE\nLeave\nM\nModules hub\nNO\nNotifications\nOP\nOpportunities\nOR\nOrganization\nPA\nPayroll\nPR\nProduction\nPI\nPurchasing\nQU\nQuality\nQU\nQuotations\nRE\nReorder rules\nR\nRoles & permissions\nRE\nReporting\nSL\nSalary slips\nS\nSales orders\nTI\nTickets\nVI\nVisit reports\nSE\nSettings\nSO\nSign out\nWorkspace / Internal operations / modules\nGo\nAM\nSign out\nINTERNAL OPERATIONS / MODULES\nSuppliers\n\nManage suppliers.\n\nKnow more\n▾\n\nAdd a new supplier here, then use the register below to review what is already recorded.\n\nQSA CONTROL PANEL\n\nAdd Supplier\n\nAdd Supplier\n\nRequired fields",
+      "textEnd": "e register below to review what is already recorded.\n\nQSA CONTROL PANEL\n\nAdd Supplier\n\nAdd Supplier\n\nRequired fields stay visible. Optional details are under More options. Use the Yes/No or Active/Inactive choice where offered, or leave it blank for the default. The register refreshes after a successful add.\n\nName\nActive\nSelect\nActive\nInactive\nMore options\n▾\nAdd record\n\nQSA CONTROL PANEL\n\nSuppliers register (5)\nNAME\tCONTACT_PERSON\tPHONE\tEMAIL\tGSTIN\tIS_ACTIVE\nTask6 Baseline Supplier 20261130\tBaseline Contact\t9000000001\ttask6.baseline@example.com\tBASEGSTIN1\t1\nTask6 Baseline Supplier 20261130\tBaseline Contact\t9000000001\ttask6.baseline@example.com\tBASEGSTIN1\t1\nPriya Sharma\tSample contact_person\t9741362099\tuser0@example.com\tSample gstin\t1\nVikram Singh\tSample contact_person\t9107994351\tuser1@example.com\tSample gstin\t0\nAnita Desai\tSample contact_person\t9811622586\tuser2@example.com\tSample gstin\t1"
+    }
+  ]
+}

@@ -124,6 +124,12 @@ export default async function SalesReportingPage({
         </p>
       ) : null}
 
+      <p className="mt-6 text-sm text-[#5d6b60]">
+        <span className="font-bold text-[#15221b]">Read this report:</span> Realized is what
+        has sold, Pipeline is what is still waiting, and Outstanding is what is unpaid right
+        now.
+      </p>
+
       <section className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <MetricCard
           detail="Approved, dispatched, invoiced"
@@ -153,8 +159,8 @@ export default async function SalesReportingPage({
 
       <div className="mt-6">
         <DataPanel
-          description="Realized and pipeline are separate series on purpose. Adding them gives a number that is neither revenue nor risk, and a month with no orders is still shown so the axis stays calendar-true."
-          title="Sales trend by period"
+          description="Realized and pipeline stay separate: one is sold revenue, the other is demand still waiting."
+          title="Sales trend"
         >
           <TrendChart
             description="Calendar months in Asia/Kolkata, matching the reporting timezone used everywhere else in this system."
@@ -166,8 +172,8 @@ export default async function SalesReportingPage({
 
       <div className="mt-6 grid gap-6 lg:grid-cols-2">
         <DataPanel
-          description="Ranked on realized revenue. A dealer nobody has classified still appears, under its state, rather than vanishing from the total."
-          title="Regions"
+          description="Realized revenue by region, with each region's still-open pipeline shown alongside."
+          title="Revenue by region"
         >
           {regionTotals.length ? (
             <RankedBars
@@ -192,8 +198,8 @@ export default async function SalesReportingPage({
         </DataPanel>
 
         <DataPanel
-          description="Each rep rolled up one level to their manager, so a manager can rank their team without knowing the hierarchy shape."
-          title="Reporting lines"
+          description="Reps rolled up to their manager and ranked by realized revenue."
+          title="Revenue by rep"
         >
           {byRep.length ? (
             <RankedBars
@@ -216,8 +222,8 @@ export default async function SalesReportingPage({
 
       <div className="mt-6">
         <DataPanel
-          description="Proportion of each region that has converted. This is the credit question: a region with a long green bar is funding itself, and a short one is asking for headroom."
-          title="Committed against uncommitted"
+          description="How much of each region's demand has converted to realized revenue."
+          title="Committed vs. uncommitted"
         >
           {regionTotals.length ? (
             <div className="space-y-4">
@@ -240,7 +246,7 @@ export default async function SalesReportingPage({
 
       <div className="mt-6">
         <DataPanel
-          description="Realized, pipeline and invoiced cover the selected range. Outstanding is the unpaid balance on raised invoices and is a current figure, not a period total, so it does not change with the range. It is deliberately not netted against pipeline: an order nobody has approved is not a debt, and treating it as one would double-count the same demand."
+          description="Realized, pipeline and invoiced follow the range; Outstanding is today's unpaid balance, not a period total."
           title="Dealer book"
         >
           {byDealer.length ? (

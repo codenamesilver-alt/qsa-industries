@@ -129,7 +129,7 @@ export default function Home() {
               role-aware data model.
             </p>
           </div>
-          <div className="rounded-[2rem] bg-[#15221b] p-7 text-[#f5f7f2] shadow-[0_24px_70px_rgba(21,34,27,0.16)] sm:p-9">
+          <div className="rounded-[2rem] bg-[#1f3a2a] p-7 text-[#f5f7f2] shadow-[0_24px_70px_rgba(21,34,27,0.16)] sm:p-9">
             <div className="flex items-start justify-between gap-5">
               <div>
                 <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#b6d96b]">
@@ -194,7 +194,7 @@ export default function Home() {
             <ul className="mt-7 space-y-4">
               {capabilities.map((capability, index) => (
                 <li key={capability} className="flex gap-3 text-sm font-medium text-[#334536]">
-                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#15221b] text-xs font-bold text-[#d8f35b]">
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_8px_24px_rgba(39,49,45,0.08)] hover:bg-white/75 hover:shadow-[0_10px_28px_rgba(39,49,45,0.12)] text-xs font-bold ">
                     {index + 1}
                   </span>
                   {capability}
@@ -214,7 +214,7 @@ export default function Home() {
             ["Sales management", "Rep coverage, approvals, credit exposure, and director escalation."],
             ["Dealer portal", "Live catalog, dealer pricing, orders, and account visibility."],
           ].map(([title, description], index) => (
-            <div key={title} className="group rounded-3xl border border-[#dfe6dc] bg-[#15221b] p-6 text-white transition-transform hover:-translate-y-1">
+            <div key={title} className="group rounded-3xl border border-[#dfe6dc] bg-[#1f3a2a] p-6 text-white transition-transform hover:-translate-y-1">
               <div className="flex items-center justify-between">
                 <span className="text-xs font-bold tracking-[0.2em] text-[#b6d96b]">0{index + 1}</span>
                 <ArrowUpRight />

@@ -1,0 +1,954 @@
+{
+  "role": "finance",
+  "login": {
+    "status": 200,
+    "role": "finance",
+    "email": "finance@qsa-demo.in"
+  },
+  "routes": [
+    {
+      "path": "/unauthorized",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "",
+      "heads": [
+        "That page is outside your role."
+      ],
+      "focus": {
+        "unauthorized": true,
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "createPo": false,
+          "receive": false,
+          "bill": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "groups": []
+      },
+      "details": [],
+      "buttons": [],
+      "links": [
+        {
+          "text": "Q QSA INDUSTRIES",
+          "href": "/"
+        },
+        {
+          "text": "Back to Internal operations",
+          "href": "/internal"
+        },
+        {
+          "text": "Choose another portal",
+          "href": "/login"
+        }
+      ],
+      "fields": [],
+      "rows": 0,
+      "textStart": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal",
+      "textEnd": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal"
+    },
+    {
+      "path": "/unauthorized",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "",
+      "heads": [
+        "That page is outside your role."
+      ],
+      "focus": {
+        "unauthorized": true,
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "createPo": false,
+          "receive": false,
+          "bill": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "groups": []
+      },
+      "details": [],
+      "buttons": [],
+      "links": [
+        {
+          "text": "Q QSA INDUSTRIES",
+          "href": "/"
+        },
+        {
+          "text": "Back to Internal operations",
+          "href": "/internal"
+        },
+        {
+          "text": "Choose another portal",
+          "href": "/login"
+        }
+      ],
+      "fields": [],
+      "rows": 0,
+      "textStart": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal",
+      "textEnd": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal"
+    },
+    {
+      "path": "/sales/reports",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Farah FinanceFinance",
+      "heads": [
+        "See the shape of the book.",
+        "Sales trend",
+        "Revenue by region",
+        "Revenue by rep",
+        "Committed vs. uncommitted",
+        "Dealer book"
+      ],
+      "focus": {
+        "unauthorized": false,
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "createPo": false,
+          "receive": false,
+          "bill": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": true,
+          "download": true
+        },
+        "groups": []
+      },
+      "details": [],
+      "buttons": [
+        {
+          "text": "SO Sign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more ▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "Apply range",
+          "aria": "",
+          "cls": "rounded-full bg-white/55 backdrop-blur-md border border-white/70 text-[#27312d] shadow-[0_",
+          "disabled": false
+        },
+        {
+          "text": "Print / PDF",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Open ERP assistant",
+          "cls": "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#b",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q QSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH Dashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "FI Finance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "OR Organization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PI Purchasing",
+          "href": "/internal/purchasing"
+        },
+        {
+          "text": "RE Reporting",
+          "href": "/sales/reports"
+        },
+        {
+          "text": "This month",
+          "href": "/sales/reports?from=2026-11-01&to=2026-11-30"
+        },
+        {
+          "text": "Last month",
+          "href": "/sales/reports?from=2026-10-01&to=2026-10-31"
+        },
+        {
+          "text": "All time",
+          "href": "/sales/reports?from=&to="
+        },
+        {
+          "text": "Download Excel",
+          "href": "/api/reports/export"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "INPUT",
+          "name": "from",
+          "type": "date",
+          "placeholder": "",
+          "aria": ""
+        },
+        {
+          "tag": "INPUT",
+          "name": "to",
+          "type": "date",
+          "placeholder": "",
+          "aria": ""
+        }
+      ],
+      "rows": 5,
+      "textStart": "Q QSA ERP DH Dashboard FI Finance OR Organization PI Purchasing RE Reporting SO Sign out Workspace / Sales management portal / reporting Go FF Sign out SALES MANAGEMENT PORTAL / REPORTING See the shape of the book. Realized revenue, uncommitted pipeline, and outstanding dues, split by region and by reporting line. Scope follows your role. Know more ▾ FROM TO Apply range PRESETS This month Last month All time Download Excel Print / PDF Order date is Asia/Kolkata, and both ends of the range are included. Leave either box empty for an open-ended range. Read this report: Realized is what has sold, Pipeline is what is still waiting, and Outstanding is what is unpaid right now. Realized ₹5,36,075.88 Approved, dispatched, invoiced Pipeline ₹76,960.67 Pending and director-pending Outstanding ₹0 Current balance, not period-bounded Territories 04 Regions with activity · All time QSA CONTROL PANEL ",
+      "textEnd": " Imran Sheikh · 2 dealers Ravi Menon · West ₹0 Reports to Imran Sheikh · 1 dealers QSA CONTROL PANEL Committed vs. uncommitted How much of each region's demand has converted to realized revenue. South ₹5,06,043.53 85% realized · ₹76,960.67 uncommitted East ₹72,993.02 100% realized · ₹0 uncommitted North ₹34,000 100% realized · ₹0 uncommitted West ₹0 Nothing committed yet QSA CONTROL PANEL Dealer book Realized, pipeline and invoiced follow the range; Outstanding is today's unpaid balance, not a period total. DEALER REGION REALIZED PIPELINE INVOICED OPEN INVOICES OUTSTANDING Coastal Agri Enterprises South ₹4,29,082.86 ₹76,960.67 ₹0 0 ₹0 Highland Feeds East ₹72,993.02 ₹0 ₹0 0 ₹0 GreenFields Agro North ₹34,000 ₹0 ₹0 0 ₹0 Riverbend Traders North ₹0 ₹0 ₹0 0 ₹0 Sunrise Poultry West ₹0 ₹0 ₹0 0 ₹0 5 dealers in scope ₹5,36,075.88 ₹76,960.67 ₹0 Realized revenue is 87% of committed-plus-open demand."
+    },
+    {
+      "path": "/unauthorized",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "",
+      "heads": [
+        "That page is outside your role."
+      ],
+      "focus": {
+        "unauthorized": true,
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "createPo": false,
+          "receive": false,
+          "bill": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "groups": []
+      },
+      "details": [],
+      "buttons": [],
+      "links": [
+        {
+          "text": "Q QSA INDUSTRIES",
+          "href": "/"
+        },
+        {
+          "text": "Back to Internal operations",
+          "href": "/internal"
+        },
+        {
+          "text": "Choose another portal",
+          "href": "/login"
+        }
+      ],
+      "fields": [],
+      "rows": 0,
+      "textStart": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal",
+      "textEnd": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal"
+    },
+    {
+      "path": "/unauthorized",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "",
+      "heads": [
+        "That page is outside your role."
+      ],
+      "focus": {
+        "unauthorized": true,
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "createPo": false,
+          "receive": false,
+          "bill": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "groups": []
+      },
+      "details": [],
+      "buttons": [],
+      "links": [
+        {
+          "text": "Q QSA INDUSTRIES",
+          "href": "/"
+        },
+        {
+          "text": "Back to Internal operations",
+          "href": "/internal"
+        },
+        {
+          "text": "Choose another portal",
+          "href": "/login"
+        }
+      ],
+      "fields": [],
+      "rows": 0,
+      "textStart": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal",
+      "textEnd": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal"
+    },
+    {
+      "path": "/internal/purchasing",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Farah FinanceFinance",
+      "heads": [
+        "Buy what production will ask for.",
+        "QSA CONTROL PANEL 1 Create purchase order Raw materials only, with supplier and expected date. ▾",
+        "QSA CONTROL PANEL 2 Receive delivery Post into stock, full or part, for one order at a time. Search, then open the order you are receiving against. 4 waiting ▾",
+        "QSA CONTROL PANEL 3 Add supplier bill Taxable amount, GST and total, linked to a PO where relevant. ▾",
+        "QSA CONTROL PANEL 4 Review orders Every raised order and how much of it has arrived. 7 orders ▾"
+      ],
+      "focus": {
+        "unauthorized": false,
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": true,
+        "empty": false,
+        "primary": {
+          "createPo": true,
+          "receive": true,
+          "bill": true,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": true
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "groups": []
+      },
+      "details": [],
+      "buttons": [
+        {
+          "text": "SO Sign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more ▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL 1 Create purchase order Raw materials only, with supplier and expected date. ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL 2 Receive delivery Post into stock, full or part, for one order at a time. Search,",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "PO-2026-001 Agri Supplies Ltd · ordered 6 Nov 2026 Ordered ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "PO-2026-1004 Malabar Spice Exports · ordered 4 Nov 2026 · expected 8 Nov 2026 Ordered ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "PO-2026-1001 Deccan Grain Traders · ordered 4 Nov 2026 · expected 8 Nov 2026 Ordered ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "PO-2026-1003 Deccan Grain Traders · ordered 9 Oct 2026 · expected 17 Nov 2026 Ordered ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL 3 Add supplier bill Taxable amount, GST and total, linked to a PO where relevant. ",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL 4 Review orders Every raised order and how much of it has arrived. 7 orders ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Open ERP assistant",
+          "cls": "fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#b",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q QSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH Dashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "FI Finance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "OR Organization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PI Purchasing",
+          "href": "/internal/purchasing"
+        },
+        {
+          "text": "RE Reporting",
+          "href": "/sales/reports"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "search",
+          "placeholder": "Search by PO number or supplier",
+          "aria": ""
+        }
+      ],
+      "rows": 0,
+      "textStart": "Q QSA ERP DH Dashboard FI Finance OR Organization PI Purchasing RE Reporting SO Sign out Workspace / Internal operations / purchasing Go FF Sign out INTERNAL OPERATIONS / PURCHASING Buy what production will ask for. Raise purchase orders against raw materials and receive stock against them, so production never has to guess what is on the way. Know more ▾ Open orders 06 Raised and not yet complete Awaiting receipt 04 Ordered or partly received Committed ₹2,66,413.87 Value of open orders Read-only view Creating purchase orders, receiving delivery and adding supplier bills are limited to admin and inventory manager. Your role can review all four steps and their outputs, but the write forms are not available here. QSA CONTROL PANEL 1 Create purchase order Raw materials only, with supplier and expected date. ▾ QSA CONTROL PANEL 2 Receive delivery Post into stock, full or part, for one order a",
+      "textEnd": "ur steps and their outputs, but the write forms are not available here. QSA CONTROL PANEL 1 Create purchase order Raw materials only, with supplier and expected date. ▾ QSA CONTROL PANEL 2 Receive delivery Post into stock, full or part, for one order at a time. Search, then open the order you are receiving against. 4 waiting ▾ Search purchase orders awaiting receipt 4 records PO-2026-001 Agri Supplies Ltd · ordered 6 Nov 2026 Ordered ▾ PO-2026-1004 Malabar Spice Exports · ordered 4 Nov 2026 · expected 8 Nov 2026 Ordered ▾ PO-2026-1001 Deccan Grain Traders · ordered 4 Nov 2026 · expected 8 Nov 2026 Ordered ▾ PO-2026-1003 Deccan Grain Traders · ordered 9 Oct 2026 · expected 17 Nov 2026 Ordered ▾ QSA CONTROL PANEL 3 Add supplier bill Taxable amount, GST and total, linked to a PO where relevant. ▾ QSA CONTROL PANEL 4 Review orders Every raised order and how much of it has arrived. 7 orders ▾"
+    },
+    {
+      "path": "/internal/finance",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "Farah FinanceFinance",
+      "heads": [
+        "Know where every rupee stands.",
+        "INVOICE AND COLLECT",
+        "QSA CONTROL PANEL Create invoice Create an invoice for an existing dealer, with taxable amount, GST and total. Not tied to an order. PDF Help ▾",
+        "QSA CONTROL PANEL Invoices — record a payment Record a payment against an invoice. Partial payments remain supported. Search by invoice number or dealer, then open the invoice you mean. 18 invoices ▾",
+        "QSA CONTROL PANEL Orders ready to invoice Dispatched orders waiting to be invoiced. Invoice creation is manual and sequential. 0 waiting ▾",
+        "PAY OUT",
+        "QSA CONTROL PANEL Record an expense What money left the bank, and under which head? A recorded expense is final — there is no edit, so a correction means voiding with a reason and filing again, which keeps the original visible instead of leaving a gap. 7 active heads ▾",
+        "QSA CONTROL PANEL Expense heads What can an expense be filed under, and which heads are still active? Finance maintains this too — an officer who cannot name a head files rent under Miscellaneous, and a Miscellaneous bucket is how a register stops being readable by December. Retiring a head takes it out of the picker and leaves everything already filed under it alone. 7 heads ▾",
+        "QSA CONTROL PANEL Expense register Which expenses were recorded, and were any voided rather than silently edited? Every expense recorded, newest first. Voided rows stay in place struck through, because the first question after spotting a duplicate is whether it was paid twice, and a register that quietly drops what it retracted cannot answer that. 26 entries ▾",
+        "QSA CONTROL PANEL Expense totals by head How much was spent under each head, net of voids? A head with nothing filed under it still appears — it is still a head somebody is about to use. ₹3,53,286.17 gross ▾",
+        "WATCH CREDIT",
+        "QSA CONTROL PANEL Dealer account payments Which dealer needs an advance receipt for later invoice allocation or account credit? 5 dealers ▾",
+        "QSA CONTROL PANEL Invoice ageing Which invoices have passed their grace period and by how long? Buckets are driven by the grace period and thresholds set in the settings section. 5 dealers ▾",
+        "QSA CONTROL PANEL Payment register What receipts have arrived, by dealer and invoice, newest first? 13 receipts ▾",
+        "QSA CONTROL PANEL Dealer credit and region What credit limit, region and commercial terms does each dealer have? You can change commercial columns. Reassigning a sales rep is an admin-only decision. 5 dealers ▾",
+        "QSA CONTROL PANEL Dealer credit exposure Which dealers are near or over their credit limit? Open orders plus unpaid invoice balances within role scope. 5 dealers ▾",
+        "SETTINGS",
+        "QSA CONTROL PANEL Ageing and credit settings Ageing thresholds and whether credit exposure counts invoices that are not yet due. Everything else on this screen ages by these numbers. ▾"
+      ],
+      "focus": {
+        "unauthorized": false,
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": true,
+        "empty": true,
+        "primary": {
+          "createPo": false,
+          "receive": false,
+          "bill": false,
+          "createInvoice": true,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": true,
+          "adminOnly": true,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": true,
+          "pdf": true,
+          "download": true
+        },
+        "groups": [
+          "INVOICE AND COLLECT",
+          "PAY OUT",
+          "WATCH CREDIT",
+          "SETTINGS"
+        ]
+      },
+      "details": [],
+      "buttons": [
+        {
+          "text": "SO Sign out",
+          "aria": "",
+          "cls": "glass-menu__button",
+          "disabled": false
+        },
+        {
+          "text": "Go",
+          "aria": "Search submit",
+          "cls": "text-[#84908a]",
+          "disabled": false
+        },
+        {
+          "text": "",
+          "aria": "Notifications",
+          "cls": "icon-btn grid h-10 w-10 place-items-center rounded-[12px] bg-[#f2f3ed] shadow-[var(--raise",
+          "disabled": false
+        },
+        {
+          "text": "Sign out",
+          "aria": "",
+          "cls": "rounded-full border border-[#d6e1ce] bg-white px-4 py-2 text-xs font-bold text-[#4f6254] t",
+          "disabled": false
+        },
+        {
+          "text": "Know more ▾",
+          "aria": "",
+          "cls": "inline-flex items-center gap-1.5 text-xs font-semibold text-[#6f8c3b] underline decoration",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL Create invoice Create an invoice for an existing dealer, with taxable amount, GST ",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL Invoices — record a payment Record a payment against an invoice. Partial payments ",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "Expand all",
+          "aria": "",
+          "cls": "rounded-full border border-[#dfe6dc] px-3 py-1.5 text-xs font-bold text-[#4f6254] hover:bg",
+          "disabled": false
+        },
+        {
+          "text": "INV-1794071343850 Highland Feeds · 7 Nov 2026 · ₹24,762.23 ₹24,762.23 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-1794071347163 Coastal Agri Enterprises · 7 Nov 2026 · ₹17,140.05 ₹17,140.05 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-001 GreenFields Agro · 6 Nov 2026 · ₹25,200 ₹25,200 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-MANUAL-1793985603029 GreenFields Agro · 6 Nov 2026 · ₹10,500 ₹10,500 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-101 Coastal Agri Enterprises · 3 Nov 2026 · ₹43,799.12 ₹43,799.12 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-106 Coastal Agri Enterprises · 27 Oct 2026 · ₹6,900.14 ₹6,900.14 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-102 Highland Feeds · 27 Oct 2026 · ₹23,583.08 ₹23,583.08 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-113 Coastal Agri Enterprises · 24 Oct 2026 · ₹8,935.5 ₹8,935.5 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-116 Sunrise Poultry · 17 Oct 2026 · ₹29,690.69 ₹29,690.69 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-103 Coastal Agri Enterprises · 16 Oct 2026 · ₹16,323.86 ₹16,323.86 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-100 Sunrise Poultry · 14 Oct 2026 · ₹37,041.57 ₹37,041.57 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-105 Coastal Agri Enterprises · 13 Oct 2026 · ₹8,737.26 ₹8,737.26 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-107 Riverbend Traders · 28 Sept 2026 · ₹21,333.16 ₹21,333.16 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-110 Highland Feeds · 22 Sept 2026 · ₹21,671.66 ₹21,671.66 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "INV-2026-118 Riverbend Traders · 22 Sept 2026 · ₹11,720.44 ₹11,720.44 due ▾",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 px-4 py-3.5 text-left hover:bg-[#fafbf9]",
+          "disabled": false
+        },
+        {
+          "text": "Show all 18 — or search to find one",
+          "aria": "",
+          "cls": "mt-4 w-full rounded-2xl border border-[#dfe6dc] bg-[#fafbf9] px-4 py-3 text-sm font-bold t",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL Orders ready to invoice Dispatched orders waiting to be invoiced. Invoice creation",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL Record an expense What money left the bank, and under which head? A recorded expen",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL Expense heads What can an expense be filed under, and which heads are still active",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL Expense register Which expenses were recorded, and were any voided rather than sil",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL Expense totals by head How much was spent under each head, net of voids? A head wi",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        },
+        {
+          "text": "QSA CONTROL PANEL Dealer account payments Which dealer needs an advance receipt for later invoice al",
+          "aria": "",
+          "cls": "flex w-full items-start justify-between gap-4 p-6 text-left hover:bg-[#fafbf9] sm:p-8",
+          "disabled": false
+        }
+      ],
+      "links": [
+        {
+          "text": "Q QSA ERP",
+          "href": "/"
+        },
+        {
+          "text": "DH Dashboard",
+          "href": "/internal"
+        },
+        {
+          "text": "FI Finance",
+          "href": "/internal/finance"
+        },
+        {
+          "text": "OR Organization",
+          "href": "/internal/org-chart"
+        },
+        {
+          "text": "PI Purchasing",
+          "href": "/internal/purchasing"
+        },
+        {
+          "text": "RE Reporting",
+          "href": "/sales/reports"
+        },
+        {
+          "text": "Download Tally CSV",
+          "href": "/api/tally/export"
+        },
+        {
+          "text": "PDF Help",
+          "href": "/guides/29-manual-invoices.pdf"
+        }
+      ],
+      "fields": [
+        {
+          "tag": "INPUT",
+          "name": "q",
+          "type": "",
+          "placeholder": "Search anything?",
+          "aria": "Search"
+        },
+        {
+          "tag": "INPUT",
+          "name": "",
+          "type": "search",
+          "placeholder": "Search by invoice number, dealer or amount",
+          "aria": ""
+        }
+      ],
+      "rows": 0,
+      "textStart": "Q QSA ERP DH Dashboard FI Finance OR Organization PI Purchasing RE Reporting SO Sign out Workspace / Internal operations / finance Go FF Sign out INTERNAL OPERATIONS / FINANCE Know where every rupee stands. Generate GST invoices, record partial payments, and monitor dealer credit exposure against open orders and invoice balances. Know more ▾ Dispatch queue 00 Ready for manual invoicing Invoiced ₹3,61,579.45 Issued invoice value Payments ₹1,67,747.02 All recorded receipts Outstanding ₹0 Invoice value less allocated receipts Expense spend ₹3,53,286.17 Nothing written off yet Expense entries 26 Recorded, before voids Download Tally CSV INVOICE AND COLLECT Create an invoice, collect against it, and find dispatched orders still waiting. QSA CONTROL PANEL Create invoice Create an invoice for an existing dealer, with taxable amount, GST and total. Not tied to an order. PDF Help ▾ QSA CONTROL PA",
+      "textEnd": " ageing Which invoices have passed their grace period and by how long? Buckets are driven by the grace period and thresholds set in the settings section. 5 dealers ▾ QSA CONTROL PANEL Payment register What receipts have arrived, by dealer and invoice, newest first? 13 receipts ▾ QSA CONTROL PANEL Dealer credit and region What credit limit, region and commercial terms does each dealer have? You can change commercial columns. Reassigning a sales rep is an admin-only decision. 5 dealers ▾ QSA CONTROL PANEL Dealer credit exposure Which dealers are near or over their credit limit? Open orders plus unpaid invoice balances within role scope. 5 dealers ▾ SETTINGS Ageing and credit rules that the figures above use. QSA CONTROL PANEL Ageing and credit settings Ageing thresholds and whether credit exposure counts invoices that are not yet due. Everything else on this screen ages by these numbers. ▾"
+    },
+    {
+      "path": "/unauthorized",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "",
+      "heads": [
+        "That page is outside your role."
+      ],
+      "focus": {
+        "unauthorized": true,
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "createPo": false,
+          "receive": false,
+          "bill": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "groups": []
+      },
+      "details": [],
+      "buttons": [],
+      "links": [
+        {
+          "text": "Q QSA INDUSTRIES",
+          "href": "/"
+        },
+        {
+          "text": "Back to Internal operations",
+          "href": "/internal"
+        },
+        {
+          "text": "Choose another portal",
+          "href": "/login"
+        }
+      ],
+      "fields": [],
+      "rows": 0,
+      "textStart": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal",
+      "textEnd": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal"
+    },
+    {
+      "path": "/unauthorized",
+      "search": "",
+      "title": "QSA ERP | Business overview",
+      "profile": "",
+      "heads": [
+        "That page is outside your role."
+      ],
+      "focus": {
+        "unauthorized": true,
+        "steps": [],
+        "moreOptions": [],
+        "readOnly": false,
+        "empty": true,
+        "primary": {
+          "createPo": false,
+          "receive": false,
+          "bill": false,
+          "createInvoice": false,
+          "addRecord": false
+        },
+        "roleText": {
+          "salesRep": false,
+          "adminOnly": false,
+          "readOnlyView": false
+        },
+        "outputs": {
+          "tally": false,
+          "pdf": false,
+          "download": false
+        },
+        "groups": []
+      },
+      "details": [],
+      "buttons": [],
+      "links": [
+        {
+          "text": "Q QSA INDUSTRIES",
+          "href": "/"
+        },
+        {
+          "text": "Back to Internal operations",
+          "href": "/internal"
+        },
+        {
+          "text": "Choose another portal",
+          "href": "/login"
+        }
+      ],
+      "fields": [],
+      "rows": 0,
+      "textStart": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal",
+      "textEnd": "Q QSA INDUSTRIES RESTRICTED AREA That page is outside your role. You are signed in as Farah Finance with the Finance role. That role does not have access to the page you requested, so access was stopped here. Nothing is wrong with your account. Back to Internal operations Choose another portal"
+    }
+  ]
+}
